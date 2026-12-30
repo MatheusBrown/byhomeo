@@ -1,0 +1,61 @@
+{
+  "entities": {
+    "UserRankingProfile": {
+      "title": "User Ranking Profile",
+      "description": "Public, non-PII Gym leaderboard profile for a signed-in student (display name, Google avatar URL, score, and answer counters).",
+      "type": "object",
+      "properties": {
+        "displayName": {
+          "type": "string",
+          "description": "Student display name from Google Sign-In.",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "photoURL": {
+          "type": "string",
+          "description": "Public HTTPS avatar URL from Google Sign-In, or empty string if unavailable.",
+          "maxLength": 500
+        },
+        "points": {
+          "type": "integer",
+          "description": "Total Gym points (never below 0).",
+          "minimum": 0,
+          "maximum": 10000000
+        },
+        "correctCount": {
+          "type": "integer",
+          "description": "Total correct or partial-credit answers in Gym sessions.",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "wrongCount": {
+          "type": "integer",
+          "description": "Total incorrect or missed answers in Gym sessions.",
+          "minimum": 0,
+          "maximum": 1000000
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the latest profile sync or score update."
+        }
+      },
+      "required": [
+        "displayName",
+        "photoURL",
+        "points",
+        "correctCount",
+        "wrongCount",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserRankingProfile"
+      },
+      "description": "Public Gym leaderboard document keyed by Firebase Auth UID. Stores no PII (no email, phone, or private metadata). Readable publicly in bounded queries for the Home Top 3 widget and Gym Top 20 Ranking; writable only by the authenticated owner with strict schema and delta validation."
+    }
+  }
+}

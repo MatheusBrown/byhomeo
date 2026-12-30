@@ -1,0 +1,499 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-historical: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #1d1d1f;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color-scheme: light;
+  }
+
+  html.dark {
+    background-color: #0a0a0c;
+    color: #f5f5f7;
+    color-scheme: dark;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+@keyframes subtleFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-subtle-fade {
+  animation: subtleFadeUp 0.24s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes heroFloatDrift {
+  0% {
+    transform: translate3d(0px, 0px, 0) scale(1.03);
+  }
+  33% {
+    transform: translate3d(6px, -5px, 0) scale(1.055);
+  }
+  66% {
+    transform: translate3d(-5px, 4px, 0) scale(1.065);
+  }
+  100% {
+    transform: translate3d(0px, 0px, 0) scale(1.03);
+  }
+}
+
+.animate-hero-float {
+  animation: heroFloatDrift 14s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes slideProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.animate-slide-progress {
+  transform-origin: left center;
+  animation: slideProgress 4.5s linear forwards;
+}
+
+@keyframes icon3dFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+.animate-icon-3d-float {
+  animation: icon3dFloat 5.2s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes holoDrift {
+  0%,
+  100% {
+    transform: translate3d(0, 0px, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0) scale(1.015);
+  }
+}
+
+.animate-holo-drift {
+  animation: holoDrift 6.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes holoScan {
+  0% {
+    transform: translateY(-120%);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.45;
+  }
+  80% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translateY(240%);
+    opacity: 0;
+  }
+}
+
+.animate-holo-scan {
+  animation: holoScan 7.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes scorePillPop {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.92);
+  }
+  22% {
+    opacity: 1;
+    transform: translateY(0) scale(1.03);
+  }
+  35% {
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-score-pill {
+  animation: scorePillPop 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes float-gold {
+  0%,
+  100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+@keyframes float-bronze {
+  0%,
+  100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+@keyframes float-silver {
+  0%,
+  100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+@keyframes gold-pulse {
+  0%,
+  100% {
+    opacity: 0.42;
+    transform: scale(0.97);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes sparkle-twinkle {
+  0% {
+    opacity: 0.25;
+    transform: scale(0.72) rotate(-10deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1.16) rotate(10deg);
+  }
+}
+
+@keyframes trophy-bounce {
+  0%,
+  100% {
+    transform: translate3d(0, 0px, 0) rotate(-4deg);
+  }
+  50% {
+    transform: translate3d(0, 2px, 0) rotate(3deg);
+  }
+}
+
+@keyframes trophy-hover-pop {
+  0% {
+    transform: translate3d(0, 0px, 0) rotate(-4deg) scale(1);
+  }
+  35% {
+    transform: translate3d(0, -5px, 0) rotate(-11deg) scale(1.15);
+  }
+  68% {
+    transform: translate3d(0, 1px, 0) rotate(5deg) scale(1.04);
+  }
+  100% {
+    transform: translate3d(0, -2px, 0) rotate(-3deg) scale(1.08);
+  }
+}
+
+@keyframes podium-orbit-cw {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes podium-orbit-ccw {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes podium-badge-lift {
+  0%,
+  100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, -2px, 0);
+  }
+}
+
+.podium-float-gold {
+  animation: float-gold 4s ease-in-out infinite;
+  will-change: transform;
+}
+
+.podium-float-bronze {
+  animation: float-bronze 4.5s ease-in-out -1.1s infinite;
+  will-change: transform;
+}
+
+.podium-float-silver {
+  animation: float-silver 4.8s ease-in-out -2.3s infinite;
+  will-change: transform;
+}
+
+.podium-gold-pulse {
+  animation: gold-pulse 3s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.podium-sparkle {
+  animation: sparkle-twinkle 2.5s ease-in-out infinite alternate;
+  will-change: transform, opacity;
+}
+
+.podium-orbit-cw {
+  animation: podium-orbit-cw 18s linear infinite;
+  will-change: transform;
+}
+
+.podium-orbit-cw-slow {
+  animation: podium-orbit-cw 26s linear infinite;
+  will-change: transform;
+}
+
+.podium-orbit-ccw {
+  animation: podium-orbit-ccw 24s linear infinite;
+  will-change: transform;
+}
+
+.podium-trophy {
+  animation: podium-badge-lift 4.6s ease-in-out infinite;
+  will-change: transform;
+}
+
+.podium-trophy-delayed {
+  animation: podium-badge-lift 4.6s ease-in-out -2s infinite;
+  will-change: transform;
+}
+
+.podium-slot:hover .podium-trophy,
+.podium-slot:hover .podium-trophy-delayed,
+.podium-slot:focus-visible .podium-trophy,
+.podium-slot:focus-visible .podium-trophy-delayed {
+  animation: trophy-hover-pop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.font-historical {
+  font-family: var(--font-historical);
+}
+
+@keyframes logo-ink-draw {
+  0% {
+    stroke-dashoffset: 1400;
+    fill-opacity: 0;
+  }
+  65% {
+    stroke-dashoffset: 0;
+    fill-opacity: 0.2;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    fill-opacity: 1;
+  }
+}
+
+@keyframes logo-dot-tap {
+  0%,
+  55% {
+    opacity: 0;
+    transform: scale(0);
+  }
+  80% {
+    opacity: 1;
+    transform: scale(1.18);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes handwrite-reveal {
+  0% {
+    clip-path: inset(0 100% 0 0);
+    opacity: 0.85;
+  }
+  100% {
+    clip-path: inset(0 -4% 0 0);
+    opacity: 1;
+  }
+}
+
+@keyframes handwrite-quill-glide {
+  0% {
+    left: 0%;
+    opacity: 0;
+    transform: translate(-2px, -50%) rotate(-18deg);
+  }
+  8% {
+    opacity: 1;
+  }
+  92% {
+    left: 100%;
+    opacity: 1;
+    transform: translate(0px, -54%) rotate(-10deg);
+  }
+  100% {
+    left: 101%;
+    opacity: 0;
+    transform: translate(4px, -60%) rotate(-6deg);
+  }
+}
+
+@keyframes flourish-ink-draw {
+  0% {
+    stroke-dashoffset: 260;
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.85;
+  }
+}
+
+.animate-logo-ink {
+  stroke-dasharray: 1400;
+  stroke-dashoffset: 1400;
+  fill-opacity: 0;
+  animation: logo-ink-draw 1.15s cubic-bezier(0.32, 0.04, 0.2, 1) forwards;
+}
+
+.animate-logo-dot {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 0;
+  animation: logo-dot-tap 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-handwrite-text {
+  clip-path: inset(0 100% 0 0);
+  animation: handwrite-reveal 1.85s cubic-bezier(0.28, 0.08, 0.24, 1) 0.55s forwards;
+  will-change: clip-path, opacity;
+}
+
+.animate-handwrite-quill {
+  opacity: 0;
+  animation: handwrite-quill-glide 1.85s cubic-bezier(0.28, 0.08, 0.24, 1) 0.55s forwards;
+  will-change: left, transform, opacity;
+}
+
+.animate-flourish-ink {
+  stroke-dasharray: 260;
+  stroke-dashoffset: 260;
+  opacity: 0;
+  animation: flourish-ink-draw 0.85s cubic-bezier(0.22, 1, 0.36, 1) 2.15s forwards;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-subtle-fade,
+  .animate-hero-float,
+  .animate-slide-progress,
+  .animate-icon-3d-float,
+  .animate-holo-drift,
+  .animate-holo-scan,
+  .animate-score-pill,
+  .podium-float-gold,
+  .podium-float-bronze,
+  .podium-float-silver,
+  .podium-gold-pulse,
+  .podium-sparkle,
+  .podium-orbit-cw,
+  .podium-orbit-cw-slow,
+  .podium-orbit-ccw,
+  .podium-trophy,
+  .podium-trophy-delayed,
+  .animate-logo-ink,
+  .animate-logo-dot,
+  .animate-handwrite-text,
+  .animate-handwrite-quill,
+  .animate-flourish-ink {
+    animation: none;
+  }
+  .animate-logo-ink {
+    stroke-dashoffset: 0;
+    fill-opacity: 1;
+  }
+  .animate-logo-dot {
+    opacity: 1;
+    transform: scale(1);
+  }
+  .animate-handwrite-text {
+    clip-path: none;
+    opacity: 1;
+  }
+  .animate-handwrite-quill {
+    display: none;
+  }
+  .animate-flourish-ink {
+    stroke-dashoffset: 0;
+    opacity: 0.75;
+  }
+  .podium-slot:hover .podium-trophy,
+  .podium-slot:hover .podium-trophy-delayed,
+  .podium-slot:focus-visible .podium-trophy,
+  .podium-slot:focus-visible .podium-trophy-delayed {
+    animation: none;
+  }
+}

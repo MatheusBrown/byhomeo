@@ -1,0 +1,6 @@
+{
+  "name": "MedStudy",
+  "description": "Plataforma minimalista de estudio médico para Inmunología, Fisiología y Bioquímica con cronogramas, simulados multiple choice y práctica de examen oral.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,5862 @@
+By Homeo
+Puntos principales por materia y era
+Fisiología · Bioquímica · Inmunología
+132 temas · 1096 puntos principales
+
+@By.homeo
+
+@By.homeo
+
+1
+
+Cómo usar este documento
+Este PDF contiene solamente los puntos principales de cada tema, separados por materia y por
+era. No contiene los resúmenes completos.
+Cada tema aparece con su título en mayúsculas y debajo, en viñetas, sus puntos principales.
+Instrucción para la IA del sitio: para cada tema, crear una pequeña introducción en español
+usando únicamente los puntos principales de ese tema. La introducción debe ser breve, clara y
+atractiva para estudiantes de medicina, sin agregar datos que no estén en los puntos.
+No usar el signo de interrogación invertido. Terminar cada introducción solo con @By.homeo.
+Orden del documento: primero Fisiología, después Bioquímica y al final Inmunología. Dentro de
+cada materia, los temas están separados por 1ª ERA, 2ª ERA, 3ª ERA cuando existe, y Repasos y
+Patologías al final de la materia.
+
+Contenido
+FISIOLOGÍA — 1ª ERA: 12 temas · 2ª ERA: 18 temas · 3ª ERA: 23 temas · REPASOS Y PATOLOGÍAS: 4
+temas
+Fuente de los resúmenes: Guyton and Hall, Fisiología Médica, 15ª edición.
+
+BIOQUÍMICA — 1ª ERA: 19 temas · 2ª ERA: 32 temas · REPASOS Y PATOLOGÍAS: 3 temas
+Fuente de los resúmenes: Harper, Bioquímica Ilustrada, 29ª edición.
+
+INMUNOLOGÍA — 1ª ERA: 8 temas · 2ª ERA: 5 temas · 3ª ERA: 8 temas
+Fuente de los resúmenes: Abbas, Inmunología, 10ª edición.
+
+@By.homeo
+
+2
+
+FISIOLOGÍA
+Fuente: Guyton and Hall, Fisiología Médica, 15ª edición.
+
+1ª ERA
+MEMBRANA
+•
+
+La membrana es una bicapa de fosfolípidos con proteínas: barrera para lo hidrosoluble y vía
+libre para lo liposoluble.
+
+•
+
+Extracelular rico en Na⁺, Cl⁻ y HCO₃⁻; intracelular rico en K⁺, fosfatos y proteínas. El Ca²⁺ libre
+intracelular es casi cero, ideal para señalizar.
+
+•
+
+Difusión simple: sin proteína, a favor de gradiente, para O₂, CO₂ y lípidos. Difusión facilitada:
+con canal o carrier, saturable, como la glucosa por GLUT.
+
+•
+
+Los canales pueden ser de fuga o con compuerta por voltaje, ligando o estímulo mecánico;
+las acuaporinas dejan pasar agua.
+
+•
+
+Ósmosis: el agua va hacia donde hay más soluto no permeante. La presión osmótica depende
+del número de partículas; la osmolaridad corporal es de 280 a 300 mOsm/L.
+
+•
+
+Transporte activo primario gasta ATP directamente; el secundario usa el gradiente de Na⁺ en
+simporte o antiporte.
+
+•
+
+La bomba Na⁺/K⁺ saca 3 Na⁺, mete 2 K⁺ y gasta 1 ATP: mantiene gradientes, volumen celular y
+aporta unos -4 mV.
+
+•
+
+El potencial de reposo es negativo dentro porque domina la salida de K⁺. Nernst calcula un
+ion; Goldman pondera varios según su permeabilidad.
+
+•
+
+El potencial de acción es todo o nada: umbral cercano a -55 mV, entrada masiva de Na⁺,
+repolarización por salida de K⁺, período refractario y propagación, saltatoria si hay mielina.
+
+M. ESQUELETICO
+•
+
+El músculo esquelético es estriado y voluntario; sin señal nerviosa no se contrae. Representa
+cerca del 40 % del cuerpo.
+
+•
+
+La unidad de contracción es el sarcómero entre dos líneas Z: banda I solo actina, banda A con
+miosina. Los filamentos se deslizan, no se acortan.
+
+•
+
+En reposo la tropomiosina bloquea la actina; el Ca²⁺ unido a la troponina C libera los sitios
+activos.
+
+•
+
+La acetilcolina de la placa motora abre receptores nicotínicos, genera el potencial de placa y
+dispara el potencial de acción muscular (-80 a -90 mV en reposo).
+
+•
+
+El potencial viaja por los túbulos T; el DHPR sensor de voltaje abre el RyR1 y el retículo
+sarcoplásmico libera Ca²⁺: acoplamiento excitación-contracción.
+
+•
+
+Las cabezas de miosina forman puentes cruzados y tiran de la actina; el ATP separa la cabeza
+y alimenta a la SERCA para relajar. Sin ATP hay rigidez.
+
+•
+
+Energía: fosfocreatina (5 a 8 segundos), glucólisis (esfuerzo intenso corto, con lactato) y
+metabolismo oxidativo (más del 95 % del trabajo sostenido).
+
+•
+
+Fibras tipo I lentas, oxidativas y resistentes; tipo II rápidas, potentes y fatigables. La fuerza
+crece por reclutamiento de unidades motoras y suma de frecuencia hasta la tetanización.
+
+•
+
+Clínica de la placa motora: botulismo y curare paralizan de forma flácida, la miastenia gravis
+da debilidad fatigable, el tétanos da espasticidad y la hipocalcemia da tetania.
+
+@By.homeo
+
+3
+
+M. LISO
+•
+
+El músculo liso es involuntario, sin estrías y de fibras fusiformes pequeñas; está en vísceras,
+vasos, vías respiratorias, útero, iris y piloerectores.
+
+•
+
+Multiunitario: fibras separadas, cada una con su terminación nerviosa y control fino, como el
+iris y el músculo ciliar. Unitario o visceral: capas de fibras unidas por uniones comunicantes
+que se contraen como una unidad, como el intestino, el útero y los vasos.
+
+•
+
+No hay sarcómeros: la actina se ancla a cuerpos densos y la miosina, polar lateral, permite
+acortar la célula hasta un 80% de su longitud.
+
+•
+
+Contracción lenta (1 a 3 s típicos, hasta 30 s), fuerte (4 a 6 kg/cm2) y baratísima, con
+mecanismo de cerrojo para mantener el tono y relajación por estrés para adaptarse al
+volumen.
+
+•
+
+No hay troponina: el Ca2+, que viene sobre todo del líquido extracelular, se une a la
+calmodulina, activa la MLCK y fosforila la cadena ligera de la miosina. La relajación exige
+bomba de Ca2+ y fosfatasa de la miosina.
+
+•
+
+No hay placa motora: las varicosidades autónomas liberan acetilcolina o noradrenalina por
+difusión, y el efecto, excitación o inhibición, depende del receptor.
+
+•
+
+Reposo de -50 a -60 mV; potenciales en espiga o con meseta, generados sobre todo por
+canales de Ca2+. Las ondas lentas son el marcapasos intestinal y el estiramiento también
+excita.
+
+•
+
+Puede contraerse sin potencial de acción, por hormonas y factores locales: es el acoplamiento
+farmacomecánico.
+
+CORAZÓN COMO BOMBA
+•
+
+El corazón son dos bombas en serie: derecha hacia los pulmones e izquierda hacia la
+circulación sistémica, cada una con aurícula de cebado y ventrículo propulsor.
+
+•
+
+Funciona como dos sincitios, auricular y ventricular, unidos solo por el haz AV; las uniones
+comunicantes de los discos intercalares reparten el impulso célula a célula.
+
+•
+
+El potencial de acción ventricular va de -85 a -90 mV a unos +20 mV, con meseta por entrada
+de Ca2+ tipo L y menor salida de K+.
+
+•
+
+El período refractario ventricular de 0,25 a 0,30 s impide el tétanos y garantiza el llenado
+entre latidos.
+
+•
+
+En el acoplamiento excitación-contracción, el Ca2+ que entra por los túbulos T es el gatillo
+que libera más Ca2+ del retículo por receptores de rianodina; sin Ca2+ externo el corazón se
+detiene.
+
+•
+
+La aurícula aporta el 20% del llenado; las ondas a, c y v describen su presión. Volúmenes
+normales: telediastólico 120 mL, telesistólico 50 mL, sistólico 70 mL, fracción de eyección 60%.
+
+•
+
+Las válvulas se abren y cierran solo por gradientes de presión; la aorta elástica sostiene la
+presión diastólica en unos 80 mmHg.
+
+•
+
+Precarga es cuánto se estira el ventrículo antes de contraerse; poscarga es la presión que
+debe vencer para eyectar.
+
+•
+
+Por Frank-Starling, cuanto más sangre retorna, más se distiende el ventrículo y más fuerte se
+contrae: el corazón bombea lo que le llega.
+
+•
+
+El simpático aumenta frecuencia y contractilidad; el vago frena el nódulo sinusal y la
+conducción AV.
+
+@By.homeo
+
+4
+
+•
+
+Gasto cardíaco = frecuencia × volumen sistólico, unos 5 L/min en reposo, controlado en la
+práctica por el retorno venoso; el equilibrio de ambas curvas fija gasto y presión auricular
+derecha.
+
+CICLO CARDÍACO
+•
+
+El ciclo va de un latido al siguiente. A 72 lpm dura 0,83 s y la diástole es la primera en sufrir
+cuando sube la frecuencia.
+
+•
+
+El impulso nace en el nódulo SA, las aurículas se contraen, el nódulo AV retrasa el paso y los
+ventrículos se contraen después.
+
+•
+
+Llenado ventricular: 80% pasivo y 20% por contracción auricular. Perder la patada auricular
+cuesta entre 20% y 30% de eficiencia.
+
+•
+
+Fases: sístole auricular, contracción isovolumétrica, eyección rápida y lenta, relajación
+isovolumétrica, llenado rápido y diástasis.
+
+•
+
+Las válvulas se abren y cierran por gradientes de presión. R1 es cierre AV e inicio de sístole; R2
+es cierre semilunar e inicio de diástole.
+
+•
+
+Volúmenes: VTD 110-120 mL, VS unos 70 mL, VTS 40-50 mL, fracción de eyección cerca del
+60%.
+
+•
+•
+•
+
+Gasto cardíaco = volumen sistólico por frecuencia, unos 5 L/min en reposo.
+
+•
+
+Laplace: tensión proporcional a presión por radio; dilatarse encarece el trabajo y la hipertrofia
+concéntrica lo compensa.
+
+•
+
+Frank-Starling: más estiramiento, más fuerza y más expulsión, hasta una meseta. La
+contractilidad desplaza la curva; la precarga mueve el punto sobre la curva.
+
+•
+
+Simpático aumenta frecuencia y contractilidad; el vago frena sobre todo la frecuencia y la
+conducción AV.
+
+En el bucle presión-volumen, el ancho es el volumen sistólico y el área es el trabajo externo.
+Precarga es carga de entrada al final de la diástole. Poscarga es carga de salida durante la
+eyección.
+
+ECG (Eletrocardiograma)
+•
+
+El ECG registra corrientes de despolarización y repolarización, no la contracción misma. P es
+aurículas, QRS es ventrículos y T es repolarización ventricular.
+
+•
+•
+
+Calibración estándar: 25 mm/s, 1 cuadradito = 0,04 s, 1 mm vertical = 0,1 mV.
+
+•
+
+Doce derivaciones: DI, DII, DIII, aVR, aVL y aVF en el plano frontal; V1 a V6 en el plano
+horizontal.
+
+•
+
+Territorios: V1-V2 septal, V3-V4 anterior, DI-aVL-V5-V6 lateral, DII-DIII-aVF inferior, depresión
+en V1-V3 con R alta sugiere posterior.
+
+•
+•
+
+Eje normal -30 a +90 grados. DI y aVF dan el cuadrante; DII afina la desviación izquierda.
+
+•
+
+Bloqueo de rama derecha: rSR prima en V1 y S ancha en V6. Bloqueo de rama izquierda: R
+ancha y mellada en V6 y QS o rS en V1.
+
+•
+
+Fibrilación auricular: sin P y RR irregularmente irregular. Flutter: dientes de sierra a unos 300
+por minuto auriculares.
+
+PR normal 0,12 a 0,20 s. QRS normal hasta 0,10 s y ensanchado desde 0,12 s. QT se interpreta
+corregido como QTc.
+
+Hipertrofia izquierda: Sokolow-Lyon mayor de 35 mm y sobrecarga en derivaciones laterales.
+Hipertrofia derecha: R dominante en V1 y eje a la derecha.
+
+@By.homeo
+
+5
+
+•
+
+Bloqueos AV: primer grado PR largo; Mobitz I PR creciente hasta fallar; Mobitz II fallo súbito
+con PR constante; completo, disociación AV.
+
+•
+•
+
+Hiperpotasemia: T picuda, P plana, PR largo, QRS ancho, onda sinusoidal.
+Orden de lectura: técnica, frecuencia, ritmo, eje, P, PR, QRS, ST-T, QTc y conclusión en una
+frase.
+
+PRESIÓN ARTERIAL (PAM)
+•
+
+La PAM es la presión promedio ponderada por el tiempo y el principal determinante de la
+perfusión tisular.
+
+•
+•
+
+Presión de pulso = sistólica diastólica. Con 120/80 mmHg, la presión de pulso es 40 mmHg.
+
+•
+
+PAM gasto cardíaco × resistencia vascular periférica, y gasto cardíaco = frecuencia cardíaca
+× volumen sistólico.
+
+•
+
+Las arteriolas ofrecen la mayor resistencia; las venas contienen el 64% de la sangre y
+funcionan como reservorio.
+
+•
+
+El Frank-Starling aumenta el volumen sistólico cuando aumenta la precarga, dentro de límites
+fisiológicos.
+
+•
+
+Presión de pulso volumen sistólico / compliance arterial. La arteriosclerosis y la insuficiencia
+aórtica la amplían; la estenosis aórtica la reduce.
+
+•
+
+Control rápido: barorreceptores del seno carotídeo (IX) y arco aórtico (X) que ajustan
+simpático, vago, RVP y gasto cardíaco en segundos, con reajuste en 1 a 2 días.
+
+•
+
+Control intermedio: angiotensina II, ADH, catecolaminas, relajación por estrés y
+desplazamiento de líquido capilar.
+
+•
+•
+
+Control largo: riñón, sodio y volumen extracelular, con natriuresis por presión y aldosterona.
+
+PAM = diastólica + 1/3 de la presión de pulso = (sistólica + 2 × diastólica) / 3. Con 120/80, la
+PAM es de unos 93 mmHg.
+
+El SRAA se activa por baja presión aferente, baja llegada de NaCl a la mácula densa y
+estimulación beta-1; produce angiotensina II vasoconstrictora y aldosterona retenedora de
+sodio y agua.
+
+ERITROCITOS
+•
+
+El eritrocito es un disco bicóncavo de unos 7,8 μm, sin núcleo, lleno de hemoglobina,
+deformable para atravesar capilares estrechos.
+
+•
+
+Valores del Guyton: 5,2 millones/mm³ en hombres y 4,7 millones/mm³ en mujeres;
+hemoglobina de 15 g/100 mL y 14 g/100 mL; hematocrito de 40% a 45%; hasta 34 g de
+Hb/100 mL de células.
+
+•
+
+Además de llevar O₂, el eritrocito transporta CO₂ como bicarbonato gracias a la anhidrasa
+carbónica y amortigua el pH sanguíneo con su hemoglobina.
+
+•
+
+Se produce en saco vitelino, luego hígado, bazo y ganglios, y desde el último mes de
+gestación solo en la médula ósea.
+
+•
+
+La serie madura así: proeritroblasto eritroblastos reticulocito, algo menos del 1% en
+sangre, eritrocito maduro.
+
+•
+
+La oxigenación tisular regula la masa eritrocitaria a través de la eritropoyetina, formada en
+un 90% en los riñones bajo control de HIF-1. Sin eritropoyetina, la hipoxia casi no estimula la
+producción.
+
+@By.homeo
+
+6
+
+•
+
+La maduración necesita vitamina B12 y ácido fólico para sintetizar ADN. Su falta produce
+macrocitos y anemia megaloblástica. Sin factor intrínseco gástrico no se absorbe la B12 en el
+íleon terminal: anemia perniciosa.
+
+•
+
+La hemoglobina A tiene 2 cadenas α y 2 β, cada una con un grupo hemo cuyo Fe²⁺ une una
+molécula de O₂ de forma débil, reversible y cooperativa.
+
+•
+
+El hierro corporal, 3 a 5 g, viaja con la transferrina, se almacena como ferritina y, en exceso,
+como hemosiderina. Se pierden unos 0,6 mg/día en el hombre y 1,3 mg/día en la mujer.
+
+•
+
+El eritrocito vive unos 120 días y se destruye sobre todo en el bazo: el hierro se recicla y la
+porfirina se convierte en bilirrubina.
+
+•
+
+Anemias clave: por pérdida de sangre y falta de hierro, microcítica hipocrómica; aplásica por
+fallo medular; megaloblástica por B12 o folato; hemolítica por fragilidad celular, como la
+falciforme y la esferocitosis.
+
+•
+
+Policitemia secundaria: respuesta a la hipoxia, 6 a 7 millones/mm³. Policitemia vera:
+producción medular que no se detiene, 7 a 8 millones/mm³ y hematocrito de 60% a 70%.
+
+LEUCOCITOS
+•
+
+Leucocitos normales: unos 7.000/µL; neutrófilos 62%, linfocitos 30%, monocitos 5,3%,
+eosinófilos 2,3% y basófilos 0,4%. Interpreta siempre el valor absoluto.
+
+•
+
+La leucopoyesis parte de la célula madre hematopoyética: linaje mieloide para granulocitos y
+monocitos, linaje linfoide para linfocitos T y B.
+
+•
+
+Granulocitos: 4 a 8 horas en sangre y 4 a 5 días en tejidos. Monocitos: 10 a 20 horas en sangre
+y meses como macrófagos. Linfocitos: semanas a meses, recirculando.
+
+•
+•
+
+Para llegar al foco: marginación, diapédesis, movimiento ameboide y quimiotaxis.
+
+•
+
+El sistema monocito-macrófago incluye histiocitos, macrófagos alveolares, células de Kupffer,
+bazo, ganglios y médula.
+
+•
+
+Cuatro líneas de defensa: macrófagos tisulares, neutrófilos, segunda oleada de macrófagos y
+aumento de producción medular por TNF, IL-1, G-CSF, M-CSF y GM-CSF.
+
+•
+•
+•
+
+El pus es tejido necrótico, neutrófilos y macrófagos muertos y líquido tisular.
+
+La fagocitosis es selectiva y se multiplica con la opsonización por anticuerpos y C3b. El
+neutrófilo fagocita 3 a 20 bacterias; el macrófago, hasta unas 100 y partículas grandes.
+
+Eosinófilos: parásitos grandes y alergia. Basófilos y mastocitos: heparina, histamina e IgE.
+Leucopenia: falta de producción, invasión por la flora normal. Leucemia: producción
+descontrolada de células anormales y no funcionales, con infección, anemia y sangrado.
+
+HEMOSTASIA
+•
+
+La hemostasia sigue este orden: vasoconstricción tapón plaquetario coágulo de fibrina
+retracción y organización fibrinólisis.
+
+•
+
+Las plaquetas normales son 150.000 a 450.000 por microlitro, viven 8 a 12 días y derivan de
+megacariocitos.
+
+•
+
+Hemostasia primaria: adhesión por vWF-GpIb al colágeno, activación con ADP, serotonina,
+PAF y TXA₂, y agregación por GpIIb/IIIa y fibrinógeno.
+
+•
+
+La coagulación forma el activador de la protrombina (Xa + Va + Ca²⁺ + fosfolípidos), genera
+trombina y convierte fibrinógeno en fibrina entrecruzada por XIIIa.
+
+•
+•
+
+Vía extrínseca: factor tisular III + VII Xa; rápida y evaluada por PT/INR.
+Vía intrínseca: XII XI IX con VIIIa Xa; evaluada por aPTT. Hemofilia A es déficit de VIII y
+hemofilia B de IX.
+
+@By.homeo
+
+7
+
+•
+•
+
+La trombina amplifica todo activando plaquetas y factores V, VIII y XI.
+
+•
+•
+
+La fibrinólisis usa t-PA para convertir plasminógeno en plasmina, que degrada la fibrina.
+
+•
+
+La enfermedad de von Willebrand afecta la adhesión plaquetaria y causa sangrado
+mucocutáneo; la trombocitopenia causa petequias y sangrado de vasos pequeños.
+Hemostasia no es solo formar coágulos: es formarlos en el lugar correcto, limitarlos y
+disolverlos cuando ya no se necesitan.
+
+Anticoagulantes naturales: endotelio liso, glucocáliz, trombomodulina-proteína C/S contra Va
+y VIIIa, prostaciclina, NO, TFPI, fibrina que adsorbe trombina y antitrombina III potenciada
+por heparina.
+La vitamina K activa los factores II, VII, IX y X y proteínas C y S. La warfarina los reduce y se
+monitoriza con INR; la heparina potencia la antitrombina III y se monitoriza con aPTT.
+
+GRUPO SANGUINEOS
+•
+
+Aglutinógeno es el antígeno de la membrana del eritrocito. Aglutinina es el anticuerpo del
+plasma, sobre todo IgM e IgG. Si se encuentran, hay aglutinación y luego hemólisis.
+
+•
+
+Sistema ABO: O sin antígenos y con anti-A y anti-B; A con antígeno A y anti-B; B con antígeno
+B y anti- A; AB con ambos antígenos y ningún anticuerpo. Frecuencias del Guyton: O 47%, A
+41%, B 9%, AB 3%.
+
+•
+
+Los anticuerpos ABO son naturales: casi cero al nacer, aparecen a los 2 a 8 meses, título
+máximo a los 8 a 10 años y descenso posterior. Se atribuyen a la exposición a antígenos A y B
+de alimentos y bacterias.
+
+•
+
+Compatibilidad de eritrocitos: O donante universal y AB receptor universal. La compatibilidad
+del plasma es inversa: AB es el donante universal de plasma.
+
+•
+
+Sistema Rh: el antígeno clave es el D. Rh positivo lo tiene; Rh negativo no. No hay anti-D
+natural: aparece solo tras exposición a sangre Rh positiva, por transfusión o embarazo, y es
+principalmente IgG.
+
+•
+
+Combinando ambos sistemas: O negativo donante universal y AB positivo receptor universal
+de eritrocitos, siempre con tipificación y prueba cruzada cuando sea posible.
+
+•
+
+La tipificación mezcla los eritrocitos con sueros anti-A, anti-B y anti-D. La prueba cruzada
+mayor mezcla eritrocitos del donante con plasma del receptor y es la última barrera contra
+una incompatibilidad.
+
+•
+
+La Coombs directa detecta anticuerpos o complemento ya unidos a los eritrocitos: anemia
+hemolítica autoinmune, enfermedad hemolítica del recién nacido y reacción
+postransfusional. La indirecta busca anticuerpos libres en el plasma.
+
+•
+
+Eritroblastosis fetal: madre Rh negativa sensibilizada, IgG anti-D que atraviesa la placenta en
+gestaciones siguientes, hemólisis fetal, anemia, ictericia por bilirrubina, hidropesía y riesgo
+de kernícterus. Se previene con inmunoglobulina anti-D a las 28 semanas y dentro de las 72
+horas del parto si el bebé es Rh positivo.
+
+•
+
+En la reacción transfusional casi siempre se aglutinan los eritrocitos del donante, porque su
+plasma se diluye en el receptor. La hemólisis aguda puede causar hemoglobinuria e
+insuficiencia renal aguda, su efecto más letal.
+
+INMUNIDAD
+•
+
+Inmunidad innata: presente al nacer, rápida, reconoce patrones como los PAMP y no tiene
+memoria. Barreras, secreciones, lisozima, fagocitos, células NK y complemento.
+
+•
+
+Inmunidad adquirida: específica, potente y con memoria. Humoral por linfocitos B y
+anticuerpos; celular por linfocitos T activados.
+
+@By.homeo
+
+8
+
+•
+
+El antígeno suele ser proteína o polisacárido mayor de 8.000 Da; sus epítopos activan clones
+distintos. Las moléculas pequeñas antigénicas unidas a transportador son haptenos.
+
+•
+
+Los linfocitos T se educan en el timo con selección negativa contra lo propio; los B, en el
+hígado fetal y después en la médula ósea.
+
+•
+
+Cada linfocito forma un clon de una sola especificidad. La selección clonal expande el clon
+que reconoce el antígeno y deja memoria.
+
+•
+
+Las células presentadoras muestran antígenos con MHC II a CD4+ y las células infectadas con
+MHC I a CD8+. El macrófago además secreta IL-1.
+
+•
+
+Las células plasmáticas producen unas 2.000 moléculas de anticuerpo por segundo. IgG es la
+más abundante, IgM la primera, IgA defiende mucosas, IgD es receptor B e IgE actúa en
+alergia y parásitos.
+
+•
+
+Los anticuerpos aglutinan, precipitan, neutralizan y lisan, y sobre todo opsonizan y activan el
+complemento: C3b marca, C3a inflama, C5a llama y C5b6789 perfora.
+
+•
+
+CD4+ coordina con linfocinas y es la diana del VIH; CD8+ mata con perforinas; los T
+reguladores frenan y sostienen la tolerancia.
+
+•
+
+La inmunización crea memoria sin enfermedad; la inmunidad pasiva protege de inmediato
+pero dura semanas o meses. La alergia inmediata es IgE; la retardada, linfocitos T.
+
+2ª ERA
+MECANICA VENTILATÓRIA
+•
+
+La inspiración tranquila es activa y depende sobre todo del diafragma; la espiración tranquila
+es pasiva, por retroceso elástico. En ejercicio y en asma, la espiración se vuelve activa con
+abdominales e intercostales internos.
+
+•
+
+Presión pleural: 5 cmH2O en reposo y 7,5 cmH2O en inspiración tranquila. Presión alveolar:
+1 cmH2O para inspirar y +1 cmH2O para espirar, con 0 sin flujo.
+
+•
+
+Presión transpulmonar = Palv Ppl, es la presión de retroceso que tiende a colapsar el
+pulmón. Si se pierde la negatividad pleural, como en el neumotórax, el pulmón colapsa.
+
+•
+
+Compliance = ΔV / ΔP transpulmonar. Pulmones solos: cerca de 200 mL/cmH2O. Pulmón más
+caja torácica: cerca de 110 mL/cmH2O. Baja en fibrosis, edema y SDRA; alta en enfisema.
+
+•
+
+La tensión superficial aporta dos tercios de la elasticidad pulmonar y el tejido solo un tercio.
+El surfactante de los neumocitos tipo II la baja de 50 a 5-30 dinas/cm.
+
+•
+
+Ley de Laplace: Presión = 2 × Tensión / Radio. Alvéolo pequeño sin surfactante, presión de
+colapso enorme. Es la base del síndrome de dificultad respiratoria del recién nacido.
+
+•
+
+La resistencia aérea depende del radio a la cuarta potencia. En el asma, broncoespasmo,
+inflamación y moco hacen la espiración prolongada, activa y con sibilancias, con
+atrapamiento aéreo.
+
+•
+
+Volúmenes clave en hombres: corriente 500, reserva inspiratoria 3000, reserva espiratoria
+1100, residual 1200 mL. Capacidades: inspiratoria 3500, residual funcional 2300, vital 4600,
+pulmonar total 5800 mL.
+
+•
+
+Ventilación minuto = VC × frecuencia = 6 L/min. Ventilación alveolar = frecuencia × (VC
+espacio muerto) = 12 × 350 = 4200 mL/min, con espacio muerto anatómico de 150 mL.
+
+•
+
+La respiración rápida y superficial desperdicia aire en el espacio muerto; la lenta y profunda
+ventila mucho mejor los alvéolos con la misma ventilación minuto.
+
+•
+
+Si cae la ventilación alveolar, sube el CO2: hipercapnia. La PCO2 arterial es el espejo de la
+ventilación alveolar.
+
+@By.homeo
+
+9
+
+HEMATOSIS y TRANSPORTE DE O2
+•
+
+La hematosis es difusión pasiva de O2 y CO2 entre alvéolo y capilar pulmonar, sin gasto de
+ATP, gobernada por la ley de Fick: más gradiente y más superficie, más difusión; más espesor,
+menos difusión.
+
+•
+
+Presiones clave a nivel del mar: PO2 atmosférica 159, humidificada 149, alveolar 104, arterial
+95 y venosa 40 mmHg. PCO2 alveolar y arterial 40, venosa 45 mmHg. Vapor de agua a 37 °C:
+47 mmHg.
+
+•
+
+El coeficiente de difusión del CO2 es 20,3 frente a 1,0 del O2: el CO2 difunde unas 20 veces
+más rápido. En enfermedad de membrana, primero cae el O2 y el CO2 se mantiene.
+
+•
+
+Membrana respiratoria: seis capas, espesor promedio de 0,6 micrómetros, superficie de 70
+m2, unos 300 millones de alvéolos. La sangre se oxigena en el primer tercio del capilar: gran
+margen de seguridad.
+
+•
+
+Capacidad de difusión del O2 en reposo: 21 mL/min/mmHg; con gradiente medio de 11
+mmHg da unos 230 mL/min. La DLCO normal en reposo es de unos 17 y se multiplica por 1,23
+para estimar la del O2. Baja en fibrosis, enfisema y anemia; sube en ejercicio y hemorragia
+alveolar.
+
+•
+
+VA/Q normal cercano a 0,8, con PO2 alveolar de 104 y PCO2 de 40. VA/Q bajo es shunt, VA/Q
+alto es espacio muerto. El shunt bronquial normal del 2% explica que la PaO2 sea 95 y no 104
+mmHg.
+
+•
+
+Transporte de O2: 97% unido a hemoglobina y 3% disuelto. Con Hb de 15 g/dL, capacidad de
+20 volúmenes por ciento; arterial 19,4 mL/100 mL al 97% y venosa 14,4 al 75%: se entregan 5
+mL por 100 mL en reposo y hasta 15 en ejercicio intenso.
+
+•
+
+CaO2 = 1,34 × Hb × SaO2 + 0,003 × PaO2. La PaO2 mide presión, no contenido: en anemia y en
+intoxicación por CO puede ser normal con hipoxia tisular grave.
+
+•
+
+Curva de disociación sigmoidea por cooperatividad, P50 cercana a 27 mmHg. Meseta
+pulmonar que protege la carga, pendiente tisular que facilita la descarga. Con PO2 de 60
+mmHg la saturación aún es de 89%.
+
+•
+
+Curva a la derecha: más CO2, más H+, más temperatura y más 2,3-BPG; menos afinidad y más
+liberación en tejidos. Es el efecto Bohr. A la izquierda ocurre lo contrario y se favorece la carga
+pulmonar.
+
+•
+
+Transporte de CO2: 70% bicarbonato, 23% carbaminohemoglobina y 7% disuelto, con
+anhidrasa carbónica, desplazamiento de cloruro y hemoglobina como buffer de H+.
+Contenido de 48 volúmenes por ciento arterial y 52 venoso.
+
+•
+
+Efecto Haldane: el O2 unido a la hemoglobina la vuelve más ácida y expulsa CO2 en los
+pulmones, duplicando aproximadamente su liberación. Bohr suelta O2 donde sobra CO2;
+Haldane suelta CO2 donde entra O2.
+
+•
+
+Hipoxemia es PaO2 baja; hipoxia es déficit de O2 en los tejidos. Puede haber hipoxia sin
+hipoxemia, como en anemia y CO.
+
+RELACION VQ (CONTROLE VETILACION)
+•
+
+La relación V/Q normal global es 0,8: ventilación alveolar de 4,2 L/min sobre perfusión de 5
+L/min. Es un promedio, no el valor de cada región.
+
+•
+
+V/Q = 0 es shunt: alvéolo equilibrado con la sangre venosa, PO2 40 y PCO2 45. V/Q = infinito
+es espacio muerto alveolar: alvéolo igualado al aire inspirado, PO2 149 y PCO2 0. El punto
+normal es PO2 104 y PCO2 40 mm Hg.
+
+•
+
+El vértice tiene V/Q alto, hasta 2,5 veces el ideal, y el de la base es bajo, unas 0,6 veces el ideal.
+El ejercicio mejora el emparejamiento al aumentar el flujo apical.
+
+@By.homeo
+
+10
+
+•
+
+Zonas de West: zona 1 sin flujo (PALV mayor que Part), zona 2 con flujo intermitente en sístole
+y zona 3 con flujo continuo. En el pulmón normal de pie solo hay zonas 2 y 3; la zona 1
+aparece con presión arterial pulmonar muy baja o presión alveolar muy alta, y acostado todo
+el pulmón es zona 3.
+
+•
+
+La vasoconstricción pulmonar hipóxica desvía la sangre de los alvéolos mal ventilados a los
+bien ventilados. Si es difusa y crónica, como en el EPOC, produce hipertensión pulmonar y cor
+pulmonale.
+
+•
+
+El shunt responde mal al oxígeno; el espacio muerto fisiológico es la suma del anatómico (150
+mL) y el alveolar, y se mide con la ecuación de Bohr. El shunt fisiológico se calcula con la
+ecuación de contenidos de O2 e incluye cerca del 2% del gasto cardíaco por los vasos
+bronquiales.
+
+•
+
+PAO2 = FiO2 × (Patm 47) PaCO2 / 0,8, unos 100 mm Hg a nivel del mar con aire ambiente.
+El gradiente A-a es normal en hipoventilación y baja FiO2, y está aumentado en desequilibrio
+V/Q, shunt y alteración de la difusión.
+
+•
+
+La PaCO2 es inversamente proporcional a la ventilación alveolar: si la VA se reduce a la mitad,
+la PaCO2 se duplica.
+
+•
+
+Hipoxemia no es lo mismo que hipoxia: la anemia, el shock y el cianuro producen hipoxia
+tisular con PaO2 normal. La cianosis depende de la hemoglobina desoxigenada, no solo de la
+PaO2.
+
+•
+
+El grupo respiratorio dorsal genera la rampa inspiratoria de unos 2 segundos seguida de 3
+segundos de espiración pasiva; el grupo ventral se activa en la respiración forzada y el centro
+neumotáxico acorta la inspiración y sube la frecuencia.
+
+•
+
+Los quimiorreceptores centrales responden al H+ generado localmente por el CO2, que sí
+cruza la barrera hematoencefálica. El CO2 es el controlador principal en reposo, pero su
+efecto se adapta en 1 a 2 días por el aumento del HCO3.
+
+•
+
+Los quimiorreceptores periféricos carotídeos y aórticos son la alarma por O2: responden
+sobre todo con PaO2 menor de 70 mm Hg y con fuerza menor de 60, mediante cierre de
+canales de potasio, despolarización y entrada de calcio en la célula glómica.
+
+ESPIROGRAMA E PATOLOGIA
+•
+
+La espirometría mide tamaño con la CVF y velocidad con el VEF1. El cociente VEF1/CVF, índice
+de Tiffeneau, es de aproximadamente 80% en la persona normal según el Guyton, cae a
+valores como 47% en la obstrucción parcial y a menos de 20% en la obstrucción grave.
+
+•
+
+Los 4 volúmenes son VT 500 mL, VRI 3.000 mL, VRE 1.100 mL y VR 1.200 mL. Las 4 capacidades
+son CI 3.500 mL, CRF 2.300 mL, CV 4.600 mL y CPT 5.800 mL en el adulto joven promedio, con
+valores 20% a 30% menores en mujeres.
+
+•
+
+El volumen residual no se mide con espirometría simple, y tampoco la CRF ni la CPT. Se miden
+con dilución de helio, lavado de nitrógeno o pletismografía corporal.
+
+•
+
+Patrón obstructivo: VEF1 muy bajo, VEF1/CVF menor de 0,70, VR y CRF aumentados por
+atrapamiento aéreo y curva flujo-volumen con rama espiratoria cóncava. Ejemplos: asma y
+EPOC.
+
+•
+
+Patrón restrictivo: CVF baja, VEF1 bajo en proporción, VEF1/CVF normal o alto y CPT
+disminuida como criterio de confirmación. Ejemplos: fibrosis pulmonar, escoliosis grave,
+miastenia gravis y obesidad mórbida.
+
+•
+
+El flujo espiratorio máximo se limita porque la presión que expulsa el aire también colapsa los
+bronquiolos; por eso espirar es más difícil que inspirar en la obstrucción y el flujo máximo cae
+al disminuir el volumen pulmonar.
+
+@By.homeo
+
+11
+
+•
+
+La reversibilidad tras broncodilatador se define por un aumento del VEF1 o de la CVF mayor
+de 12% y 200 mL, y es la firma funcional del asma.
+
+•
+
+El enfisema combina obstrucción de vías aéreas pequeñas, atrapamiento aéreo y destrucción
+del 50% al 80% de las paredes alveolares en casos avanzados, con difusión baja, desequilibrio
+V/Q e hipertensión pulmonar.
+
+•
+
+Interpretar en orden: calidad de la maniobra, cociente VEF1/CVF, CVF, gravedad por VEF1,
+reversibilidad, forma de las curvas e integración con la clínica.
+
+REGULACIÓN OSMOLARIDADE
+•
+
+La osmolaridad normal es de unos 300 mOsm/L en LIC y LEC; el sodio y sus aniones aportan
+cerca del 94% de los osmoles extracelulares, así que la natremia refleja la osmolaridad.
+
+•
+
+Agua corporal total: 42 L en un hombre de 70 kg (60% del peso) = 28 L intracelular + 14 L
+extracelular (11 intersticial + 3 plasma).
+
+•
+
+La osmolaridad se regula moviendo agua: la ADH decide cuánta agua reabsorbe el riñón y la
+sed cuánta entra. El sodio total decide el volumen extracelular.
+
+•
+
+La ADH nace en los núcleos supraóptico y paraventricular, se libera desde la neurohipófisis,
+actúa en el receptor V2 e inserta acuaporina-2 en el túbulo colector.
+
+•
+
+El gradiente medular de 300 a 1200 mOsm/L lo construye el multiplicador por contracorriente
+del asa de Henle (NKCC2) más el reciclaje de urea; los vasos rectos lo preservan como
+intercambiadores.
+
+•
+
+Orina posible: de 50 mOsm/L (sin ADH) a 1200-1400 mOsm/L (con ADH máxima). Volumen
+urinario obligatorio: unos 0,5 L/día para excretar 600 mOsm.
+
+•
+
+Osmolaridad plasmática 2 × Na+ + glucosa/18 + BUN/2,8. Déficit de agua libre = agua total ×
+(Na+ actual/140 1).
+
+•
+
+Hipernatremia = falta agua libre, células se encogen. Hiponatremia = sobra agua libre, células
+se hinchan. Corregir rápido la forma crónica daña el cerebro: edema cerebral en un caso,
+desmielinización osmótica en el otro.
+
+•
+
+Diabetes insípida central: falta ADH, responde a desmopresina. Nefrogénica: el riñón no
+responde (litio, V2/AQP2), no responde a desmopresina.
+
+•
+
+SIADH: sobra efecto ADH sin motivo, orina concentrada inapropiada e hiponatremia
+euvolémica. Es la imagen en espejo de la diabetes insípida.
+
+FUNCIÓN GLOMERULAR
+•
+•
+
+Excreción = Filtración Reabsorción + Secreción, sustancia por sustancia.
+
+•
+
+TFG normal: 125 mL/min = 180 L/día; se reabsorbe más del 99% y se excreta ~1 mL/min de
+orina.
+
+•
+•
+
+Fracción de filtración = TFG/FPR = 0,20. FPR = FSR × (1 hematocrito).
+
+•
+
+Barrera de filtración: endotelio fenestrado + membrana basal con cargas negativas +
+podocitos con hendiduras y nefrina. Células mesangiales: soporte y contracción.
+
+•
+•
+
+TFG = Kf × presión neta. Kf normal 12,5 mL/min/mmHg.
+
+Riñones: ~0,5% del peso corporal, pero reciben ~22% del gasto cardíaco: FSR ~1100 mL/min,
+FPR ~625 mL/min.
+
+Filtrado = plasma sin células y casi sin proteínas. La filtrabilidad cae con el tamaño y con la
+carga negativa: albúmina 0,005.
+
+Presión neta = PG PB πG = 60 18 32 = 10 mmHg. La πB es ~0.
+
+@By.homeo
+
+12
+
+•
+
+TFG por: Kf (enfermedad renal, diabetes, hipertensión, edad), PB (obstrucción), πG
+(más proteínas o menos flujo), PG.
+
+•
+
+Aferente cerrada: flujo y TFG. Eferente cerrada moderadamente: flujo pero PG y TFG;
+si el cierre es severo, la TFG cae por πG.
+
+•
+
+Autorregulación entre ~75 y 160 mmHg de presión arterial: mecanismo miogénico +
+retroalimentación tubuloglomerular de la mácula densa.
+
+•
+
+Mácula densa con poco NaCl: dilata la aferente y libera renina. Con mucho NaCl: libera
+adenosina y contrae la aferente.
+
+•
+
+Simpático intenso y endotelina: TFG. Angiotensina II: contrae sobre todo la eferente,
+sostiene la TFG y baja el flujo. Prostaglandinas y óxido nítrico: vasodilatan y protegen el flujo
+(cuidado con AINE en hipovolemia).
+
+•
+
+Hiperfiltración inicial en diabetes e ingesta proteica alta; daño de barrera con proteinuria,
+hipoalbuminemia y edema en el síndrome nefrótico.
+
+FUNCIÓN TUBULAR
+•
+
+Excreción = Filtración Reabsorción + Secreción. Se filtran 180 L/día y se reabsorbe el 99%: la
+selectividad la pone el túbulo.
+
+•
+
+Carga filtrada = TFG × concentración plasmática. Glucosa: 180 g/día filtrados y reabsorbidos;
+Na+ 99,4% reabsorbido; urea 50%; creatinina 0%.
+
+•
+
+Motor de todo: Na+-K+ ATPasa basolateral (3 Na+ fuera, 2 K+ dentro). Transporte activo
+primario, secundario (cotransporte SGLT, contratransporte Na+/H+) y pasivo (agua siempre
+por ósmosis).
+
+•
+
+Tm de glucosa ~375 mg/min; umbral plasmático ~200 mg/dL por el fenómeno de splay.
+Superado el Tm: glucosuria y diuresis osmótica. Inhibidores de SGLT2 lo aprovechan.
+
+•
+
+Proximal: 65% del filtrado, isoosmótico, 100% de glucosa y aminoácidos, secreta H+ y
+orgánicos. Su falla es el síndrome de Fanconi.
+
+•
+
+Asa descendente fina: permeable al agua (AQP1), concentra. Asa ascendente gruesa:
+impermeable al agua, NKCC2, voltaje luminal +8 mV que reabsorbe Ca2+ y Mg2+
+paracelulares, diluye a ~100 mOsm/L. Sitio de la furosemida y del síndrome de Bartter.
+
+•
+
+Distal inicial: impermeable al agua, NCC, reabsorbe 5% del NaCl; sitio de tiazidas y síndrome
+de Gitelman.
+
+•
+
+Distal final y colector: células principales con ENaC (Na+ entra, K+ sale, aldosterona manda) y
+células intercaladas A (secretan H+) y B (secretan HCO3). Agua solo con ADH y AQP2.
+
+•
+•
+
+Balance glomerulotubular: si sube la TFG, sube la reabsorción en igual porcentaje.
+
+•
+
+Natriuresis y diuresis por presión: subir la presión arterial aumenta la excreción de sal y agua
+aunque la TFG se autorregule.
+
+•
+
+Hormonas: aldosterona retiene Na+ y excreta K+/H+; angiotensina II retiene Na+ en todo el
+túbulo; ADH retiene agua; ANP excreta sal; PTH excreta fosfato y retiene Ca2+.
+
+•
+
+Clearance = (U × V) / P. Inulina: clearance = TFG (125 mL/min). Creatinina: estima la TFG,
+relación inversa con su concentración plasmática. PAH: clearance flujo plasmático renal (625
+mL/min) por filtración más secreción.
+
+•
+
+Clearance menor que la TFG: reabsorción neta. Mayor que la TFG: secreción neta.
+
+Fuerzas peritubulares: Pc 13, Pif 6, πc 32, πif 15 fuerza neta de reabsorción +10 mmHg. Más
+fracción de filtración, más πc y más reabsorción.
+
+MANEJO DE SODIO E DO POTASIO
+@By.homeo
+
+13
+
+•
+
+Sodio: catión del LEC, 135 a 145 mEq/L. Su contenido total manda en el volumen; su
+concentración habla del agua. El riñón filtra unos 25.200 mEq/día y reabsorbe más del 99%;
+FENa menor de 1% indica conservación prerrenal.
+
+•
+
+Ruta del sodio: proximal ~65% (SGLT2, NHE3), rama ascendente gruesa ~25% (NKCC2,
+furosemida), distal inicial ~5% (NCC, tiazidas), distal final y colector ~2 a 3% (ENaC,
+aldosterona; espironolactona y amiloride lo frenan).
+
+•
+
+En cada célula tubular la Na+/K+ ATPasa basolateral crea el gradiente y el transportador
+apical de cada segmento es la puerta regulable.
+
+•
+
+Retienen sodio: angiotensina II, aldosterona y simpático. Eliminan sodio: ANP/BNP y la
+natriuresis por presión, que a largo plazo manda sobre todos y explica el escape de la
+aldosterona.
+
+•
+
+ADH mueve agua, no sodio: su exceso diluye (hiponatremia del SIADH) y su falta concentra
+(hipernatremia de la diabetes insípida).
+
+•
+
+Potasio: más del 98% intracelular; plasma 3,5 a 5,0 mEq/L, regulado en torno a 4,2. Dos
+defensas: distribución interna rápida y excreción renal lenta.
+
+•
+
+Meten K+ a la célula: insulina, beta-2, aldosterona y alcalosis. Lo sacan: déficit de insulina,
+bloqueo beta, acidosis, lisis celular, ejercicio e hiperosmolaridad.
+
+•
+
+Ruta del potasio: proximal ~65% y asa gruesa ~25 a 30% de reabsorción casi fija; el ajuste fino
+ocurre en el colector, donde la célula principal secreta K+ (aldosterona, flujo distal, llegada de
+Na+) y la intercalada tipo A lo recupera con la H+/K+ ATPasa.
+
+•
+
+Circuito K+-aldosterona: el K+ plasmático alto estimula directamente la secreción y eleva la
+aldosterona; sin aldosterona aparece hiperpotasemia grave.
+
+•
+
+Diuréticos: la potencia sigue el porcentaje de sodio del segmento; furosemida y tiazidas
+desperdician K+, espironolactona y amiloride lo ahorran, la acetazolamida pierde bicarbonato
+y el manitol arrastra agua por ósmosis.
+
+•
+
+Hipernatremia es falta de agua e hiponatremia es exceso de agua en relación con el sodio;
+ambas se corrigen despacio si son crónicas.
+
+•
+
+Hiperpotasemia amenaza el corazón (T picudas, QRS ancho) y se trata estabilizando la
+membrana, metiendo K+ a la célula y sacándolo del cuerpo. Hipopotasemia da debilidad y
+arritmias, y no se corrige sin reponer el magnesio.
+
+EQUILIBRIO ACIDO BASE
+•
+
+pH arterial normal: 7,35 a 7,45, referencia 7,40, con H+ de unos 40 nEq/L. Acidemia es pH bajo
+y alcalemia es pH alto; acidosis y alcalosis son los procesos.
+
+•
+
+Tres líneas de defensa: amortiguadores en segundos, pulmón en minutos regulando el CO2 y
+riñón en horas a días eliminando ácido fijo y fabricando bicarbonato nuevo.
+
+•
+
+Tampón bicarbonato: pK 6,1 y relación normal HCO3/CO2 de 20:1. Funciona porque es un
+sistema abierto, con pulmón y riñón regulando cada componente. Fosfato, pK 6,8, importa en
+orina y célula; proteínas y hemoglobina, dentro de la célula y en sangre.
+
+•
+
+Henderson-Hasselbalch: pH = 6,1 + log [HCO3 / (0,03 × PCO2)]. Sube el HCO3 y sube el pH,
+trastorno metabólico; sube la PCO2 y baja el pH, trastorno respiratorio. Manda el cociente.
+
+•
+
+Pulmón: hiperventila ante la acidosis, hasta 4 a 5 veces si el pH cae a 7,0, pero hipoventila
+poco ante la alcalosis porque la hipoxemia lo frena. Compensa rápido e incompleto.
+
+•
+
+Riñón, tres misiones: reabsorber el bicarbonato filtrado, unos 4.320 mEq/día, sobre todo en el
+proximal por secreción de H+ con anhidrasa carbónica; generar bicarbonato nuevo con
+fosfato y, sobre todo, con amonio desde la glutamina; y excretar el ácido fijo, unos 80
+mEq/día, como ácido titulable más NH4+.
+
+@By.homeo
+
+14
+
+•
+
+Recuperar no es ganar: titular bicarbonato filtrado solo lo recicla. El bicarbonato nuevo
+aparece cuando el H+ se excreta unido a fosfato o como NH4+, y en acidosis crónica el
+amonio es el mecanismo que más crece.
+
+•
+
+Diagnóstico rápido: pH bajo con HCO3 bajo es acidosis metabólica; pH bajo con PCO2 alta es
+acidosis respiratoria; pH alto con HCO3 alto es alcalosis metabólica; pH alto con PCO2 baja
+es alcalosis respiratoria.
+
+•
+
+Compensaciones con números: en acidosis metabólica, PCO2 esperada = 1,5 × HCO3 + 8 ± 2.
+En alcalosis metabólica, la PCO2 sube 0,7 por cada 1 que sube el HCO3. En acidosis
+respiratoria, el HCO3 sube 1 por cada 10 de PCO2 en forma aguda y 3,5 a 4 en forma
+crónica. En alcalosis respiratoria, baja 2 en forma aguda y 4 a 5 en forma crónica. Fuera del
+rango esperado hay trastorno mixto.
+
+•
+
+Anion gap = Na+ (Cl + HCO3), normal de 8 a 16. Alto: ácido añadido, como cetoacidosis,
+lactato, insuficiencia renal e intoxicaciones. Normal con hipercloremia: pérdida de
+bicarbonato, como diarrea y acidosis tubular renal.
+
+•
+
+Claves clínicas: la alcalosis por vómitos se mantiene por depleción de volumen, cloruro y
+potasio y responde a solución salina con potasio; el bicarbonato alto del paciente pulmonar
+crónico es compensación renal y no se debe corregir bajando el CO2 de golpe; el potasio
+plasmático sube con la acidosis y baja con la alcalosis aunque el potasio total cuente otra
+historia.
+
+PATOLOGIAS RENALES
+•
+
+Cada patología renal es una función perdida: filtrar, regular agua y electrolitos, regular la
+presión, producir EPO, activar la vitamina D y eliminar ácidos y desechos.
+
+•
+
+IRA (KDIGO): creatinina que sube 0,3 mg/dL en 48 horas, o 1,5 veces en 7 días, u oliguria
+menor de 0,5 mL/kg/hora por 6 horas.
+
+•
+
+Prerrenal: falta flujo, riñón sano que retiene sodio (FENa menor de 1%, orina concentrada).
+Intrínseca: tejido dañado, clásicamente necrosis tubular aguda (FENa mayor de 2%, cilindros
+granulosos). Posrenal: obstrucción bilateral o de riñón único, reversible si se desobstruye.
+
+•
+
+La prerrenal prolongada se convierte en NTA. La NTA se recupera en días a semanas, con fase
+poliúrica. Sin tratamiento, la IRA grave mata en 8 a 14 días por hiperpotasemia, sobrecarga,
+acidosis y uremia.
+
+•
+
+ERC: daño por más de 3 meses. Estadios por FG, con el estadio 5 menor de 15. Diabetes e
+hipertensión son las causas dominantes.
+
+•
+
+La ERC progresa por el círculo vicioso de la hiperfiltración: las nefronas sobrevivientes
+trabajan de más y se esclerosan. Se puede perder el 75% a 80% de las nefronas con excreción
+aparentemente normal.
+
+•
+
+ERC avanzada: anemia sin EPO, osteodistrofia sin vitamina D activa y con fosfato alto, riñones
+pequeños (salvo diabetes, amiloidosis, poliquistosis), isostenuria, hipertensión y síndrome
+urémico.
+
+•
+
+Nefrítico: inflamación, hematuria dismórfica con cilindros hemáticos, hipertensión, edema
+leve, proteinuria menor de 3,5 g/día. Ejemplo: posestreptocócica.
+
+•
+
+Nefrótico: barrera permeable, proteinuria mayor de 3,5 g/día, hipoalbuminemia, anasarca,
+hiperlipidemia y trombosis. Ejemplos: cambios mínimos, nefropatía diabética.
+
+•
+
+Diuréticos por sitio: acetazolamida proximal, furosemida en NKCC2 del asa (la más potente,
+pierde calcio), tiazidas en el distal (retienen calcio), espironolactona y amilorida en el colector
+(ahorran potasio). Bartter y Gitelman son sus espejos genéticos.
+
+SÍNTESE DE ÁCIDO CLORÍDRICO
+@By.homeo
+
+15
+
+•
+
+El HCl lo secretan solo las células parietales u oxínticas del fundus y el cuerpo, en las
+glándulas oxínticas, junto con factor intrínseco.
+
+•
+
+No hay HCl almacenado: la bomba H+/K+ ATPasa secreta H+ al canalículo, el Cl- lo sigue por
+canales, el HCO3- sale a la sangre en intercambio por Cl- con ayuda de la anhidrasa carbónica,
+y el agua sigue por ósmosis.
+
+•
+
+Secreción canalicular: HCl 150 a 160 mEq/L, pH cercano a 0,8, H+ unas tres millones de veces
+el de la sangre arterial. La salida de HCO3- a la sangre produce la marea alcalina.
+
+•
+
+Tres estimulantes sinérgicos: acetilcolina vagal, que enciende ácido, pepsinógeno y moco;
+gastrina antral G-17 y G-34, que actúa sobre todo vía células ECL; e histamina de las ECL sobre
+receptores H2, el estimulante local más potente.
+
+•
+
+Fases: cefálica cerca del 30% por el vago ante vista, olor y gusto; gástrica cerca del 60% por
+distensión, reflejos y gastrina; intestinal cerca del 10%. Total cercano a 1500 mL diarios.
+
+•
+
+Frenos: somatostatina, ácido antral que apaga la gastrina, reflejo enterogástrico y hormonas
+intestinales como la secretina.
+
+•
+
+El ácido activa el pepsinógeno a pepsina con pH óptimo 1,8 a 3,5, mata bacterias y favorece la
+absorción de hierro y calcio.
+
+•
+
+Sin células parietales: aclorhidria y anemia perniciosa por falta de factor intrínseco y B12. Con
+gastrina sin freno: gastrinoma e hipersecreción ácida.
+
+•
+
+Los inhibidores de la bomba de protones son los antisecretores más potentes porque
+bloquean el paso final común.
+
+DIGESTIÓN QUÍMICA
+•
+
+La digestión química es hidrólisis enzimática: carbohidratos a monosacáridos, proteínas a
+aminoácidos y péptidos pequeños, grasas a ácidos grasos y 2-monoglicéridos.
+
+•
+
+Carbohidratos: ptialina salival y amilasa pancreática hasta maltosa y polímeros pequeños;
+lactasa, sacarasa, maltasa y alfa-dextrinasa del borde en cepillo hasta glucosa, galactosa y
+fructosa.
+
+•
+
+Proteínas: pepsina gástrica a pH 2 a 3 con digestión de colágeno; tripsina, quimotripsina,
+carboxipolipeptidasa y elastasa pancreáticas activadas en cascada desde proenzimas;
+peptidasas del borde en cepillo.
+
+•
+
+Grasas: emulsificación por sales biliares y lecitina con aumento de superficie hasta 1000
+veces; lipasa pancreática; micelas que llevan los productos al enterocito; reesterificación y
+quilomicrones a la linfa. Ácidos grasos cortos y medios directo a la vena porta.
+
+•
+
+Absorción: pliegues, vellosidades y microvellosidades multiplican la superficie. El motor es el
+Na+ con la Na+/K+ ATPasa basolateral.
+
+•
+
+Glucosa y galactosa por SGLT1 con sodio y salida por GLUT2; fructosa por GLUT5 y GLUT2.
+Péptidos y aminoácidos por cotransporte con Na+ y H+.
+
+•
+
+El agua sigue por ósmosis a los solutos: cerca de 8 a 9 litros diarios se reabsorben casi por
+completo entre intestino delgado y colon. La aldosterona aumenta la absorción colónica de
+Na+.
+
+•
+
+Vitaminas liposolubles con micelas y quilomicrones; B12 con factor intrínseco en el íleon
+terminal; calcio regulado por vitamina D e hierro según reservas.
+
+•
+
+Clínica que se deduce: sin lactasa, intolerancia a la lactosa; sin lipasa o bilis, esteatorrea; sin
+factor intrínseco, anemia por B12; y la rehidratación oral funciona por el cotransporte
+Na+-glucosa.
+
+CONTROL DO APETITE
+@By.homeo
+
+16
+
+•
+
+Hambre busca comida, apetite elige qué comer y saciedad detiene la ingesta; el hipotálamo
+integra señales digestivas, hormonales, adiposas y corticales.
+
+•
+
+Núcleos laterales = centro del hambre; núcleos ventromediales = centro de la saciedad; el
+arcuato es el punto de convergencia hormonal.
+
+•
+
+POMC/CART α-MSH MC3R/MC4R disminuye ingesta y aumenta gasto; NPY/AgRP aumenta
+ingesta, reduce gasto y AgRP antagoniza MC4R.
+
+•
+
+Corto plazo, para terminar cada comida: distensión gástrica por el vago, CCK, PYY, GLP-1 e
+insulina producen saciedad; la grelina gástrica del ayuno produce hambre.
+
+•
+
+Largo plazo, para cuidar las reservas: la leptina del adipocito y la insulina basal estimulan
+POMC e inhiben NPY/AgRP.
+
+•
+
+En la obesidad común hay resistencia a la leptina; las mutaciones de POMC y MC4R son la
+causa monogénica más frecuente de obesidad grave temprana.
+
+•
+
+Al bajar de peso cae la leptina, sube el hambre y baja el gasto: el sistema defiende su punto
+de ajuste.
+
+•
+
+Los agonistas de GLP-1 aprovechan esta fisiología: saciedad central y vaciamiento gástrico
+más lento.
+
+•
+
+En la inanición se agota primero el carbohidrato, la grasa sostiene el ayuno y las cetonas
+protegen la proteína.
+
+HÍGADO E ICTERICISS
+•
+
+El lobulillo hepático es la unidad funcional: vena central en el medio, tríadas portales en la
+periferia, sinusoides entre placas de hepatocitos y canalículos biliares entre hepatocitos.
+
+•
+•
+
+La sangre fluye de la periferia al centro y la bilis del centro a la periferia: flujos opuestos.
+
+•
+
+Las células de Kupffer filtran cerca del 99% de las bacterias portales. El espacio de Disse es el
+lugar de intercambio y origen de gran linfa hepática rica en proteínas.
+
+•
+
+Funciones clave: glucostato con glucógeno y gluconeogénesis, metabolismo de lípidos y
+colesterol, urea desde el amonio, albúmina y 90% de las proteínas plasmáticas, factores de
+coagulación dependientes de vitamina K, almacén de vitaminas A, D, B12 y de hierro como
+ferritina, desintoxicación de fármacos y hormonas.
+
+•
+
+La bilis se forma en dos etapas, se concentra en la vesícula y se vacía por CCK. Las sales
+biliares emulsifican grasas, forman micelas y se reciclan por la circulación enterohepática.
+
+•
+
+Bilirrubina: hemo biliverdina indirecta liposoluble unida a albúmina conjugación
+hepática con glucurónico directa hidrosoluble bilis urobilinógeno intestinal
+estercobilina en heces y urobilina en orina.
+
+•
+
+Ictericia con bilirrubina normal de 0,5 mg/dL, visible desde cerca de 1,5 mg/dL según el
+Guyton y evidente entre 2 y 3 mg/dL.
+
+•
+
+Prehepática: hemólisis, sube la indirecta, heces oscuras, sin bilirrubina en orina. Hepática:
+suben ambas. Poshepática: obstrucción, sube la directa, coluria y acolia.
+
+Doble aporte: vena porta cerca de 1050 mL/min con nutrientes y toxinas, y arteria hepática
+cerca de 300 mL/min con oxígeno. Total cerca de 1350 mL/min, 27% del gasto cardíaco.
+
+CIROSSIS
+•
+
+Cirrosis: fibrosis difusa, nódulos de regeneración y distorsión vascular. Es el estadio F4 de la
+fibrosis.
+
+•
+
+Causas principales: alcohol, esteatosis metabólica con obesidad y diabetes tipo 2, hepatitis B
+y C, tóxicos, obstrucción biliar y enfermedades autoinmunes o metabólicas.
+
+@By.homeo
+
+17
+
+•
+
+La célula estrellada activada, que en salud guarda vitamina A, produce colágeno en el espacio
+de Disse y capilariza el sinusoide.
+
+•
+
+Dos grandes vías de daño: hipertensión portal por aumento de resistencia, y pérdida de
+función hepatocitaria.
+
+•
+
+Hipertensión portal clínicamente significativa desde gradiente de 10 mmHg: várices
+esofágicas, esplenomegalia con trombocitopenia, circulación colateral y vasodilatación
+esplácnica.
+
+•
+
+Ascitis: transudación por presión portal alta, hipoalbuminemia y retención renal de sodio y
+agua. GASA mayor o igual a 1,1 g/dL indica hipertensión portal.
+
+•
+
+Encefalopatía: amonio no convertido en urea que intoxica astrocitos, con formación de
+glutamina y edema celular. Va de inversión del sueño a coma.
+
+•
+
+También hay ictericia, coagulopatía, hipoalbuminemia, hipoglucemia, sarcopenia, signos de
+hiperestrogenismo, síndrome hepatorrenal y riesgo de carcinoma hepatocelular.
+
+•
+
+Compensada es sin complicaciones mayores; descompensada es con ascitis, sangrado por
+várices, encefalopatía o ictericia, y cambia el pronóstico.
+
+INSUFICIENCIA HEPÁTICA
+•
+
+Insuficiencia hepática: pérdida de síntesis, excreción y desintoxicación suficiente para
+mantener la homeostasis. Es un síndrome multisistémico.
+
+•
+
+Aguda: hígado antes sano, días a semanas, coagulopatía más encefalopatía, riesgo de edema
+cerebral. Ejemplo clásico: paracetamol.
+
+•
+
+Crónica: cirrosis descompensada con hipertensión portal, ascitis, várices, encefalopatía e
+ictericia. Crónica reagudizada: un desencadenante precipita falla multiorgánica.
+
+•
+
+Desintoxicación: el amonio no se convierte en urea, intoxica astrocitos con formación de
+glutamina y edema, y produce encefalopatía hasta coma. También se acumulan fármacos y
+hormonas.
+
+•
+
+Síntesis: caen albúmina con edema y ascitis, factores de coagulación con INR prolongado, y
+se pierde el control de glucosa con hipoglucemia.
+
+•
+
+Excreción: ictericia con ambas fracciones de bilirrubina, coluria, prurito y mala absorción de
+grasas y vitaminas A, D, E y K.
+
+•
+
+Circulación y riñón: hipertensión portal, vasodilatación esplácnica, retención de sodio y agua,
+hiponatremia dilucional y síndrome hepatorrenal. Infecciones frecuentes por falla del filtro de
+Kupffer.
+
+•
+
+La hemostasia está rebalanceada pero inestable: puede haber sangrado o trombosis pese al
+INR alto.
+
+•
+
+Gravedad con INR, bilirrubina, albúmina, encefalopatía, ascitis, creatinina y sodio, escalas
+Child- Pugh y MELD, y trasplante como tratamiento definitivo si no hay recuperación.
+
+REPASSO 01
+•
+
+Presión pleural: cerca de -5 cm H₂O en CRF y más negativa, cerca de -7 a -7,5 cm H₂O, durante
+la inspiración tranquila.
+
+•
+
+Espiración forzada: intercostales internos y músculos abdominales; la espiración tranquila es
+pasiva.
+
+•
+•
+
+Volúmenes: CRF = VRE + VR; el índice de Tiffeneau (VEF₁/CVF) cae en el patrón obstructivo.
+Control respiratorio: el centro neumotáxico acorta la inspiración y aumenta la frecuencia; el
+CO₂ actúa sobre todo por H⁺ en la zona quimiosensible central; Hering-Breuer nace de
+mecanorreceptores de bronquios y bronquiolos.
+
+@By.homeo
+
+18
+
+•
+
+Curva de la Hb a la derecha: acidosis, aumento de PCO₂, fiebre y aumento de 2,3-BPG; a la
+izquierda: alcalosis e hipotermia.
+
+•
+
+Surfactante: neumocitos tipo II, disminuye la tensión superficial según Laplace y evita el
+colapso alveolar; receptores β₂ bronquiales producen broncodilatación.
+
+•
+•
+
+PCO₂ venosa mixta: cerca de 45 mmHg; la arterial es cerca de 40 mmHg.
+
+•
+
+Agua libre: clearance positivo = orina diluida; con deprivación de agua sube la ADH y el
+clearance se vuelve negativo.
+
+•
+
+Ácido-base: el amonio es el sistema renal adaptable más importante para excretar H⁺ y
+generar HCO₃⁻ nuevo; la diarrea produce acidosis metabólica por pérdida de HCO₃⁻.
+
+•
+
+Digestivo: CCK responde a grasa y proteínas y retrasa el vaciamiento gástrico; el pepsinógeno
+lo secretan las células principales; los movimientos de masa propulsan el contenido del colon
+hacia el recto; las ondas lentas son el ritmo eléctrico básico, no contracciones.
+
+•
+
+Saliva basal: Na⁺ y Cl⁻ bajos, cerca de 15 mEq/L; K⁺ cerca de 30 mEq/L, unas siete veces el
+plasma; HCO₃⁻ 50 a 70 mEq/L en valor absoluto.
+
+•
+
+Hígado: factores vitamina K dependientes II, VII, IX y X; la ictericia hepática da coluria y heces
+hipocolóricas.
+
+Riñón: fracción de filtrado = FG/FPR, cerca de 0,20; el acoplamiento glomerulotubular
+mantiene cerca del 65% de reabsorción proximal de NaCl y agua; el líquido que sale de la
+rama ascendente gruesa es hipotónico, aunque el intersticio medular sea hipertónico.
+
+REPASSO 02
+•
+
+Presión pleural: cerca de -5 cm H₂O en CRF y más negativa, cerca de -7 a -7,5 cm H₂O, durante
+la inspiración tranquila.
+
+•
+
+Espiración forzada: intercostales internos y músculos abdominales; la espiración tranquila es
+pasiva.
+
+•
+•
+
+Volúmenes: CRF = VRE + VR; el índice de Tiffeneau (VEF₁/CVF) cae en el patrón obstructivo.
+
+•
+
+Curva de la Hb a la derecha: acidosis, aumento de PCO₂, fiebre y aumento de 2,3-BPG; a la
+izquierda: alcalosis e hipotermia.
+
+•
+
+Surfactante: neumocitos tipo II, disminuye la tensión superficial según Laplace y evita el
+colapso alveolar; receptores β₂ bronquiales producen broncodilatación.
+
+•
+•
+
+PCO₂ venosa mixta: cerca de 45 mmHg; la arterial es cerca de 40 mmHg.
+
+•
+
+Agua libre: clearance positivo = orina diluida; con deprivación de agua sube la ADH y el
+clearance se vuelve negativo.
+
+•
+
+Ácido-base: el amonio es el sistema renal adaptable más importante para excretar H⁺ y
+generar HCO₃⁻ nuevo; la diarrea produce acidosis metabólica por pérdida de HCO₃⁻.
+
+•
+
+Digestivo: CCK responde a grasa y proteínas y retrasa el vaciamiento gástrico; el pepsinógeno
+lo secretan las células principales; los movimientos de masa propulsan el contenido del colon
+hacia el recto; las ondas lentas son el ritmo eléctrico básico, no contracciones.
+
+•
+
+Saliva basal: Na⁺ y Cl⁻ bajos, cerca de 15 mEq/L; K⁺ cerca de 30 mEq/L, unas siete veces el
+plasma; HCO₃⁻ 50 a 70 mEq/L en valor absoluto.
+
+Control respiratorio: el centro neumotáxico acorta la inspiración y aumenta la frecuencia; el
+CO₂ actúa sobre todo por H⁺ en la zona quimiosensible central; Hering-Breuer nace de
+mecanorreceptores de bronquios y bronquiolos.
+
+Riñón: fracción de filtrado = FG/FPR, cerca de 0,20; el acoplamiento glomerulotubular
+mantiene cerca del 65% de reabsorción proximal de NaCl y agua; el líquido que sale de la
+rama ascendente gruesa es hipotónico, aunque el intersticio medular sea hipertónico.
+
+@By.homeo
+
+19
+
+•
+
+Hígado: factores vitamina K dependientes II, VII, IX y X; la ictericia hepática da coluria y heces
+hipocolóricas.
+
+3ª ERA
+SISTEMA NERVIOSO (NEURONA)
+•
+
+El sistema nervioso tiene una parte sensorial, una parte motora con efectores, y la
+integración entre ambas. Hay de 80.000 a 100.000 millones de neuronas.
+
+•
+
+Niveles de función: medular (reflejos y marcha), subcortical (funciones subconscientes) y
+cortical (memoria y pensamiento).
+
+•
+
+La sinapsis química es la principal del sistema nervioso central, es unidireccional y usa
+neurotransmisores; la eléctrica usa uniones en hendidura y es rápida y bidireccional.
+
+•
+
+La liberación depende del Ca2+: potencial de acción, apertura de canales de calcio, fusión
+vesicular por proteínas SNARE, liberación, acción sobre el receptor y terminación de la señal.
+
+•
+
+Receptores ionotrópicos: rápidos, canales catiónicos excitadores o aniónicos inhibidores.
+Receptores metabotrópicos: proteínas G y segundos mensajeros, lentos y prolongados.
+
+•
+
+Transmisores pequeños rápidos: glutamato excitador principal, GABA y glicina inhibidores,
+acetilcolina, noradrenalina, dopamina y serotonina moduladores. Los neuropéptidos son
+lentos, potentes y de efecto prolongado.
+
+•
+
+Potencial de reposo del soma: -65 mV. Umbral: unos -45 mV. Un solo terminal produce un
+EPSP de 0,5 a 1 mV, así que se necesita sumación espacial y temporal.
+
+•
+
+EPSP acerca al umbral, IPSP aleja, facilitación prepara el disparo y la inhibición presináptica
+por GABA afina las vías sensoriales.
+
+•
+
+La transmisión sináptica se fatiga, se abole con hipoxia, aumenta con alcalosis y cafeína,
+disminuye con acidosis y anestésicos, y tiene un retardo mínimo de unos 0,5 milisegundos.
+
+SENSIBILIDAD 01 Y 02
+•
+
+Cinco tipos de receptores: mecanorreceptores, termorreceptores, nociceptores,
+electromagnéticos y quimiorreceptores, cada uno con su estímulo adecuado y su línea
+marcada.
+
+•
+
+El estímulo produce un potencial receptor; su amplitud codifica la intensidad como frecuencia
+de potenciales de acción y número de fibras activadas.
+
+•
+
+Adaptación rápida informa cambios (Pacini, Meissner); adaptación lenta informa estados
+constantes (Merkel, Ruffini, husos). Los nociceptores casi no se adaptan.
+
+•
+
+Fibras: A alfa propiocepción, A beta tacto fino, A delta dolor rápido y frío, C dolor lento y calor,
+con velocidades de 0,5 a 120 m/seg.
+
+•
+
+Vía dorsal-lemnisco: tacto fino, vibración y posición, cruza en el bulbo, alta precisión. Vía
+anterolateral: dolor, temperatura y tacto grosero, cruza en la médula, baja precisión.
+
+•
+
+Dolor rápido A delta, 0,1 segundos, localizado, glutamato. Dolor lento C, 1 segundo o más,
+sordo y quemante, sustancia P y químicos como bradicinina.
+
+•
+
+Sistema de analgesia: sustancia gris periacueductal, núcleo magno del rafe con serotonina e
+interneuronas con encefalina que bloquean el asta dorsal.
+
+•
+
+Dolor referido por convergencia viscerosomática; dolor visceral difuso por isquemia,
+distensión y espasmo.
+
+•
+
+Receptores de frío más numerosos que los de calor; por encima de unos 45 °C manda el
+nociceptor y la sensación es dolor.
+
+@By.homeo
+
+20
+
+REFLEJO
+•
+
+La médula contiene programas motores completos; el encéfalo envía comandos que los
+activan o modulan. La sustancia gris integra y las motoneuronas anteriores son la vía final
+común.
+
+•
+
+Motoneuronas alfa (14 micrómetros) contraen el músculo extrafusal; las gamma (5
+micrómetros) ajustan la sensibilidad del huso. Las interneuronas son 30 veces más
+numerosas y procesan casi toda la información; las células de Renshaw producen inhibición
+lateral.
+
+•
+
+El huso muscular detecta longitud: terminación primaria Ia (17 micrómetros, 70 a 120 m/s)
+con respuestas estática y dinámica; terminación secundaria II (8 micrómetros) solo estática.
+Gamma-d potencia lo dinámico y gamma-s lo estático.
+
+•
+
+El reflejo miotático es monosináptico, se opone a cambios bruscos de longitud, mantiene la
+contracción constante y amortigua el movimiento. La coactivación alfa-gamma mantiene el
+huso operativo durante la contracción voluntaria.
+
+•
+
+El órgano tendinoso de Golgi detecta tensión (10 a 15 fibras por órgano, aferencia Ib de 16
+micrómetros) e inhibe al propio músculo: retroalimentación negativa, reacción de
+alargamiento e igualación de fuerzas.
+
+•
+
+El reflejo flexor nociceptivo es polisináptico, con divergencia, inhibición recíproca, fatiga y
+posdescarga de 0,1 a 3 segundos. El extensor cruzado aparece a los 200 a 500 milisegundos y
+sostiene el cuerpo.
+
+•
+
+La médula integra postura y locomoción rítmica por inhibición recíproca mutua, incluso sin
+aferencias sensoriales.
+
+•
+
+El reflejo en masa puede elevar la presión sistólica por encima de 200 mm Hg y es la base de
+la disreflexia autonómica.
+
+•
+
+El shock medular es silencio reflejo e hipotensión (hasta 40 mm Hg) por pérdida de
+facilitación descendente; la recuperación tarda semanas a meses en humanos y puede
+terminar en hiperreflexia y espasticidad.
+
+SISTEMA MOTOR
+•
+
+La motoneurona alfa es la vía final común; la gamma regula la sensibilidad del huso. Las
+interneuronas y las células de Renshaw integran y enfocan la señal medular.
+
+•
+
+El tono depende del reflejo de estiramiento del huso, facilitado por el encéfalo, y del freno del
+órgano tendinoso de Golgi ante la tensión.
+
+•
+
+Corteza motora: primaria ejecuta con mapa topográfico, premotora organiza patrones
+complejos y suplementaria coordina movimientos bilaterales y posturales.
+
+•
+
+Vía corticoespinal: 30% primaria, 30% premotora y suplementaria, 40% somatosensorial. Pasa
+por la cápsula interna, cruza en las pirámides bulbares y controla sobre todo el movimiento
+fino distal. Las células de Betz son unas 34.000 de más de 1 millón de fibras.
+
+•
+
+La vía corticorrubroespinal es la ruta accesoria del sistema lateral para movimientos finos,
+sobre todo del miembro superior.
+
+•
+
+Tronco encefálico: sistema reticular pontino excitador y bulbar inhibidor del tono
+antigravitatorio, con los núcleos vestibulares sosteniendo postura y equilibrio.
+
+•
+
+Descerebración igual a excitación sin freno igual a rigidez extensora. La espasticidad del ictus
+sigue la misma lógica parcial.
+
+•
+
+Lesión de motoneurona superior: espasticidad, hiperreflexia, clonus, Babinski, atrofia leve.
+Lesión de motoneurona inferior: flacidez, arreflexia, atrofia marcada y fasciculaciones.
+
+@By.homeo
+
+21
+
+TRONCO • APARATO VESTIBULAR
+•
+
+El tronco encefálico, bulbo, protuberancia y mesencéfalo, controla respiración, sistema
+cardiovascular, parte del tubo digestivo, movimientos estereotipados, equilibrio y
+movimientos oculares.
+
+•
+
+Los núcleos reticulares pontinos excitan músculos antigravitatorios y los bulbares los inhiben;
+su antagonismo regulado permite estar de pie sin rigidez.
+
+•
+
+Los núcleos vestibulares excitan selectivamente músculos antigravitatorios por tractos
+vestibuloespinales lateral y medial.
+
+•
+
+La rigidez de descerebración aparece cuando se pierde la entrada superior al sistema bulbar
+inhibidor y domina el pontino excitador.
+
+•
+
+Las máculas de utrículo y sáculo detectan gravedad y aceleración lineal con estatoconias 2 a 3
+veces más densas que el líquido circundante.
+
+•
+
+Cada célula ciliada tiene unos 100 estereocilios y un cinocilio; doblarse hacia el cinocilio
+despolariza y alejarse hiperpolariza, con descarga de reposo de unos 100 impulsos por
+segundo.
+
+•
+
+Los conductos semicirculares, en los tres planos, detectan rotación por inercia de la endolinfa
+y doblamiento de la cúpula; se adaptan en segundos y responden al revés al detener el giro.
+
+•
+
+La función semicircular es predictiva: avisa que el desequilibrio ocurrirá y permite
+correcciones anticipatorias, con ayuda del cerebelo floculonodular.
+
+•
+
+El reflejo vestíbulo-ocular mueve los ojos igual y opuesto a la cabeza mediante núcleos
+vestibulares y fascículo longitudinal medial; el nistagmo combina fase lenta vestibular y fase
+rápida correctora, y se nombra por la fase rápida.
+
+•
+
+El equilibrio integra vestíbulo, propiocepción cervical y corporal, presión plantar y visión;
+cerrar los ojos desenmascara déficits vestibulares o propioceptivos.
+
+CEREBELO
+•
+
+El cerebelo no inicia el movimiento ni causa parálisis al perderse: compara lo pretendido con
+lo real, corrige al instante, planifica lo siguiente y aprende del error.
+
+•
+
+Organización: vermis (axial), zona intermedia (miembros distales), zona lateral (planificación
+secuencial) y floculonodular (equilibrio). Corteza de 17 por 120 cm plegada sobre los núcleos
+profundos.
+
+•
+
+Entradas: corticopontocerebelosa, olivocerebelosa, vestibulocerebelosa y reticulocerebelosa;
+desde la periferia, espinocerebeloso dorsal (estado real) y ventral (copia eferente), hasta 120
+m/s.
+
+•
+
+Salidas por los núcleos profundos: fastigial (equilibrio y postura), interpósito
+(agonista-antagonista distal) y dentado (secuencias corticales).
+
+•
+
+Unidad funcional repetida 30 millones de veces: célula de Purkinje inhibitoria sobre la célula
+nuclear profunda. Fibras trepadoras (oliva, espiga compleja, error y aprendizaje) y musgosas
+(células granulares, fibras paralelas, espiga simple).
+
+•
+
+El circuito produce encendido rápido del agonista y apagado temporizado por inhibición
+retardada de Purkinje: la base de la amortiguación y de los movimientos balísticos.
+
+•
+
+Tres niveles: vestibulocerebelo (equilibrio anticipatorio), espinocerebelo (retroalimentación
+distal) y cerebrocerebelo (planificación, secuencia y tiempo, incluida la predicción
+extramotora).
+
+•
+
+Clínica: ataxia, dismetría, pasar de largo, temblor intencional, disdiadococinesia, disartria,
+nistagmo cerebeloso e hipotonía ipsilateral, sin parálisis. También funciones cognitivas y
+afectivas.
+
+@By.homeo
+
+22
+
+GANGLIOS DE LA BASE
+•
+
+Los ganglios basales son un sistema motor accesorio: entrada desde la corteza, salida de
+vuelta a la corteza por el tálamo. Componentes: estriado (caudado y putamen), globo pálido,
+sustancia negra y núcleo subtalámico, alrededor de la cápsula interna.
+
+•
+
+Circuito del putamen: patrones aprendidos subconscientes, con retorno a la corteza motora
+primaria. Circuito del caudado: control cognitivo de secuencias de 5 segundos o más, con
+retorno a áreas prefrontal, premotora y suplementaria. También temporización y escalado
+del movimiento.
+
+•
+
+La salida del GPi es GABAérgica y frena tónicamente al tálamo. Vía directa: inhibe al GPi,
+desinhibe el tálamo y facilita el movimiento. Vía indirecta: por pálido externo y subtalámico
+excita al GPi y frena el movimiento.
+
+•
+
+La dopamina nigroestriada facilita el movimiento por dos lados: D1 excita la vía directa y D2
+inhibe la indirecta. GABA, acetilcolina, glutamato, serotonina, noradrenalina y encefalina
+completan el balance.
+
+•
+
+Parkinson: degeneración de la sustancia negra compacta, rigidez, temblor de reposo de 3 a 6
+ciclos por segundo, acinesia e inestabilidad postural. La L-dopa cruza la barrera
+hematoencefálica y la dopamina no; los inhibidores de la monoaminooxidasa prolongan la
+dopamina liberada.
+
+•
+
+Huntington: autosómico dominante, repeticiones CAG en la huntingtina, inicio a los 30 a 40
+años, corea por pérdida GABAérgica estriatal y demencia por pérdida colinérgica.
+
+•
+
+Atetosis por lesión del globo pálido, hemibalismo contralateral por lesión subtalámica y corea
+por lesiones del putamen o degeneración estriatal: quitar piezas del freno libera movimiento
+involuntario.
+
+MEMORIA
+•
+
+Recordar es reactivar huellas de memoria, vías sinápticas facilitadas o inhibidas por la
+experiencia.
+
+•
+
+La habituación es memoria negativa por debilitamiento sináptico; la sensibilización es
+memoria positiva por facilitación ante estímulos importantes.
+
+•
+
+Por duración: corto plazo de segundos a minutos, intermedia de días a semanas y largo plazo
+de años o toda la vida; la memoria de trabajo prefrontal usa datos a corto plazo para razonar.
+
+•
+
+Por contenido: declarativa, verbal y simbólica, dependiente del hipocampo para formarse; y
+de habilidades, motora y por repetición física, conservada sin hipocampo.
+
+•
+
+La memoria a corto plazo típica retiene 7 a 10 datos mientras se ensayan, por circuitos
+reverberantes o cambios presinápticos breves.
+
+•
+
+En Aplysia, la facilitación sigue la vía serotonina, cAMP, PKA, cierre de canales de K+, potencial
+prolongado, mayor entrada de Ca2+ y mayor liberación de transmisor.
+
+•
+
+La LTP es el fortalecimiento duradero de sinapsis activas en coincidencia, modelo celular de la
+huella, especialmente en hipocampo.
+
+•
+
+La memoria a largo plazo requiere cambios estructurales y síntesis de proteínas: más
+vesículas, más sitios y terminales de liberación y espinas dendríticas modificadas.
+
+•
+
+La consolidación tarda 5 a 10 minutos como mínimo y 1 hora o más para ser fuerte; el ensayo
+la acelera y la conmoción o anestesia profunda pueden impedirla.
+
+•
+
+Lesión hipocampal produce amnesia anterógrada declarativa; daño talámico puede afectar la
+búsqueda y producir sobre todo amnesia retrógrada.
+
+SISTENA LÍMBICO
+@By.homeo
+
+23
+
+•
+
+El sistema límbico es el circuito de conducta emocional e impulsos motivacionales; el
+hipotálamo, con solo unos 4 gramos y menos del 1% de la masa cerebral, es su cuartel
+general vegetativo, endocrino y emocional.
+
+•
+
+El área reticular excitadora bulborreticular mantiene la corteza despierta, con
+retroalimentación positiva corteza-tronco; el área inhibidora bulbar y la serotonina frenan la
+activación.
+
+•
+
+Moduladores: noradrenalina del locus cerúleo excita en general; dopamina de sustancia
+negra a caudado-putamen, cuya pérdida causa Parkinson; serotonina del rafe inhibe, suprime
+dolor en médula y ayuda al sueño; acetilcolina gigantocelular excita y despierta.
+
+•
+
+Anatomía: septum, área paraolfatoria, tálamo anterior, ganglios basales, hipocampo y
+amígdala rodean al hipotálamo; la corteza límbica en anillo comunica neocorteza con
+estructuras profundas. El haz prosencefálico medial es la línea troncal con el tronco.
+
+•
+
+Hipotálamo vegetativo: posterior-lateral sube presión y frecuencia, preóptico las baja y regula
+temperatura; supraóptico libera vasopresina para conservar agua; paraventricular libera
+oxitocina; lateral es hambre y sed, ventromedial es saciedad; hormonas liberadoras e
+inhibidoras controlan la hipófisis anterior.
+
+•
+
+El núcleo supraquiasmático, unas 20.000 neuronas sobre el quiasma óptico, es el reloj
+maestro circadiano, sincronizado por luz vía tracto retinohipotalámico, con bucle
+CLOCK-BMAL1 y PER-CRY.
+
+•
+
+Recompensa: haz prosencefálico medial, hipotálamo lateral y ventromedial. Castigo:
+sustancia gris central periacueductal y zonas periventriculares. El castigo y el miedo pueden
+inhibir por completo el placer.
+
+•
+
+Ira es el patrón de castigo-defensa con piloerección, pupilas dilatadas y ataque; recompensa
+produce placidez y mansedumbre.
+
+•
+
+Aprendizaje: lo indiferente se habitúa y se olvida; lo recompensante o castigante se refuerza y
+se recuerda. El sistema límbico desecha más del 99% de la información y selecciona lo
+importante.
+
+•
+
+Amígdala asigna valor afectivo y miedo; hipocampo decide importancia y ayuda a pasar
+memoria a corto plazo a largo plazo. La lesión temporal anterior bilateral con amígdalas
+produce el síndrome de Klüver-Bucy.
+
+SUENO
+•
+•
+
+El sueño es un estado de inconsciencia reversible con estímulos; eso lo diferencia del coma.
+
+•
+
+El sueño profundo N3 (ondas delta) predomina al inicio de la noche; el REM se alarga hacia el
+amanecer.
+
+•
+
+Ondas del EEG: alfa (8-13, reposo con ojos cerrados), beta (más de 14, vigilia alerta y REM),
+theta (4-7) y delta (menos de 3,5, sueño profundo).
+
+•
+
+El sueño es un proceso inhibitorio activo: núcleos del rafe (serotonina), núcleo del tracto
+solitario y regiones del diencéfalo.
+
+•
+
+El REM depende de neuronas REM-ON colinérgicas; las REM-OFF (serotonina y noradrenalina)
+lo frenan.
+
+•
+•
+
+La orexina hipotalámica estabiliza la vigilia; su pérdida causa narcolepsia con cataplejía.
+
+Hay dos grandes tipos que se alternan cada ~90 minutos: no REM (ondas lentas, reparador,
+~75%) y REM (cerebro activo, atonía muscular, sueños vívidos, ~25%).
+
+El núcleo supraquiasmático es el reloj circadiano de 24 horas y regula la melatonina pineal
+nocturna.
+
+@By.homeo
+
+24
+
+•
+
+Dormir restaura la homeostasis neuronal: sin sueño se deterioran el pensamiento, la
+memoria y la salud.
+
+SNA
+•
+
+El SNA controla funciones viscerales con gran rapidez: puede duplicar frecuencia cardíaca en
+3 a 5 segundos y presión arterial en 10 a 15 segundos.
+
+•
+
+Toda vía autonómica tiene neurona preganglionar colinérgica y neurona posganglionar:
+parasimpática colinérgica y simpática noradrenérgica, salvo sudoríparas.
+
+•
+
+Simpático toracolumbar T1 a L2, ganglios en cadena y prevertebrales; parasimpático
+craneosacro III, VII, IX, X y S2 a S3, ganglios en la pared del órgano y vago con cerca del 75%
+de las fibras.
+
+•
+
+La ACh se destruye por acetilcolinesterasa en segundos; la noradrenalina se retira sobre todo
+por recaptación, 50% a 80%, y por difusión.
+
+•
+
+Receptores colinérgicos: muscarínicos con proteína G en efectores y nicotínicos canal iónico
+en ganglios y placa motora.
+
+•
+
+Receptores adrenérgicos: α1, α2, β1, β2 y β3. Noradrenalina actúa sobre todo en alfa;
+adrenalina, en alfa y beta casi por igual.
+
+•
+
+El efecto por órgano depende del receptor: simpático dilata pupila y bronquios, acelera y
+fortalece el corazón, frena el intestino y retiene orina; parasimpático hace miosis, secreta,
+frena el corazón, mueve el intestino, vacía la vejiga y produce erección.
+
+•
+
+La médula suprarrenal secreta cerca de 80% adrenalina y 20% noradrenalina, con efectos 5 a
+10 veces más prolongados que la estimulación nerviosa directa.
+
+•
+
+El tono autonómico permite subir o bajar la actividad con un solo sistema; tras denervación
+aparece hipersensibilidad por aumento de receptores.
+
+•
+
+La descarga en masa simpática produce la respuesta de lucha o huida; el parasimpático suele
+actuar de forma localizada.
+
+•
+
+El control central integra corteza límbica, hipotálamo, tronco encefálico y médula, con reflejos
+como el barorreceptor, la micción, la defecación y los sexuales.
+
+LCR • CIRCULACIÓN CEREBRAL
+•
+
+Flujo cerebral normal: 50 a 65 mL/100 g/min, total 750 a 900 mL/min; el cerebro es el 2% del
+peso y recibe el 15% del gasto cardíaco en reposo.
+
+•
+
+Regulación metabólica: CO2 y H+ dilatan, un aumento del 70% de PCO2 arterial casi duplica el
+flujo; la falta de O2 dilata, con consumo de 3,5 mL/100 g/min; los astrocitos acoplan actividad
+neuronal y flujo local, que puede cambiar 100% a 150% en segundos.
+
+•
+
+Autorregulación: flujo casi constante entre presión arterial media de unos 60 y 150 mmHg. En
+hipertensión crónica la curva se desplaza a la derecha. El simpático protege sobre todo frente
+a presiones excepcionalmente altas.
+
+•
+
+Accidente isquémico por placa y coágulo; hemorrágico en 15% a 20% de los casos, con
+hipertensión como factor principal.
+
+•
+
+LCR: volumen unos 150 mL en una cavidad de 1.600 a 1.700 mL; se forman 500 mL/día, dos
+tercios o más en plexos coroideos. Recorrido: ventrículos laterales, Monro, tercer ventrículo,
+acueducto de Silvio, cuarto ventrículo, Magendie y Luschka, espacio subaracnoideo y
+vellosidades aracnoideas a senos venosos.
+
+•
+
+Composición controlada: cloruro 15% mayor, potasio 40% menor y glucosa 30% menor que
+en plasma. Los espacios perivasculares son el sistema linfático especializado del cerebro.
+
+@By.homeo
+
+25
+
+•
+
+Presión normal del LCR en horizontal: unos 130 mm de agua (10 mmHg), rango 65 a 195. Las
+vellosidades actúan como válvulas cuando la presión supera en unos 1,5 mmHg la del seno
+venoso. En enfermedad puede llegar a 500 mm de agua.
+
+•
+
+Hidrocefalia no comunicante por bloqueo intraventricular, como el acueducto; comunicante
+por bloqueo subaracnoideo o de absorción en vellosidades.
+
+•
+
+Barreras sangre-LCR y sangre-cerebro: muy permeables a agua, gases y liposolubles; casi
+impermeables a proteínas y moléculas grandes no liposolubles. Excepciones: áreas del
+hipotálamo, pineal y área postrema.
+
+•
+
+Edema cerebral comprime vasos, baja flujo y ATP, hincha células y se autoperpetúa; manitol
+osmótico y drenaje ventricular rompen el círculo.
+
+•
+
+Metabolismo neuronal dependiente de oxígeno y glucosa minuto a minuto, con solo unos 2
+minutos de glucógeno; sin flujo, inconsciencia en 5 a 10 segundos. La captación neuronal de
+glucosa no depende de insulina.
+
+VISION
+•
+
+El poder total del ojo es de 59 dioptrías; cerca de dos tercios vienen de la córnea y el cristalino
+aporta unas 20, variables con la acomodación (hasta 14 dioptrías en el niño, casi 0 a los 70
+años: presbicia).
+
+•
+
+Pupila de 1,5 a 8 mm: regula la luz unas 30 veces y aumenta la profundidad de foco al
+cerrarse.
+
+•
+
+Hiperopía: foco detrás de la retina, lente convexa. Miopía: foco delante, lente cóncava.
+Astigmatismo: dos planos con focos distintos, lente cilíndrica.
+
+•
+
+Humor acuoso: se forma en los procesos ciliares y sale por la malla trabecular al canal de
+Schlemm; presión intraocular normal de unos 15 mmHg. Su bloqueo causa glaucoma.
+
+•
+
+Bastones (rodopsina, luz tenue, blanco y negro) y conos (color, detalle, fóvea). La luz convierte
+11-cis retinal en todo-trans, activa transducina y fosfodiesterasa, cae el cGMP, se cierran
+canales de sodio y el fotorreceptor se hiperpolariza de 40 a 70/80 mV.
+
+•
+
+Adaptación total de 500.000 a 1 millón de veces: fotoquímica, pupilar y neural. Color por tres
+conos con picos en 445, 535 y 570 nm.
+
+•
+
+Retina: 100 millones de bastones y 3 millones de conos convergen en 1,6 millones de
+ganglionares; sistemas M (movimiento) y P (detalle y color), inhibición lateral y vías ON/OFF.
+
+•
+
+Vía: nervio óptico quiasma (cruzan las fibras nasales) tracto óptico geniculado lateral (6
+capas) radiación óptica corteza visual primaria (V1), con vías dorsal de
+posición/movimiento y ventral de detalle/color.
+
+•
+
+Reflejo pupilar a la luz por núcleos pretectales y núcleo de Edinger-Westphal; respuesta de
+cerca con acomodación, convergencia y miosis; lesión simpática produce síndrome de
+Horner.
+
+@By.homeo
+
+26
+
+GUSTO • OLFATO
+•
+
+Gusto: cinco sensaciones primarias (ácido, salado, dulce, amargo, umami). El amargo tiene el
+umbral más bajo (quinina 0,000008 M) como defensa contra toxinas; ceguera gustativa para
+feniltiocarbamida en el 15% a 30% de las personas.
+
+•
+
+Botones gustativos: 3.000 a 10.000 en el adulto, unas 100 células por botón, renovación cada
+unos 10 días, en papilas caliciformes, foliadas y fungiformes, paladar y epiglotis. Liberan ATP,
+y serotonina en el caso ácido.
+
+•
+
+Transducción gustativa: salado y ácido por canales iónicos (ENaC, KIR2.1, otopetrina 1); dulce
+T1R2+T1R3, umami T1R1+T1R3 y amargo con unos 30 receptores T2R, todos acoplados a
+proteína G. El potencial de receptor es proporcional al logaritmo de la concentración.
+
+•
+
+Vía gustativa: VII (dos tercios anteriores), IX (tercio posterior) y X (faringe) núcleos del tracto
+solitario tálamo ventral posteromedial ínsula anterior y opérculo frontal. Reflejos salivales
+desde el tronco encefálico y adaptación casi completa en un minuto, mitad periférica y mitad
+central.
+
+•
+
+Olfato: unos 100 millones de neuronas bipolares con 4 a 25 cilios, moco de las glándulas de
+Bowman. Al menos 100 sensaciones primarias y quizá 1000 tipos de receptores; umbrales
+ínfimos y rango de intensidad estrecho, de 10 a 50 veces el umbral.
+
+•
+
+Transducción olfatoria: receptor acoplado a proteína G adenilil ciclasa cAMP canal de
+sodio despolarización de 55 a 30 mV o menos, con 20 a 30 potenciales de acción por
+segundo.
+
+•
+
+Vía olfatoria: par I por la lámina cribosa glomérulos del bulbo (25.000 axones por
+glomérulo, 25 células mitrales y 60 en penacho) áreas olfatorias medial (primitiva, límbica) y
+lateral (aprendida y consciente), más vía nueva por tálamo a corteza orbitofrontal. Adaptación
+central por inhibición centrífuga sobre el bulbo.
+
+SENTIDOS QUÍMICOS
+•
+
+Los sentidos químicos separan alimentos nutritivos de sustancias desagradables o letales,
+activan la digestión y están ligados a emociones y conducta.
+
+•
+
+Hay 5 sabores básicos: ácido (H+), salado (sobre todo Na+), dulce, amargo (alcaloides) y
+umami (L- glutamato, proteínas).
+
+•
+
+El umbral más bajo es el del amargo (quinina 0,000008 M): defensa frente a toxinas. Hay
+3.000 a 10.000 botones gustativos, con células que se renuevan cada unos 10 días.
+
+•
+
+Transducción gustativa: salado por canal tipo ENaC y ácido por canales sensibles a H+; dulce
+T1R2/ T1R3, umami T1R1/T1R3 y amargo familia T2R (unos 30), por proteína G y segundos
+mensajeros. Salida: serotonina en ácido y ATP en los demás.
+
+•
+
+Vía gustativa: VII, IX y X núcleos del tracto solitario tálamo ventral posteromedial corteza
+insular-opercular. Reflejos salivales desde el tronco encefálico.
+
+•
+
+La preferencia gustativa es sobre todo central y cambia con las necesidades del cuerpo y con
+la experiencia: aversión aprendida tras enfermar.
+
+•
+
+Olfato: unos 100 millones de neuronas bipolares, membrana de unos 5 cm², cilios en el moco
+de las glándulas de Bowman. Transducción: receptor acoplado a proteína G adenilil ciclasa
+AMPc canal de Na+ despolarización de 55 mV hacia 30 mV y 20-30 impulsos/seg.
+
+•
+
+Codificación olfatoria combinatoria: al menos 100 sensaciones primarias y hasta 1.000 tipos
+de receptores. Umbral bajísimo, pero intensidad máxima ya a 10-50 veces el umbral: importa
+detectar presencia.
+
+@By.homeo
+
+27
+
+•
+
+Vía olfatoria: glomérulos del bulbo área medial primitiva y área lateral; paleocorteza
+temporal sin pasar primero por el tálamo y vía nueva por tálamo dorsomedial a corteza
+orbitofrontal.
+
+•
+
+Adaptación: en gusto y olfato la sensación se extingue en aproximadamente un minuto, pero
+el receptor explica solo una parte. La mayor parte es adaptación central, en el olfato por
+inhibición centrífuga sobre las células granulares del bulbo.
+
+ENDOCRINO 01
+•
+
+Hormona: mensajero químico que viaja por la sangre y actúa sobre células con receptor
+específico, a concentraciones de picogramos a microgramos por mililitro.
+
+•
+•
+
+Sin receptor no hay respuesta, aunque la hormona esté muy alta.
+
+•
+
+Transporte: péptidos y catecolaminas viajan libres; esteroides y tiroideas viajan unidos a
+proteínas y solo la fracción libre actúa.
+
+•
+
+Vida media: catecolaminas 10 a 15 segundos; angiotensina II menos de 1 minuto; esteroides
+suprarrenales 20 a 100 minutos; tiroideas 1 a 6 días.
+
+•
+
+Receptores de membrana: proteína G (7 pasos, GDP/GTP), tirosina quinasa (insulina) y
+JAK-STAT (GH, prolactina). Segundos mensajeros: AMPc, IP3/DAG-calcio y calcio-calmodulina.
+
+•
+•
+
+Receptores intracelulares: modifican la transcripción génica; efecto lento y duradero.
+
+•
+
+Feedback negativo es la regla: la hormona final frena hipotálamo e hipófisis. Feedback
+positivo es la excepción: pico de LH en la ovulación y oxitocina en el parto.
+
+•
+
+Razonamiento de examen: periférica baja + trópica alta = falla la glándula; periférica baja +
+trópica baja = falla hipófisis o hipotálamo; periférica alta + trópica suprimida = exceso
+autónomo periférico.
+
+Tres clases químicas: proteínas/polipéptidos (hidrosolubles, receptor de membrana),
+esteroides del colesterol (liposolubles, receptor intracelular, no se almacenan) y derivados de
+tirosina (catecolaminas hidrosolubles y rápidas; T3/T4 liposolubles y lentas).
+
+Down-regulation con exceso crónico de hormona (resistencia a la insulina) y up-regulation
+con niveles bajos.
+
+ENDOCRINO 02
+•
+
+La hipófisis pesa 0,5 a 1 g, mide cerca de 1 cm y vive en la silla turca, unida al hipotálamo por
+el tallo.
+
+•
+
+Adenohipófisis (bolsa de Rathke): sintetiza GH, ACTH, TSH, FSH, LH y prolactina; se controla
+por hormonas hipotalámicas vía sistema porta.
+
+•
+
+Neurohipófisis (tejido nervioso): no sintetiza; almacena y libera ADH (supraóptico) y oxitocina
+(paraventricular), fabricadas en el hipotálamo.
+
+•
+
+Hormonas hipotalámicas: TRH, CRH, GHRH, GnRH estimulan; somatostatina inhibe la GH y la
+dopamina inhibe la prolactina, la gran excepción.
+
+•
+
+Lesión primaria = glándula periférica, trópica alta. Secundaria = hipófisis. Terciaria =
+hipotálamo o tallo; en ambas la trópica es baja o inapropiadamente normal.
+
+•
+
+GH (191 aminoácidos): más síntesis proteica, lipólisis y menor uso de glucosa (diabetógena);
+actúa vía JAK2-STAT y en gran parte por IGF-1 hepático. Pulsátil, con pico en el sueño
+profundo; adulto 1,6 a 3 ng/mL.
+
+•
+
+Exceso de GH antes del cierre epifisario = gigantismo; después = acromegalia. Falta global
+adenohipofisaria = panhipopituitarismo.
+
+@By.homeo
+
+28
+
+•
+
+Prolactina produce leche; oxitocina la expulsa contrayendo células mioepiteliales en menos
+de 1 minuto tras la succión, y además contrae el útero en el parto con retroalimentación
+positiva.
+
+•
+
+ADH: receptor renal V2 (Gs-AMPc) inserta acuaporina-2 y concentra la orina en 5 a 10
+minutos; receptor vascular V1 (Gq-calcio) vasoconstrice. La estimulan la osmolaridad alta y la
+caída de volumen o presión.
+
+•
+
+SIADH: ADH inapropiada, hiponatremia dilucional y orina concentrada. Diabetes insípida
+central: falta ADH y la desmopresina concentra la orina. Nefrogénica: el riñón no responde,
+clásicamente por litio, y la desmopresina no concentra.
+
+GH
+•
+
+La GH (somatotropina, 191 aminoácidos) la secretan las somatotropas acidófilas de la
+adenohipófisis, el 30% a 40% de sus células.
+
+•
+
+El hipotálamo la controla por el sistema porta: GHRH (44 aa, núcleos arcuato y ventromedial)
+estimula vía cAMP y calcio; somatostatina (14 aa, neuronas periventriculares) inhibe.
+
+•
+
+La GH señaliza por su receptor y la vía JAK2-STAT; las proteínas SOCS frenan la señal y pueden
+causar resistencia a la GH.
+
+•
+
+Efectos metabólicos: más síntesis de proteínas y menos catabolismo, lipólisis con uso
+preferente de grasa como energía y menor utilización de glucosa por resistencia a la insulina
+(efecto diabetógeno).
+
+•
+
+El hueso crece en longitud en el cartílago epifisario hasta la fusión en la adolescencia tardía, y
+en grosor por osteoblastos periostales durante toda la vida.
+
+•
+
+Gran parte del crecimiento lo media el IGF-1 hepático (vida media ~20 horas, 98% unido a
+transportadores), frente a la GH fugaz (vida media menor de 20 minutos).
+
+•
+
+Secreción pulsátil: sube con hipoglucemia, ayuno, ejercicio, estrés, grelina y en las primeras 2
+horas del sueño profundo; baja con hiperglucemia, obesidad, envejecimiento, somatostatina,
+GH exógena e IGF-1.
+
+•
+
+Deficiencia: enanismo proporcionado en la infancia; si es panhipopituitarismo, también falta
+de pubertad, hipotiroidismo y ganancia de peso. Exceso: gigantismo antes del cierre
+epifisario y acromegalia después.
+
+REPRODUCTOR MASCULINO
+•
+
+La espermatogénesis ocurre en los túbulos seminíferos desde la pubertad, dura unos 74 días
+y produce hasta 120 millones de espermatozoides por día.
+
+•
+
+Etapas: espermatogonias por mitosis espermatocitos primarios meiosis I
+espermatocitos secundarios meiosis II espermátidas con 23 cromosomas
+espermiogénesis.
+
+•
+
+Las células de Sertoli sostienen y nutren a las células germinales, responden a la FSH, forman
+estrógenos y secretan inhibina.
+
+•
+
+Las células de Leydig responden a la LH y secretan testosterona, esencial para la
+espermatogénesis y los caracteres sexuales.
+
+•
+
+El espermatozoide tiene cabeza con acrosoma enzimático y flagelo con axonema de 11
+microtúbulos y mitocondrias que aportan ATP; se mueve a 1 a 4 mm/min.
+
+•
+
+La maduración en el epidídimo da capacidad de motilidad; la capacitación en el tracto
+femenino prepara la reacción acrosómica para fecundar.
+
+•
+
+Erección parasimpática por óxido nítrico y GMP cíclico; emisión simpática y eyaculación por
+contracciones perineales.
+
+@By.homeo
+
+29
+
+•
+
+La testosterona actúa por receptor intracelular y síntesis de proteínas; se convierte en DHT
+por 5α- reductasa y en estradiol por aromatasa.
+
+•
+
+El eje es GnRH pulsátil LH/FSH testículo, con retroalimentación negativa por testosterona
+sobre LH e inhibina sobre FSH.
+
+•
+
+Testosterona baja con gonadotropinas altas indica fallo testicular primario; con
+gonadotropinas bajas, fallo central.
+
+REPORDUCTOR FEMININO
+•
+
+La mujer nace con 1 a 2 millones de ovocitos en folículos primordiales; solo unos 400 a 500
+ovulan en la vida. La reserva finita explica la menopausia.
+
+•
+
+El ciclo promedio dura 28 días y la ovulación ocurre unos 14 días antes de la siguiente
+menstruación.
+
+•
+
+La FSH recluta folículos; la teca produce andrógenos por LH y la granulosa los aromatiza a
+estrógenos por FSH.
+
+•
+•
+
+El folículo dominante frena la FSH y los demás sufren atresia: una ovulación por ciclo.
+
+•
+
+El cuerpo lúteo secreta progesterona, estrógenos e inhibina durante unos 12 a 14 días; sin
+embarazo involuciona y la caída hormonal produce la menstruación.
+
+•
+
+Los estrógenos construyen: endometrio proliferativo, conductos mamarios, hueso. La
+progesterona prepara y mantiene: endometrio secretor, útero relajado, alvéolos mamarios,
+temperatura basal más alta.
+
+•
+
+Endometrio: proliferativo con estrógenos, secretor con progesterona, menstrual por caída de
+ambas hormonas.
+
+•
+•
+
+La inhibina frena selectivamente la FSH; la activina la estimula.
+
+El estradiol alto y sostenido produce retroalimentación positiva y el pico de LH, que aumenta
+6 a 8 veces y causa la ovulación.
+
+En la menopausia se agotan los folículos, caen los estrógenos y la FSH se eleva por pérdida de
+retroalimentación negativa.
+
+EMBARAZO • PARTO • LACTANCIA
+•
+
+La hCG del trofoblasto, medible a los 8 a 9 días de la ovulación y con pico a las 10 a 12
+semanas, rescata al cuerpo lúteo y mantiene la progesterona del primer trimestre.
+
+•
+
+La placenta intercambia sin mezclar sangres: oxígeno por difusión, glucosa facilitada,
+nutrientes activos, desechos hacia la madre e IgG hacia el feto.
+
+•
+
+El feto se oxigena con PO₂ bajas gracias a la hemoglobina fetal, su mayor concentración y el
+doble efecto Bohr.
+
+•
+
+La progesterona placentaria frena el útero y mantiene el embarazo; los estrógenos, formados
+desde andrógenos maternos y fetales, crecen unas 30 veces y preparan útero y mamas; el
+lactógeno placentario adapta el metabolismo materno en favor del feto.
+
+•
+
+La madre aumenta su volumen sanguíneo un 30% y su gasto cardíaco un 30% a 40%; la
+placenta recibe unos 625 mL/min.
+
+•
+
+La circulación fetal usa conducto venoso, foramen oval y conducto arterioso para saltarse
+hígado y pulmones y enviar la mejor sangre a la cabeza.
+
+•
+
+El parto es una retroalimentación positiva: estiramiento cervical oxitocina contracciones
+más fuertes más estiramiento, hasta la expulsión.
+
+•
+
+Prolactina produce la leche y oxitocina la expulsa por el reflejo de eyección desencadenado
+por la succión.
+
+@By.homeo
+
+30
+
+•
+
+Al nacer, la expansión pulmonar y la pérdida de la placenta invierten las resistencias y cierran
+foramen oval, conducto arterioso y conducto venoso.
+
+•
+
+La preeclampsia nace de una placenta mal implantada con arterias espirales no remodeladas,
+que libera factores antiangiogénicos y daña el endotelio materno.
+
+REPASSO 01
+•
+•
+•
+•
+•
+•
+
+GH: lipolítica, anabólica proteica, antiinsulínica; su exceso produce hiperglucemia.
+
+•
+•
+
+Aldosterona: la estimulan el K+ y la angiotensina II; la inhibe el ANP; la ACTH manda poco.
+
+•
+
+Diabetes: ayunas mayor o igual a 126 mg/dL o HbA1c mayor o igual a 6,5%. La insulina se
+libera cuando el ATP cierra los canales de K+ sensibles al ATP de la célula beta.
+
+•
+
+Reproducción: FSH-Sertoli produce estrógeno por aromatasa; la menopausia es agotamiento
+folicular con FSH y LH altas; la próstata secreta un líquido alcalino que favorece la motilidad
+espermática.
+
+•
+
+Neuro: la vía espinotalámica cruza en la médula; alfa mueve fibras extrafusales y gamma
+ajusta el huso; la inhibición recíproca relaja el antagonista; hipertonía + hiperreflexia +
+Babinski = lesión piramidal; el LCR se reabsorbe en las vellosidades aracnoideas; la visión
+principal va al geniculado lateral y a la corteza occipital.
+
+ADH y oxitocina: nonapéptidos hipotalámicos liberados por la neurohipófisis.
+Retroalimentación larga: la hormona periférica inhibe hipotálamo e hipófisis.
+Somatostatina hipotalámica: inhibe GH y TSH; la prolactina la inhibe la dopamina.
+SIADH: hiponatremia hipoosmolar con orina concentrada.
+Tiroides: T4 alta + TSH baja = primario (Graves, por TSI); T4 alta + TSH alta = adenoma
+productor de TSH; T4 baja + TSH baja = hipotiroidismo secundario. La TPO oxida y organifica
+el yoduro.
+Cortisol: su exceso da hiperglucemia e hipertensión; el exógeno suprime la ACTH y atrofia la
+corteza; su falta con ACTH alta e hiperpigmentación es Addison.
+
+REPASSO 02
+•
+
+Ciclo menstrual: FSH crece el folículo, estradiol prolifera el endometrio, pico de LH ovula y
+luteiniza, progesterona domina la fase lútea y su caída produce la menstruación.
+
+•
+
+Varón: LH actúa sobre Leydig (testosterona); FSH sobre Sertoli, que por aromatasa produce
+estrógeno.
+
+•
+
+Oxitocina: retroalimentación positiva en el parto; la succión la libera y eyecta la leche. La
+prolactina produce la leche.
+
+•
+
+Aldosterona: la estimulan el K+ y la angiotensina II; la ACTH manda poco. ADH: inserta
+acuaporinas-2 y retiene agua.
+
+•
+
+Diabetes tipo 2: resistencia periférica a la insulina, asociada a obesidad, de inicio gradual.
+Glucagón: glucogenólisis y gluconeogénesis hepáticas.
+
+•
+•
+
+GH en exceso: efecto antiinsulínico e hiperglucemia. Somatostatina: inhibe GH y TSH.
+
+•
+
+Vías: columna dorsal-lemnisco medial lleva tacto fino y vibración, cruza en el bulbo y tiene la
+mayor fidelidad; la corticoespinal lateral cruza en las pirámides bulbares.
+
+•
+
+Corteza: el pulgar tiene más representación motora que el tronco o la cadera; Broca produce
+el lenguaje y Wernicke lo comprende.
+
+Tiroides: T4 baja + TSH alta = hipotiroidismo primario. Suprarrenal: cortisol bajo + ACTH alta +
+hiperpigmentación = Addison primario.
+
+@By.homeo
+
+31
+
+•
+
+Límbico y sueño: el hipotálamo integra la respuesta autonómica, la amígdala procesa el
+miedo, el hipocampo forma recuerdos nuevos; el REM tiene atonía, movimientos oculares
+rápidos y sueños vívidos; el SARA mantiene la vigilia.
+
+•
+
+Motor: Parkinson es temblor de reposo, rigidez y bradicinesia; cerebelo es temblor
+intencional, dismetría y ataxia; la sinapsis ganglionar autonómica es nicotínica; la ausencia
+del reflejo oculocefálico indica lesión del tronco encefálico.
+
+REPASOS Y PATOLOGÍAS
+INSUFICIENCIA CARDÍACA
+•
+
+La insuficiencia cardíaca es el fracaso del corazón como bomba: no logra bombear sangre
+suficiente para las necesidades del organismo.
+
+•
+
+Causas frecuentes: menor contractilidad del miocardio por isquemia coronaria, daño valvular,
+presión externa sobre el corazón, déficit de vitamina B o enfermedad del músculo cardíaco.
+
+•
+
+Efecto agudo 1: cae el gasto cardíaco, llega menos oxígeno a los tejidos y aparecen fatiga,
+hipotensión y mareo.
+
+•
+
+Efecto agudo 2: la sangre se estanca atrás, sube la presión venosa y aparece congestión:
+edema pulmonar si falla el lado izquierdo, edema en piernas e ingurgitación yugular si falla el
+derecho.
+
+•
+
+La compensación activa el sistema simpático y el sistema renina-angiotensina-aldosterona:
+ayudan a corto plazo, pero a largo plazo empeoran la insuficiencia.
+
+•
+
+En la fase crónica el riñón retiene agua y sal porque interpreta la baja presión como falta de
+líquido, lo que aumenta el edema.
+
+ROTERO FINA • ORAL
+•
+•
+
+Guion oral de repaso con tres temas: ECG, hígado e ictericias, y cirrosis.
+
+•
+
+Onda P: despolarización auricular. Intervalo PR: retraso en el nodo AV. QRS: despolarización
+ventricular, normal de 0,06 a 0,10 s; si es ancho, sospechar bloqueo de rama.
+
+•
+
+Segmento ST elevado es la marca clásica del infarto agudo de miocardio. Onda T:
+repolarización ventricular.
+
+•
+
+Ritmo sinusal normal: P positiva en DII y negativa en aVR, cada P seguida de un QRS y
+frecuencia de 60 a 100 latidos por minuto.
+
+•
+
+Hígado: lobulillo hexagonal, tríadas portales en las esquinas y vena central en el centro; doble
+aporte sanguíneo, vena porta 75% y arteria hepática 25%; las células de Kupffer limpian las
+bacterias del intestino.
+
+•
+
+Bilirrubina indirecta: tóxica, liposoluble, viaja con albúmina. En el hepatocito se conjuga y
+pasa a directa: soluble, no tóxica, sale por la bilis.
+
+•
+
+Ictericia prehepática por hemólisis: sube la indirecta y las heces son oscuras. Ictericia
+posthepática obstructiva: sube la directa, con coluria y acolia.
+
+•
+
+Cirrosis: fibrosis y nódulos de regeneración reemplazan la arquitectura hepática, estadio final
+F4; causas principales alcohol, hepatitis B y C e hígado graso.
+
+•
+
+Complicaciones de la cirrosis: hipertensión portal con várices esofágicas, ascitis con GASA
+mayor o igual a 1,1 g/dL y encefalopatía hepática por amonio.
+
+ECG: registro gráfico de la actividad eléctrica del corazón; despolarización es entrada de Na+ y
+activación, repolarización es salida de K+ y recuperación.
+
+@By.homeo
+
+32
+
+REPASSO 01
+•
+
+Repaso de preguntas de Fisiología: volumen sistólico, precarga, poscarga, contractilidad y ley
+de Frank-Starling.
+
+•
+
+Cascada de coagulación: el factor XIII estabiliza el coágulo entrecruzando la fibrina; su déficit
+da hemorragias tardías con TP y TTPa normales.
+
+•
+
+Vía intrínseca: el complejo tenasa con VIIIa y IXa activa el factor X; el déficit de factor VIII
+causa hemofilia A.
+
+REPASSO 02
+•
+
+Repaso de preguntas de Fisiología: sistema Rh, enfermedad hemolítica del recién nacido y
+prevención con inmunoglobulina anti-D.
+
+•
+
+Tapón plaquetario o hemostasia primaria: adhesión al colágeno vía factor von Willebrand,
+activación con ADP y tromboxano A2, y agregación plaquetaria.
+
+•
+
+CFU-S: célula progenitora hematopoyética multipotente que origina las líneas mieloides y los
+progenitores linfocíticos.
+
+@By.homeo
+
+33
+
+BIOQUÍMICA
+Fuente: Harper, Bioquímica Ilustrada, 29ª edición.
+
+1ª ERA
+ENZIMAS
+•
+
+La enzima baja la energía de activación, no cambia el equilibrio; la especificidad nace del sitio
+activo y del encaje inducido.
+
+•
+
+Apoenzima + cofactor/coenzima = holoenzima activa; el grupo prostético está unido
+firmemente.
+
+•
+
+Clases EC: oxidorreductasas, transferasas, hidrolasas, liasas, isomerasas, ligasas y
+translocasas.
+
+•
+
+Km es la [S] a Vmax/2; Km bajo sugiere alta afinidad aparente. Vmax = kcat · [E] y kcat/Km
+mide eficiencia.
+
+•
+
+Inhibición competitiva: sube Km, Vmax igual. No competitiva pura: baja Vmax, Km igual.
+Acompetitiva: bajan ambos. Irreversible: exige enzima nueva.
+
+•
+
+Regulación alostérica en segundos, covalente en segundos a minutos, génica en horas a días;
+los zimógenos se activan por corte proteolítico irreversible.
+
+•
+
+La fosforilación activa unas enzimas e inhibe otras: glucagón moviliza glucógeno, insulina lo
+guarda.
+
+BIOMARCADORES
+•
+
+Biomarcador es toda característica medible de un proceso normal, patológico o de respuesta
+a un tratamiento.
+
+•
+
+Las enzimas séricas no funcionales suben por necrosis, catabolismo aumentado, inducción u
+obstrucción; su valor depende de especificidad tisular y cinética.
+
+•
+
+Troponina I/T es el marcador de elección de necrosis miocárdica; CK-MB dura menos y sirve
+para reinfarto; mioglobina es precoz e inespecífica; LDH es tardía e inespecífica.
+
+•
+
+ALT mayor que AST sugiere hepatitis viral; AST/ALT mayor de 2 sugiere causa alcohólica; FA y
+GGT predominantes indican colestasis.
+
+•
+•
+
+Lipasa supera a amilasa en pancreatitis aguda.
+Interpretá siempre con clínica, momento de la muestra, sensibilidad, especificidad y rango
+del laboratorio.
+
+TP N° REPASSO ENZIMAS
+•
+•
+•
+
+Especificidad: sitio activo, encaje inducido y estabilización del estado de transición.
+
+•
+•
+•
+
+Zimógenos y pH ácido protegen a la célula de sus propias enzimas digestivas y lisosomales.
+
+Menor Km, mayor afinidad aparente y prioridad catalítica a baja [S]; Vmax = kcat · [E].
+Etanol y fomepizol frenan la intoxicación por metanol por competencia en la alcohol
+deshidrogenasa; la deficiencia de ALDH2 acumula acetaldehído.
+Alostérica en segundos, covalente reversible en segundos a minutos, génica en horas a días.
+Competitiva sube Km; no competitiva baja Vmax; irreversible exige enzima nueva.
+
+TP - N1 ANEMIA
+@By.homeo
+
+34
+
+•
+
+Pancitopenia (eritrocitos, leucocitos y plaquetas bajos) apunta a compromiso medular o a
+falta de un factor común de síntesis de DNA: B12 o folato.
+
+•
+
+Índices hematimétricos: VCM = tamaño, HCM = hemoglobina por célula, CHCM =
+concentración de hemoglobina, RDW = variabilidad de tamaño.
+
+•
+
+VCM alto = macrocitosis; si es megaloblástica, pensar en B12/folato: sin ellos no hay timidilato
+ni DNA, y la célula crece sin dividirse.
+
+•
+
+Reticulocitos separan producción de destrucción: bajos o inadecuados = hiporregenerativa
+(caso N°1); altos = pérdida o hemólisis con médula sana (caso N°2).
+
+•
+
+LDH alta en ambos casos, por mecanismos opuestos: eritropoyesis ineficaz intramedular en
+la megaloblástica y destrucción periférica de eritrocitos en la hemolítica.
+
+•
+
+Dieta variada no descarta déficit de B12: anemia perniciosa (sin factor intrínseco), cirugía,
+fármacos y malabsorción; se asocia a autoinmunidad tiroidea.
+
+•
+
+Hemólisis: anemia normocítica, reticulocitosis, LDH y bilirrubina indirecta altas, haptoglobina
+baja, ictericia y esplenomegalia; Coombs directa para la autoinmunitaria.
+
+•
+
+Anemia hemolítica autoinmunitaria + trombocitopenia inmunitaria = síndrome de Evans;
+abortos recurrentes obligan a buscar síndrome antifosfolipídico y lupus.
+
+TP N°2 - IAM
+•
+
+Trípode diagnóstico del IAM: clínica típica + ECG + biomarcadores. La definición universal pide
+troponina con ascenso/descenso más evidencia de isquemia.
+
+•
+
+Cinética: mioglobina 1-2 h pico 6-9 h normal en 24 h; CK-MB 3-6 h pico 12-24 h normal
+en 48-72 h; troponina 3-6 h pico 24-48 h normal en 7-10 días; LDH 24-48 h pico 2-3 días
+normal en 10-14 días.
+
+•
+
+Los tiempos dependen del tamaño, la ubicación intracelular (citosol vs sarcómero) y la
+depuración.
+
+•
+
+Isoenzimas de CK: BB cerebro, MB corazón, MM músculo esquelético. Reacción: fosfocreatina
++ ADP creatina + ATP.
+
+•
+
+Troponinas: C une calcio, I inhibe actina-miosina, T une el complejo a la tropomiosina. Las
+isoformas cardíacas de I y T son el marcador de elección; la TnI es más específica que la TnT.
+
+•
+
+A los 8 días: LDH alta es esperada y no indica reinfarto; la mioglobina ya no aporta; TnI
+apenas elevada y en descenso indica evolución favorable.
+
+•
+•
+
+Reinfarto: se apoya en la CK-MB que vuelve a subir tras normalizarse, con clínica y ECG.
+Factores de riesgo del caso: tabaquismo, obesidad, hipertensión y antecedente familiar; el
+fondo es la placa aterosclerótica que se rompe y forma el trombo coronario.
+
+@By.homeo
+
+35
+
+TP N°5 - TOXINAS BACTERIA…
+•
+
+Toxina colérica: exotoxina AB₅; las B se unen al gangliósido GM1, la A1 ADP-ribosila Gsα
+usando NAD⁺ y la deja activa sin GTPasa.
+
+•
+
+Resultado: adenilato ciclasa crónica AMPc alto PKA fosforila CFTR secreción de Cl⁻, Na⁺,
+HCO₃⁻, K⁺ y agua: diarrea “agua de arroz”, acidosis, hipopotasemia e hipovolemia con
+hipotensión ortostática y taquicardia refleja.
+
+•
+
+Tratamiento del cólera: rehidratación; la solución oral funciona porque el cotransporte
+Na⁺-glucosa (SGLT1) no es inhibido por la toxina. El antibiótico acorta, pero no reemplaza al
+volumen.
+
+•
+
+Toxina pertussis: también AB₅ y ADP-ribosilante, pero inactiva Giα; sin freno, el AMPc sube
+igual: tos paroxística, vómitos, cianosis, apneas y linfocitosis.
+
+•
+
+Fases de la tos ferina: catarral (contagiosa), paroxística y convalecencia; macrólido útil sobre
+todo en la fase catarral.
+
+•
+
+Prevención: vacuna DTPa a los 2, 4 y 6 meses, vacunación en el embarazo y cocooning;
+enfermedad de notificación obligatoria.
+
+•
+
+Misma lógica en otras toxinas: LT de ETEC activa Gs, la toxina edema del ántrax es una
+adenilato ciclasa, y diftérica/Shiga bloquean la síntesis de proteínas.
+
+RECEPTORES
+•
+
+La unión receptor-ligando es específica, saturable, de alta afinidad y desplazable; Kd baja
+significa alta afinidad y Bmax es el número de receptores.
+
+•
+
+Agonista activa, antagonista bloquea; el antagonista puede ser competitivo o no competitivo,
+y existe agonista parcial e inverso.
+
+•
+
+Receptores de membrana: ionotrópicos, GPCR, con actividad enzimática y asociados a
+quinasas; los intracelulares regulan transcripción.
+
+•
+
+Ligandos polares usan receptores de superficie; lipofílicos, como esteroides y T3, usan
+receptores intracelulares.
+
+•
+
+Exceso crónico de ligando: desensibilización y down-regulation. Escasez o bloqueo crónico:
+up- regulation con riesgo de rebote al suspender el bloqueo.
+
+PROTEÍNA G (INTRODUCIÓN)
+•
+
+GPCR de 7 pasos transmembrana activa proteína G heterotrimérica αβγ anclada a la cara
+citosólica de la membrana.
+
+•
+
+α intercambia GDP por GTP, se separa de βγ y ambas señales regulan efectores; la GTPasa de
+α, acelerada por RGS, apaga la señal.
+
+•
+
+Gs sube AMPc, Gi lo baja, Gq activa fosfolipasa C con IP3, DAG y Ca²⁺; también existen G12/13,
+transducina y Golf.
+
+•
+
+Cólera activa αs de forma permanente; pertussis desacopla Gi. Ambas toxinas terminan
+elevando AMPc en sus células blanco.
+
+•
+
+Segundos mensajeros amplifican la señal; fosfodiesterasas, fosfatasas y desensibilización la
+terminan.
+
+•
+
+Mutaciones de GNAS y de GPCR causan enfermedades endocrinas concretas:
+McCune-Albright, pseudohipoparatiroidismo, acromegalia.
+
+@By.homeo
+
+36
+
+PROTEÍNA GS, GI, GQ
+•
+•
+
+Gs: adenilil ciclasa activa, sube AMPc, PKA y CREB. Ejemplos β, glucagón, TSH, ACTH, V2.
+
+•
+
+Gq: fosfolipasa Cβ, PIP2 a IP3 más DAG, Ca²⁺, calmodulina y PKC. Ejemplos α1, M1/M3, AT1,
+V1, H1.
+
+•
+
+La misma molécula, como adrenalina o acetilcolina, produce efectos opuestos según el
+receptor y la proteína G acoplada.
+
+•
+
+La señal termina por GTPasa de α, fosfodiesterasas, fosfatasas, bombas de Ca²⁺ y
+desensibilización del receptor.
+
+Gi: inhibe adenilil ciclasa, baja AMPc y βγ abre K⁺ y cierra Ca²⁺. Ejemplos M2, α2, opioides,
+somatostatina.
+
+TIROSINA KINASA
+•
+
+RTK: ligando afuera, transautofosforilación en tirosina adentro y reclutamiento de proteínas
+SH2/ PTB.
+
+•
+
+Receptor de insulina α2β2 fosforila IRS y abre PI3K-AKT, metabólica, y Ras-MAPK, de
+crecimiento; PLC-γ aporta IP3, DAG y Ca²⁺.
+
+•
+
+PI3K hace PIP3, PTEN lo deshace; AKT mueve GLUT4, guarda glucógeno vía inhibición de
+GSK3 y activa mTORC1.
+
+•
+•
+
+Ras-Raf-MEK-ERK regula proliferación; mutaciones activadoras son oncogénicas.
+
+•
+•
+
+Insulina guarda y construye; glucagón, vía Gs y AMPc, moviliza glucosa hepática.
+
+GH, prolactina, eritropoyetina y citocinas usan JAK-STAT, quinasa extrínseca, no RTK
+intrínseco.
+HER2, EGFR, BCR-ABL y JAK son blancos de fármacos anticancerosos e inmunomoduladores.
+
+VIA IP3K • MAPKINASA • PLC
+•
+
+El receptor de insulina es una tirosina quinasa: se autofosforila y recluta IRS y adaptadores
+con dominios SH2.
+
+•
+
+PI3K convierte PIP2 en PIP3; PIP3 recluta PDK1 y AKT; PTEN apaga la señal devolviendo PIP3 a
+PIP2.
+
+•
+
+AKT activa GLUT-4 (vía AS160-Rab), mTORC1 y la síntesis de glucógeno (inhibe GSK3), y frena
+gluconeogénesis (FOXO), lipólisis y apoptosis (BAD).
+
+•
+
+MAPK: Grb2-SOS Ras-GTP Raf MEK ERK transcripción, proliferación y reparación
+tisular.
+
+•
+
+PLC-γ (RTK) y PLC-β (Gq) dividen PIP2 en IP3 + DAG: IP3 libera Ca²⁺ del retículo y DAG activa
+PKC.
+
+•
+
+En la diabetes tipo 2 falla la rama PI3K-AKT (resistencia metabólica) y la cicatrización se
+deteriora por menor señal trófica, microangiopatía y AGE.
+
+•
+
+Mutaciones de PIK3CA, PTEN, Ras y BRAF hiperactivan estas vías y son motores frecuentes de
+cáncer.
+
+@By.homeo
+
+37
+
+BIOENERGÉTICA
+•
+
+ΔG = ΔH TΔS decide la espontaneidad: ΔG negativo = exergónica; ΔG positivo = endergónica
+y necesita acoplamiento.
+
+•
+•
+
+Las enzimas no cambian el ΔG; el ΔG real depende de las concentraciones celulares.
+
+•
+•
+
+Fosfocreatina y adenilil quinasa amortiguan el ATP; el AMP activa la AMPK, sensor de energía.
+
+•
+
+NADH lleva electrones del catabolismo a la cadena respiratoria; NADPH dona electrones para
+síntesis y defensa antioxidante.
+
+•
+
+Oxidasas usan O2; deshidrogenasas entregan electrones a NAD⁺/FAD; peroxidasas usan
+peróxidos; oxigenasas incorporan oxígeno al sustrato.
+
+El ATP es la moneda energética por su valor intermedio de hidrólisis (ΔG°' 30,5 kJ/mol) y
+porque la célula mantiene alta la relación ATP/ADP.
+En redox, el reductor se oxida y el oxidante se reduce; los electrones fluyen de potenciales
+negativos (NADH, 0,32 V) a positivos (O2, +0,82 V).
+
+M. MITOCONDRIAL
+•
+
+La mitocondria produce la mayor parte del ATP oxidando nutrientes con O2 como aceptor
+final de electrones.
+
+•
+
+Membrana externa permeable (porinas); espacio intermembrana con citocromo c y
+acumulación de H⁺; membrana interna impermeable, con crestas, cardiolipina, complejos I-IV
+y ATP sintasa; matriz con ciclo de Krebs, beta-oxidación y PDH.
+
+•
+
+La impermeabilidad de la membrana interna obliga a usar transportadores: ANT (ATP/ADP),
+fosfato, piruvato, carnitina y dicarboxilatos.
+
+•
+
+El NADH citosólico entra por lanzaderas: malato-aspartato (2,5 ATP) o glicerol 3-fosfato (1,5
+ATP); de ahí los totales de 32 o 30 ATP por glucosa.
+
+•
+
+El control respiratorio ajusta el consumo de O2 a la disponibilidad de ADP; el Ca²⁺ de la matriz
+activa deshidrogenasas clave.
+
+•
+
+Otras funciones: hemo, ciclo de la urea, apoptosis por citocromo c, termogénesis por UCP1 y
+síntesis de esteroides.
+
+•
+
+Las enfermedades mitocondriales afectan tejidos de alta demanda, con acidosis láctica y, si el
+defecto es del DNA mitocondrial, herencia materna y heteroplasmia.
+
+COMPLEJO PDH
+•
+
+PDH está en la matriz mitocondrial y convierte piruvato + CoA + NAD⁺ acetil-CoA + CO2 +
+NADH, de forma irreversible.
+
+•
+
+El piruvato entra por el transportador MPC; el acetil-CoA formado ya no puede volver a
+glucosa.
+
+•
+
+Tres enzimas: E1 (TPP, vitamina B1), E2 (lipoato y CoA, vitamina B5) y E3 (FAD/B2 y NAD⁺/B3).
+Cinco coenzimas en total.
+
+•
+•
+
+Saldo: 1 NADH por piruvato 2,5 ATP; por glucosa, PDH aporta 5 ATP de los 32 totales.
+
+•
+
+Insulina y Ca²⁺ activan PDH; en ayuno, la oxidación de ácidos grasos lo apaga para conservar
+carbono.
+
+•
+
+Su deficiencia y la falta de tiamina causan acidosis láctica y daño neurológico; la dieta
+cetogénica rodea el bloqueo.
+
+Regulación: lo inhiben acetil-CoA, NADH y ATP; la PDH quinasa lo fosforila y apaga, la PDH
+fosfatasa lo desfosforila y enciende.
+
+@By.homeo
+
+38
+
+CICLO ÁCIDO CITRICO
+•
+
+El ciclo ocurre en la matriz mitocondrial, es anfibólico y es la vía final común de oxidación de
+carbohidratos, lípidos y proteínas.
+
+•
+
+Por acetil-CoA: 3 NADH + 1 FADH2 + 1 GTP + 2 CO2 10 ATP; por glucosa, el ciclo aporta unos
+20 ATP.
+
+•
+
+Enzimas reguladoras: citrato sintasa, isocitrato deshidrogenasa y α-cetoglutarato
+deshidrogenasa.
+
+•
+
+ADP y Ca²⁺ aceleran el ciclo; ATP, NADH y succinil-CoA lo frenan. La velocidad global depende
+del suministro de NAD⁺ y FAD, es decir, de la cadena respiratoria.
+
+•
+
+La succinato deshidrogenasa es también el complejo II y la única enzima del ciclo en la
+membrana interna.
+
+•
+•
+
+Vitaminas clave: B1 (TPP), B2 (FAD), B3 (NAD⁺) y B5 (CoA).
+
+•
+
+Mutaciones de IDH y de la succinato deshidrogenasa generan oncometabolitos; el
+fluoroacetato inhibe la aconitasa y el malonato la succinato deshidrogenasa.
+
+Las reacciones anapleróticas, sobre todo la piruvato carboxilasa, reponen intermediarios; el
+citrato exportado alimenta la síntesis de lípidos.
+
+CADENA RESPIRATÓRIA
+•
+
+La cadena está en la membrana interna: complejos I, II, III y IV, más coenzima Q y citocromo c
+móviles.
+
+•
+•
+•
+•
+
+Bombean protones I (4 H⁺), III (4 H⁺) y IV (2 H⁺); el complejo II no bombea.
+
+•
+•
+•
+
+Inhibidores: rotenona (I), malonato (II), antimicina A (III), cianuro y CO (IV).
+
+El oxígeno es el aceptor final en el complejo IV y se reduce a agua.
+NADH 2,5 ATP (10 H⁺) y FADH2 1,5 ATP (6 H⁺), porque el FADH2 se salta el complejo I.
+El ciclo Q explica cómo el complejo III maneja transportadores de dos electrones (QH2) y de
+uno (citocromo c).
+Sin oxígeno o con la cadena bloqueada: se acumula NADH, sube el lactato y cae el ATP.
+La velocidad de la cadena depende del ADP disponible: control respiratorio.
+
+FOSFORILAÇÃO OXIDATIVA
+•
+
+La fosforilación oxidativa convierte la energía del gradiente de protones en ATP, mediante la
+ATP sintasa de la membrana interna.
+
+•
+
+Los complejos I, III y IV bombean H⁺; por NADH se bombean 10 H⁺ 2,5 ATP y por FADH2 6 H⁺
+1,5 ATP.
+
+•
+
+La teoría quimiosmótica de Mitchell explica el acoplamiento: sin membrana impermeable no
+hay gradiente ni ATP.
+
+•
+
+La ATP sintasa es un motor rotatorio: el flujo de H⁺ por Fo gira el eje y las subunidades β de F1
+captan ADP + Pi, forman ATP y lo liberan; unos 4 H⁺ por ATP.
+
+•
+•
+•
+
+Una glucosa rinde 32 ATP en total (30 con lanzadera de glicerol 3-fosfato); sin oxígeno, solo 2.
+
+•
+
+Su fallo produce acidosis láctica y afecta primero a cerebro, músculo, retina y corazón.
+
+El control respiratorio ajusta el consumo de O2 a la disponibilidad de ADP.
+Inhibidores (cianuro, oligomicina) reducen el consumo de O2; desacoplantes (DNP, UCP1) lo
+aumentan y liberan calor.
+
+ERO’s - M. ANTIOXIDANTE
+@By.homeo
+
+39
+
+•
+
+Radical libre: especie con un electrón desapareado, vida de 10⁻⁹ a 10⁻¹² s, reacciones en
+cadena. ERO clave: superóxido O₂•⁻, peróxido H₂O₂ (no radical), hidroxilo OH• (el más dañino),
+oxígeno singlete, peroxinitrito.
+
+•
+
+Fuentes endógenas: cadena respiratoria mitocondrial (complejos I y III), NADPH oxidasa del
+estallido respiratorio, peroxisomas, citocromo P450, metales de transición, NO•. El 3-5% del
+O₂ diario termina en ERO.
+
+•
+
+Fuentes exógenas: radiación ionizante y UV, tabaco, contaminación, alcohol, fármacos redox,
+hiperoxia.
+
+•
+
+Daño: peroxidación lipídica (membranas y LDL aterosclerosis), daño al DNA (8-oxoguanina,
+mutaciones, cáncer) y oxidación de proteínas (enzimas inactivas, autoinmunidad).
+
+•
+
+Fenton: Fe²⁺ + H₂O₂ Fe³⁺ + OH⁻ + OH•. Por eso el hierro y el cobre viajan secuestrados en
+transferrina, ferritina y ceruloplasmina.
+
+•
+
+Defensas enzimáticas: SOD (2 O₂•⁻ + 2 H⁺ H₂O₂ + O₂), catalasa (2 H₂O₂ 2 H₂O + O₂), glutatión
+peroxidasa con selenio y glutatión reductasa con NADPH.
+
+•
+
+Defensas de la dieta: vitamina C (hidrosoluble, regenera vitamina E), vitamina E (membranas),
+carotenoides (oxígeno singlete), selenio, ácido úrico, polifenoles.
+
+•
+
+Antioxidantes prooxidantes: β-caroteno en pulmón de fumadores y vitamina E en megadosis
+aumentaron mortalidad en estudios de intervención.
+
+•
+
+Clínica: isquemia-reperfusión, enfermedad granulomatosa crónica (sin NADPH oxidasa),
+deficiencia de G6PD (hemólisis oxidativa) y escorbuto (sin vitamina C, colágeno defectuoso).
+
+METABOLISMO XENOBIOTICOS
+•
+
+Xenobiótico: compuesto extraño al cuerpo (fármacos, carcinógenos, contaminantes). El
+hígado es el órgano principal; también intestino, riñón y pulmón.
+
+•
+
+Fase 1 (modificación): hidroxilación por citocromos P450 (monooxigenasas, hemoproteínas
+del retículo endoplásmico liso): RH + O₂ + NADPH + H⁺ R-OH + H₂O + NADP⁺. También
+desaminación, epoxidación, reducción, hidrólisis por esterasas.
+
+•
+
+Fase 2 (conjugación): glucuronidación (UDP-glucurónico), sulfación (PAPS), glutatión (GST),
+acetilación, metilación (SAM), aminoácidos. Objetivo: aumentar la hidrosolubilidad para
+excretar.
+
+•
+
+Fase 3: transportadores ABC hacia bilis, luz intestinal u orina. Las fases no son un orden
+obligatorio.
+
+•
+
+El metabolismo puede activar: profármaco útil (codeína morfina por CYP2D6) o
+procarcinógeno dañino (benzopireno epóxido que une DNA).
+
+•
+
+El glutatión es el escudo central contra metabolitos reactivos; su depleción explica la
+hepatotoxicidad del paracetamol (NAPQI por CYP2E1), tratada con N-acetilcisteína.
+
+•
+•
+
+Destinos del metabolito reactivo: lesión celular, respuesta inmunitaria (hapteno) y cáncer.
+
+•
+
+Farmacogenética: polimorfismos de CYP2D6, CYP2C9, CYP2C19, NAT2, UGT1A1 y TPMT
+personalizan dosis y elección de fármacos.
+
+Inductores (rifampicina, tabaco) aceleran el metabolismo y pueden anular el efecto;
+inhibidores (ketoconazol, pomelo) lo frenan y causan toxicidad.
+
+2ª ERA
+CARBOHIDRATOS (INTRODUCCIÓN)
+
+@By.homeo
+
+40
+
+•
+
+Los carbohidratos son (CH₂O)ₙ y cumplen funciones de combustible, reserva, estructura e
+identidad celular.
+
+•
+
+Clasificación: monosacáridos (glucosa, galactosa, fructosa), disacáridos (lactosa, sacarosa,
+maltosa), oligosacáridos (identidad celular, grupos ABO) y polisacáridos (glucógeno, almidón,
+celulosa).
+
+•
+
+Aldosas frente a cetosas, piranosa frente a furanosa, anómeros α y β y epímeros (galactosa
+en C4, manosa en C2) explican el reconocimiento enzimático.
+
+•
+
+Enlaces α(14) y α(16) en glucógeno y almidón: digestibles y de movilización rápida. Enlaces
+β(14) en celulosa: fibra indigerible.
+
+•
+
+El intestino solo absorbe monosacáridos: amilasas y disacaridasas digieren; SGLT1 capta
+glucosa y galactosa, GLUT5 fructosa y GLUT2 las pasa a la sangre.
+
+•
+•
+
+Azúcares derivados clave: desoxirribosa, hexosaminas, ácido glucurónico y ácido siálico.
+
+•
+
+Clínica del tema: intolerancia a la lactosa, reacción transfusional ABO y glucogenosis tipo I.
+
+El índice glucémico mide velocidad de subida de la glucemia; la carga glucémica corrige por la
+porción real, como en la sandía.
+
+SÍNTESE /SECRECIÓN INSULINA
+•
+
+GLUT1 y GLUT3: alta afinidad, tejidos vitales y neuronas, sin insulina. GLUT2: Km alto, sensor
+en hígado y célula β. GLUT4: transloca con insulina y con ejercicio. GLUT5: fructosa. SGLT1 y
+SGLT2: cotransporte con Na⁺ en intestino y riñón.
+
+•
+
+Síntesis: preproinsulina proinsulina (cadena B — péptido C — cadena A) insulina + péptido
+C en la vesícula secretora.
+
+•
+
+El péptido C se libera en proporción equimolar, no se extrae en el hígado y distingue
+secreción endógena de insulina inyectada.
+
+•
+
+Secreción: glucosa GLUT2 glucocinasa aumento de ATP cierre de K-ATP
+despolarización Ca²⁺ exocitosis. Primera fase rápida con vesículas preformadas.
+
+•
+
+Estimulan: glucosa, aminoácidos, incretinas GLP-1 y GIP, parasimpático y sulfonilureas.
+Inhiben: glucosa baja, somatostatina, simpático y diazóxido.
+
+•
+
+La insulina señaliza por receptor tirosina quinasa, IRS y PI3K-Akt: GLUT4, glucógeno, lípidos y
+freno a la producción hepática de glucosa.
+
+•
+
+El glucagón de la célula α actúa en ayuno sobre el hígado vía AMPc y PKA: glucogenólisis y
+gluconeogénesis activas, glucólisis y glucogenogénesis frenadas.
+
+GLUCÓLISE
+•
+
+Glucólisis: citosol, todas las células, glucosa 2 piruvato. Aerobia o anaerobia; en
+anaerobiosis termina en lactato.
+
+•
+
+Saldo neto: +2 ATP y +2 NADH citosólicos por glucosa; a lactato, +2 ATP y NADH neto cero.
+Oxidación completa: cerca de 32 ATP.
+
+•
+•
+
+Tres pasos irreversibles y regulados: hexocinasa/glucocinasa, PFK-1 y piruvato quinasa.
+
+•
+
+Glucocinasa hepática: Km alto, sin inhibición por G6P, inducida por insulina. Hexocinasa: Km
+bajo, inhibida por G6P.
+
+•
+
+Piruvato quinasa: la activa la fructosa-1,6-bisfosfato y la insulina; la inhiben ATP, alanina y el
+glucagón en hígado.
+
+PFK-1 es el paso limitante: la activan AMP, ADP y fructosa-2,6-bisfosfato; la inhiben ATP,
+citrato y H⁺.
+
+@By.homeo
+
+41
+
+•
+
+El desvío a 2,3-bisfosfoglicerato en el eritrocito regula la afinidad de la hemoglobina por el
+oxígeno.
+
+•
+
+La PDH convierte piruvato en acetil-CoA de forma irreversible; necesita tiamina y su falla
+produce acidosis láctica.
+
+•
+
+Clínica: Tarui (PFK-1), anemia hemolítica por piruvato quinasa, acidosis láctica por hipoxia o
+falta de tiamina.
+
+GLUCOGENO • GLUCOGENOGENESIS
+•
+
+El glucógeno es la reserva rápida de glucosa: hígado para la glucemia, músculo para su
+propio trabajo, porque el músculo carece de glucosa-6-fosfatasa.
+
+•
+
+Estructura: enlaces α-1,4 con ramificaciones α-1,6 cada 8 a 12 residuos, sobre un núcleo de
+glucogenina. Las ramas dan solubilidad y velocidad de movilización.
+
+•
+
+Vía: glucosa G6P (glucocinasa o hexocinasa) glucosa-1-fosfato (fosfoglucomutasa) UDPglucosa (UDP-glucosa pirofosforilasa) cadena α-1,4 (glucógeno sintasa) ramas α-1,6
+(enzima ramificante).
+
+•
+
+Costo: 1 ATP + 1 UTP por residuo desde glucosa libre; la hidrólisis del PPi hace la activación
+irreversible.
+
+•
+
+Enzima reguladora: glucógeno sintasa. Activa desfosforilada, forma a; inactiva fosforilada,
+forma b.
+
+•
+
+La insulina activa la síntesis vía PP1 e inhibición de GSK-3; glucagón y adrenalina la inhiben vía
+AMPc y PKA; la G6P la activa alostéricamente.
+
+•
+
+Clínica: tipo 0 sin sintasa, tipo I von Gierke, tipo III Cori y tipo IV Andersen sin enzima
+ramificante.
+
+GLUCONEOGÉNESIS
+•
+
+Gluconeogénesis: hígado y riñón, citosol y mitocondria, en ayuno bajo glucagón y cortisol; la
+insulina la apaga.
+
+•
+
+Precursores: lactato, alanina y aminoácidos glucogénicos, glicerol y propionato. El acetil-CoA
+de ácidos grasos pares no fabrica glucosa.
+
+•
+•
+
+Tres rodeos: piruvato carboxilasa + PEPCK, fructosa-1,6-bisfosfatasa y glucosa-6-fosfatasa.
+
+•
+•
+
+PEPCK: usa GTP, es inducible por glucagón y cortisol y reprimida por insulina.
+
+•
+•
+
+Costo desde 2 piruvatos: 4 ATP + 2 GTP + 2 NADH, pagado por la oxidación de ácidos grasos.
+
+•
+
+Clínica: von Gierke sin glucosa-6-fosfatasa, hipoglucemia por alcohol en ayuno y producción
+hepática excesiva en diabetes.
+
+Piruvato carboxilasa: mitocondrial, necesita biotina y ATP, la activa el acetil-CoA. El
+oxalacetato sale como malato y genera NADH citosólico.
+FBPasa-1: la inhiben fructosa-2,6-bisfosfato y AMP; la activan ATP y citrato. La
+fructosa-2,6-bisfosfato es el interruptor recíproco con la PFK-1.
+Frase mnemotécnica de tu resumen para las 4 enzimas clave que no están en la glucólisis: PC,
+PEPCK, FBPasa, G6Pasa, piruvato carboxilasa, fosfoenolpiruvato carboxiquinasa,
+fructosa-1,6-bisfosfatasa y glucosa-6-fosfatasa.
+
+GLUCOGENÓLISIS
+•
+
+Glucogenólisis: degradación del glucógeno en hígado y músculo, citosol, en ayuno corto y
+ejercicio. No es la inversa de la síntesis.
+
+@By.homeo
+
+42
+
+•
+
+Enzima limitante: glucógeno fosforilasa, con vitamina B6, que libera glucosa-1-fosfato por
+fosforólisis de enlaces α-1,4 sin gastar ATP.
+
+•
+
+La enzima desramificante transfiere un trisacárido y luego hidroliza el enlace α-1,6 liberando
+glucosa libre: cerca de 1 glucosa libre por cada 9 glucosa-1-fosfato.
+
+•
+
+La fosfoglucomutasa da G6P. En el hígado, la glucosa-6-fosfatasa libera glucosa a la sangre;
+en el músculo, sin esa enzima, la G6P se quema localmente.
+
+•
+
+Regulación covalente: glucagón y adrenalina AMPc PKA fosforilasa quinasa fosforilasa
+a activa, con inhibidor-1 bloqueando la PP1. La insulina activa la PP1 y apaga la vía.
+
+•
+
+Regulación alostérica muscular: activan AMP y Ca²⁺; inhiben ATP y G6P. En hígado, la glucosa
+inhibe la fosforilasa a.
+
+•
+•
+
+Saldo: liberar y usar un residuo ahorra el ATP de la hexocinasa; a lactato rinde 3 ATP netos.
+Clínica: McArdle tipo V sin fosforilasa muscular, von Gierke tipo I sin glucosa-6-fosfatasa, Cori
+tipo III sin desramificante y Pompe tipo II lisosomal.
+
+PENTOSAS • METABOLI FRU/GAL
+•
+
+Vía de las pentosas: citosol, sin producción neta de ATP. Productos: NADPH para síntesis
+reductora y defensa antioxidante, y ribosa-5-fosfato para nucleótidos.
+
+•
+
+Fase oxidativa irreversible: G6P ribulosa-5-P + 2 NADPH + CO₂. Enzima limitante: G6PD,
+regulada por la relación NADP⁺/NADPH.
+
+•
+
+Fase no oxidativa reversible: transcetolasa, 2 carbonos y vitamina B1, y transaldolasa, 3
+carbonos, conectan pentosas con fructosa-6-P y gliceraldehído-3-P.
+
+•
+
+En el eritrocito la vía es la única fuente de NADPH para el glutatión reducido: su déficit, ligado
+al cromosoma X, causa hemólisis por habas, primaquina o infecciones, con cuerpos de Heinz.
+
+•
+
+Fructosa hepática: fructoquinasa fructosa-1-fosfato aldolasa B triosas, saltándose la
+PFK-1. Exceso: lipogénesis, triglicéridos, hígado graso e hiperuricemia.
+
+•
+
+Defectos de fructosa: fructosuria esencial benigna sin fructoquinasa; intolerancia hereditaria
+grave sin aldolasa B, con hipoglucemia tras fructosa.
+
+•
+
+Galactosa: galactoquinasa galactosa-1-P GALT UDP-galactosa UDP-glucosa. Sin GALT:
+galactosemia clásica con ictericia, hepatomegalia, cataratas y sepsis.
+
+•
+
+Intolerancia a la lactosa es falta de lactasa intestinal, distinta y mucho más leve que la
+galactosemia.
+
+INTEGRACIÓN
+•
+
+En posprandial, insulina alta: predominan glucólisis, glucogenogénesis y vía de las pentosas.
+Es el estado anabólico.
+
+•
+
+En ayuno, glucagón alto: predominan glucogenólisis y gluconeogénesis para mantener la
+glucemia. Es el estado catabólico.
+
+•
+
+Cada vía tiene su enzima marcapaso: PFK-1, PEPCK y FBPasa-1, glucógeno sintasa, glucógeno
+fosforilasa y G6PD.
+
+•
+
+Interruptores recíprocos: fructosa-2,6-bisfosfato entre glucólisis y gluconeogénesis; AMPc,
+PKA y PP1 entre glucogenólisis y glucogenogénesis; acetil-CoA entre quemar piruvato o
+fabricar glucosa.
+
+•
+
+La G6P es el cruce de caminos entre glucólisis, glucógeno, pentosas y salida hepática de
+glucosa.
+
+@By.homeo
+
+43
+
+•
+
+Por tejidos: el hígado regula la glucemia, el músculo guarda glucógeno local y exporta lactato
+y alanina, el adiposo guarda o libera grasa, y cerebro y eritrocitos consumen glucosa sin
+depender de insulina.
+
+•
+•
+•
+
+Ciclos entre órganos: Cori con lactato y glucosa-alanina con nitrógeno hacia urea.
+En inanición, los cuerpos cetónicos alimentan al cerebro y ahorran glucosa y proteína.
+La desintegración clínica modelo es la diabetes: sin acción insulínica, el hígado produce
+glucosa y cetonas mientras la periferia no capta glucosa.
+
+LÍPIDIOS • METABOLISMO LIPI….
+•
+
+Los lípidos se definen por ser hidrofóbicos y solubles en solventes orgánicos; todo su
+metabolismo resuelve el problema de transportarlos en agua.
+
+•
+
+Clasificación del Harper: simples (grasas, ceras), complejos (fosfolípidos, glucolípidos) y
+precursores/ derivados (colesterol, esteroides, terpenos, cuerpos cetónicos).
+
+•
+
+Los TAG guardan energía a 9 kcal/g; los fosfolípidos forman membranas; el colesterol da
+fluidez y origina esteroides, ácidos biliares y vitamina D.
+
+•
+
+Ácidos grasos: saturados rectos, insaturados cis doblados y líquidos; los trans se comportan
+como saturados ( LDL, HDL).
+
+•
+
+Linoleico (ω6) y α-linolénico (ω3) son esenciales; el araquidónico (20:4) origina los
+eicosanoides.
+
+•
+
+Mapa general: digestión (micelas quilomicrones), transporte (lipoproteínas y albúmina),
+catabolismo (lipólisis β-oxidación cuerpos cetónicos) y anabolismo (lipogénesis, TAG,
+colesterol).
+
+•
+
+El acetil-CoA es el cruce central y la relación insulina/glucagón decide si se guarda o se quema
+grasa.
+
+•
+
+Enzimas que hay que saber: lipasa pancreática, ATGL/HSL, CPT-I, acetil-CoA carboxilasa, DGAT
+y HMG- CoA reductasa.
+
+METABOLISMO LIPOPROTEÍNAS
+•
+
+Una lipoproteína es un centro hidrofóbico (TAG y ésteres de colesterol) con una monocapa
+anfipática (fosfolípidos, colesterol libre, apolipoproteínas).
+
+•
+
+A más lípido, partícula más grande y menos densa: quilomicrón > VLDL > IDL > LDL > HDL en
+tamaño, y al revés en densidad.
+
+•
+
+Quilomicrones (B-48) llevan TAG de la dieta; VLDL (B-100) TAG del hígado; IDL es el
+remanente; LDL (solo B-100) lleva colesterol; HDL (A-I) hace el transporte inverso.
+
+•
+
+La apo B-48 no se une al receptor de LDL: el remanente del quilomicrón entra al hígado por la
+apo E.
+
+•
+
+Apolipoproteínas clave: C-II activa la LPL, C-III la inhibe, A-I activa la LCAT, E es la llave
+hepática y B-100 la llave del receptor de LDL.
+
+•
+
+Enzimas que remodelan: LPL en capilares, lipasa hepática en el hígado, LCAT y CETP en
+plasma, ACAT dentro de la célula, MTP al ensamblar.
+
+•
+•
+
+Los ácidos grasos libres viajan con albúmina, no en lipoproteínas.
+Cada defecto tiene su enfermedad: LPL/apo C-II (tipo I), receptor de LDL (tipo IIa), apo E (tipo
+III), MTP (abetalipoproteinemia), LCAT y ABCA1 (HDL baja).
+
+@By.homeo
+
+44
+
+QUILOMICRONES
+•
+
+El quilomicrón transporta los TAG de la dieta y las vitaminas liposolubles; es la partícula más
+grande y menos densa, con apo B-48.
+
+•
+
+Digestión: CCK contrae la vesícula y libera enzimas pancreáticas; secretina aporta
+bicarbonato. La lipasa pancreática + colipasa produce 2-monoacilglicerol y ácidos grasos.
+
+•
+
+Las micelas mixtas de sales biliares llevan los productos al enterocito; el colesterol entra por
+NPC1L1 (blanco de la ezetimiba).
+
+•
+
+En el enterocito: activación a acil-CoA (ATP AMP), vía del monoacilglicerol (MGAT y DGAT),
+colesterol esterificado por ACAT y ensamblaje con MTP.
+
+•
+
+Sale por la linfa (conducto torácico), madura recibiendo apo C-II, C-III y E de la HDL y descarga
+TAG por la LPL activada por apo C-II.
+
+•
+
+El remanente devuelve apo C, conserva B-48 y E, y entra al hígado por LRP y receptor de LDL
+gracias a la apo E.
+
+•
+
+Enfermedades: falta de LPL/apo C-II (tipo I, pancreatitis), apo E2 (tipo III, remanentes), MTP
+(abetalipoproteinemia), insuficiencia pancreática o biliar (esteatorrea).
+
+VLDL • IDL • LDL • ATEROSCLEROSE
+•
+•
+
+La VLDL exporta TAG del hígado a los tejidos; sin esa exportación habría hígado graso.
+
+•
+•
+
+La IDL puede volver al hígado por la apo E o seguir hasta LDL; cada LDL deriva de una VLDL.
+
+•
+
+Apo B-100 es el chasis y la llave de la LDL; C-II activa la LPL; C-III la frena; E es el retorno
+hepático.
+
+•
+
+La aterosclerosis empieza con retención de partículas con apo B en la íntima, oxidación,
+macrófagos espumosos, cápsula fibrosa y, al romperse, trombosis e infarto.
+
+•
+
+Enfermedades: receptor de LDL (hipercolesterolemia familiar), apo E2 (tipo III),
+sobreproducción de VLDL (tipo IV), lipoproteína(a) alta.
+
+Cascada: VLDL naciente (B-100) madura con apo C-II, C-III y E de la HDL LPL descarga TAG
+IDL (B-100 + E) lipasa hepática LDL (solo B-100).
+La LDL entrega colesterol por el receptor de LDL; el colesterol intracelular regula SREBP,
+HMG-CoA reductasa, receptor de LDL y ACAT.
+
+HDL
+•
+•
+
+La HDL hace el transporte inverso de colesterol: tejidos hígado bilis y ácidos biliares.
+
+•
+
+ABCA1 carga la apo A-I, ABCG1 y SR-B1 cargan HDL formadas y la LCAT (activada por apo A-I)
+esterifica el colesterol y hace crecer la partícula: discoidal HDL3 HDL2.
+
+•
+
+La CETP cambia ésteres de colesterol por TAG de VLDL/IDL/LDL y el SR-B1 hepático capta
+ésteres de forma selectiva; la lipasa hepática devuelve HDL2 a HDL3 y libera apo A-I.
+
+•
+
+HDL baja (menos de 40 mg/dl en hombres y 50 en mujeres) marca riesgo cardiovascular,
+sobre todo con TAG altos.
+
+•
+
+Enfermedades: Tangier (ABCA1), deficiencia de LCAT (disco que no madura) y deficiencia de
+apo A-I.
+
+•
+
+La HDL también es el depósito de apo C-II, C-III y E que madura a quilomicrones y VLDL.
+
+Nace en hígado e intestino como disco con apo A-I; la preβ-HDL es la forma más potente
+recogiendo colesterol vía ABCA1.
+
+INTEGRACIÓN
+@By.homeo
+
+45
+
+•
+
+Dos entradas: quilomicrones (dieta, apo B-48) y VLDL (hígado, apo B-100); una descarga
+común por la LPL activada por apo C-II.
+
+•
+
+IDL es el remanente que vuelve al hígado por apo E o sigue a LDL, la entregadora de
+colesterol por su receptor.
+
+•
+
+La HDL (apo A-I, LCAT, CETP, SR-B1) devuelve el colesterol al hígado y presta apo C y E a las
+demás partículas.
+
+•
+•
+
+El acetil-CoA es el cruce entre oxidación, cetogénesis, lipogénesis y colesterogénesis.
+
+•
+•
+
+El malonil-CoA impide sintetizar y oxidar grasa a la vez al inhibir la CPT-I.
+
+•
+
+Cuando la integración falla aparecen cetoacidosis, síndrome metabólico con hígado graso,
+hipercolesterolemia familiar o hipertrigliceridemia con pancreatitis.
+
+Insulina alta: lipogénesis, síntesis de TAG y colesterol, LPL adiposa, lipólisis apagada. Insulina
+baja: lipólisis, β-oxidación y cetogénesis.
+Saldos de referencia: palmitato completo 106 ATP; como cuerpos cetónicos rinde mucho
+menos en el hígado pero exporta energía útil.
+
+SÍNTESIS DE TAG
+•
+
+La síntesis de TAG es esterificación, no lipogénesis: une ácidos grasos activados a un
+esqueleto de glicerol en el retículo endoplasmático liso de hígado, tejido adiposo e intestino.
+
+•
+
+El TAG guarda energía a 9 kcal/g y casi sin agua; el tejido adiposo es la reserva principal y el
+hígado exporta su TAG en VLDL.
+
+•
+
+Glicerol 3-fosfato: en hígado desde glicerol por la glicerol cinasa; en tejido adiposo desde la
+glucólisis (DHAP), porque no hay glicerol cinasa, y en ayuno por gliceroneogénesis.
+
+•
+
+Activación: ácido graso + CoA + ATP acil-CoA + AMP + PPi, equivalente a 2 enlaces de alta
+energía.
+
+•
+
+Vía del ácido fosfatídico: GPAT y AGPAT forman el fosfatidato, la fosfatidato fosfohidrolasa da
+DAG y la DGAT, paso específico y limitante, da el TAG.
+
+•
+•
+
+En el intestino manda la vía del monoacilglicerol (MGAT y DGAT) para los quilomicrones.
+
+•
+
+Si el TAG hepático no se oxida ni se exporta, hay hígado graso: resistencia a la insulina, etanol
+y deficiencia de colina son las causas clásicas.
+
+La insulina favorece guardar; el ayuno y las catecolaminas, liberar. El equilibrio lipólisisreesterificación regula la salida de ácidos grasos.
+
+LIPOGÊNESE
+•
+
+La lipogénesis fabrica ácidos grasos de novo en el citosol de hígado y tejido adiposo cuando
+sobran carbohidratos e insulina.
+
+•
+
+La acetil-CoA sale de la mitocondria como citrato; la ATP-citrato liasa la libera en el citosol y el
+oxalacetato vuelve como malato y piruvato, generando NADPH por la enzima málica.
+
+•
+
+La acetil-CoA carboxilasa (con biotina) es la enzima reguladora: forma malonil-CoA, que
+además inhibe la CPT-I y apaga la β-oxidación.
+
+•
+
+Regulación de la ACC: citrato e insulina la encienden; palmitoil-CoA, glucagón, adrenalina y
+AMPK la apagan por fosforilación.
+
+•
+
+La ácido graso sintasa construye palmitato (16:0) en siete ciclos: saldo de 8 acetil-CoA, 7 ATP y
+14 NADPH.
+
+•
+
+El NADPH viene de la vía de las pentosas, la enzima málica y la isocitrato deshidrogenasa
+citosólica.
+
+@By.homeo
+
+46
+
+•
+
+Elongación y desaturación ocurren en el retículo endoplasmático; no pasamos del carbono 9,
+así que linoleico y α-linolénico son esenciales.
+
+•
+
+Crónicamente hiperactiva, la lipogénesis contribuye al hígado graso y a la
+hipertrigliceridemia.
+
+LIPOLISIS
+•
+
+La lipólisis hidroliza el TAG del adipocito en 3 ácidos grasos libres + 1 glicerol. No produce
+ATP: moviliza combustible.
+
+•
+
+Orden de enzimas: ATGL (TAG DAG), lipasa sensible a hormona (DAG MAG) y MAG lipasa
+(MAG glicerol).
+
+•
+
+El disparo es hormonal: glucagón/adrenalina AMPc PKA fosforila perilipina y LHS. La
+insulina es el freno más potente.
+
+•
+
+Los ácidos grasos viajan unidos a albúmina hacia músculo, corazón e hígado para la
+β-oxidación.
+
+•
+
+El glicerol va al hígado para gluconeogénesis; el adipocito no lo usa porque carece de glicerol
+cinasa.
+
+•
+
+Hay un ciclo continuo de lipólisis y reesterificación; el equilibrio entre ambos decide cuántos
+ácidos grasos salen a la sangre.
+
+•
+
+Sin insulina, la lipólisis sin freno es el primer paso de la cetoacidosis diabética.
+
+β-OXIDACIÓN
+•
+
+La β-oxidación ocurre en la matriz mitocondrial y corta el ácido graso de 2 en 2 carbonos
+liberando acetil-CoA.
+
+•
+
+Antes hay que activar el ácido graso a acil-CoA (tiocinasa, costo de 2 ATP equivalentes) y
+meterlo con el sistema de la carnitina (CPT-I, translocasa, CPT-II).
+
+•
+•
+
+La CPT-I es el paso regulador: la inhibe el malonil-CoA cuando hay insulina y síntesis de grasa.
+
+•
+•
+
+Palmitato (16C): 7 vueltas, 8 acetil-CoA, 106 ATP netos.
+
+•
+
+Defectos de la vía dan hipoglucemia hipocetósica en ayuno.
+
+Cada vuelta: oxidación (FADH₂) hidratación oxidación (NADH) tiolisis, con 4 ATP por
+vuelta.
+Cadena impar propionil-CoA succinil-CoA, única parte glucogénica; cadena muy larga
+empieza en peroxisomas sin producir ATP.
+
+CETOGENESE
+•
+
+La cetogénesis ocurre en la mitocondria hepática y convierte el exceso de acetil-CoA de la βoxidación en acetoacetato, β-hidroxibutirato y acetona.
+
+•
+
+Enzimas en orden: tiolasa HMG-CoA sintasa mitocondrial (paso limitante) HMG-CoA liasa
+β- hidroxibutirato deshidrogenasa.
+
+•
+
+El β-hidroxibutirato predomina cuando la relación NADH/NAD+ es alta; la acetona se exhala y
+da el aliento afrutado.
+
+•
+
+Regulación en tres pasos: lipólisis, puerta CPT-I/malonil-CoA y destino del acetil-CoA según el
+oxalacetato disponible.
+
+•
+
+La relación insulina/glucagón baja la favorece; la insulina es el freno que separa la cetosis
+fisiológica de la cetoacidosis.
+
+•
+
+El hígado no usa cuerpos cetónicos porque carece de tioforasa; los queman músculo, corazón
+y cerebro en ayuno prolongado.
+
+@By.homeo
+
+47
+
+CETOLISE
+•
+
+La cetólisis quema cuerpos cetónicos en la mitocondria de tejidos extrahepáticos: músculo,
+corazón, cerebro en ayuno prolongado y riñón.
+
+•
+
+Tres pasos: β-hidroxibutirato deshidrogenasa (produce NADH) tioforasa (activa con
+succinil-CoA) tiolasa (entrega 2 acetil-CoA al ciclo de Krebs).
+
+•
+•
+•
+
+El hígado no hace cetólisis porque carece de tioforasa; por eso exporta lo que fabrica.
+
+•
+
+Defecto de cetólisis = cetoacidosis con glucosa normal; defecto de cetogénesis =
+hipoglucemia hipocetósica.
+
+Saldos: β-hidroxibutirato 21,5 ATP y acetoacetato 19 ATP netos en el tejido que los quema.
+La regula la oferta: manda la relación insulina/glucagón sobre lipólisis y cetogénesis; la
+maquinaria periférica se satura cerca de 12 mmol/L.
+
+METABOLISMO DE COLESTEROL
+•
+
+El colesterol viene de la dieta y de la síntesis endógena (~700 mg/día); todos sus carbonos
+salen de la acetil-CoA citosólica.
+
+•
+
+Vía: acetil-CoA acetoacetil-CoA HMG-CoA mevalonato isoprenoides escualeno
+lanosterol colesterol.
+
+•
+
+La HMG-CoA reductasa es el paso limitante: la activan insulina y hormona tiroidea; la inhiben
+glucagón, colesterol/oxiesteroles vía SREBP y las estatinas.
+
+•
+
+El colesterol intracelular coordina todo: frena síntesis y receptores LDL, activa ACAT y
+favorece la salida a HDL.
+
+•
+
+ACAT esterifica dentro de la célula, LCAT en plasma sobre HDL y CETP intercambia ésteres
+entre lipoproteínas.
+
+•
+
+No se degrada el anillo esteroide: se elimina como ácidos biliares (paso regulador:
+7α-hidroxilasa) y colesterol fecal, con circulación enterohepática.
+
+INTEGRACIÓN LIPIDICA
+•
+
+La integración lipídica se resume en un interruptor: según la relación insulina/glucagón, el
+cuerpo guarda grasa o la quema.
+
+•
+
+Los lípidos entran con la dieta, viajan en lipoproteínas, se guardan como triacilglicerol cuando
+sobra energía y se movilizan u oxidan cuando falta.
+
+•
+
+Quilomicrones llevan el TAG de la dieta; la lipoproteína lipasa, activada por apo C-II, lo
+entrega a los tejidos y los remanentes van al hígado vía apo E.
+
+•
+
+El hígado exporta TAG en VLDL, que se convierte en IDL y LDL ricas en colesterol; el HDL hace
+el transporte reverso de colesterol y protege contra la aterosclerosis.
+
+•
+
+Con exceso de energía, la insulina estimula lipogénesis y síntesis de TAG; el malonil-CoA frena
+la beta-oxidación inhibiendo CPT-I, así fabricar grasa y quemarla no ocurren a la vez.
+
+•
+
+En ayuno o estrés, glucagón y catecolaminas activan la lipólisis, los ácidos grasos se
+beta-oxidan y el hígado puede formar cuerpos cetónicos.
+
+•
+
+El colesterol se usa en membranas, hormonas esteroides y sales biliares; su exceso en LDL es
+el principal riesgo aterogénico.
+
+METABOLISMO DE A.A
+•
+
+Los AA no se almacenan: hay un fondo común alimentado por dieta, síntesis y proteólisis, con
+recambio proteico continuo.
+
+@By.homeo
+
+48
+
+•
+
+Esenciales nutricionales: histidina, isoleucina, leucina, lisina, metionina, fenilalanina, treonina,
+triptófano y valina. Tirosina y cisteína son condicionales porque vienen de fenilalanina y
+metionina.
+
+•
+
+El nitrógeno se concentra en el glutamato por transaminación (B6) y se libera como NH₄⁺ por
+la glutamato deshidrogenasa; viaja seguro como alanina y glutamina.
+
+•
+
+El amoníaco se elimina como urea en el hígado: CPS I activada por N-acetilglutamato, costo
+de 4 enlaces fosfato de alta energía por urea.
+
+•
+
+Esqueletos: glucogénicos, cetogénicos puros (solo leucina y lisina) y mixtos; el acetil-CoA no
+puede dar glucosa neta.
+
+•
+
+Precursores clave: triptófano serotonina/melatonina; tirosina catecolaminas, T3/T4 y
+melanina; glicina hemo y glutatión; arginina NO; histidina histamina; metionina SAM.
+
+•
+
+Insulina construye proteína; glucagón y cortisol la degradan y activan gluconeogénesis y ciclo
+de la urea.
+
+•
+
+Clínica: hiperamonemia (ciclo de la urea e insuficiencia hepática), fenilcetonuria, jarabe de
+arce, kwashiorkor y transaminasas como marcadores (ALT más hepática que AST).
+
+CICLO ALANINA
+•
+
+El ciclo glucosa-alanina conecta músculo e hígado: transporta nitrógeno seguro y devuelve
+glucosa.
+
+•
+•
+
+En el músculo: glutamato + piruvato alanina + α-cetoglutarato por la ALT (vitamina B6).
+
+•
+
+Predomina en ayuno, ejercicio prolongado y estados catabólicos; lo activan glucagón y
+cortisol y lo frena la insulina.
+
+•
+
+Costo neto: unos 4 enlaces de alta energía por vuelta, pagados por el hígado oxidando ácidos
+grasos.
+
+•
+•
+
+No confundir con el ciclo de Cori: el lactato no lleva nitrógeno; la alanina sí.
+
+En el hígado: la alanina da piruvato ( gluconeogénesis glucosa) y glutamato ( NH₄⁺ y
+aspartato urea).
+
+La alanina es el principal vehículo plasmático de nitrógeno hacia el hígado; la glutamina es el
+otro gran transportador, hacia intestino y riñón.
+
+CICLO DA UREA
+•
+•
+
+El ciclo de la urea ocurre solo en el hígado: pasos 1 y 2 en mitocondria, pasos 3 a 5 en citosol.
+
+•
+•
+
+CPS I es la marcapasos y exige N-acetilglutamato; la arginina estimula su síntesis.
+
+•
+
+Costo: 3 ATP = 4 enlaces de alta energía por urea; sale fumarato que conecta con el ciclo de
+Krebs.
+
+•
+
+Enfermedades: OTC ligada al X con orótico alto; CPS I/NAGS con orótico bajo; citrulinemia;
+aciduria argininosuccínica con tricorrexis; hiperargininemia con espasticidad.
+
+•
+
+La hiperamonemia daña el cerebro por acumulación de glutamina en astrocitos y edema
+cerebral.
+
+Enzimas en orden: CPS I OTC argininosuccinato sintetasa argininosuccinato liasa
+arginasa.
+Los nitrógenos vienen del NH₄⁺ y del aspartato; el carbono, del bicarbonato; la ornitina se
+recicla.
+
+@By.homeo
+
+49
+
+METABOLISMO HEMO
+•
+•
+
+El hemo es protoporfirina IX + Fe²⁺; se fabrican unos 300 mg/día, 85% en la médula ósea.
+
+•
+
+Regulación: ALAS1 hepática reprimida por hemo; ALAS2 eritroide regulada por hierro y
+eritropoyetina.
+
+•
+
+Porfirias: precursores ALA/PBG dan crisis neuroviscerales; porfirinas en piel dan
+fotosensibilidad. El plomo inhibe ALA deshidratasa y ferroquelatasa.
+
+•
+
+Catabolismo: macrófagos del bazo hemo oxigenasa (biliverdina + CO + Fe²⁺ reciclado)
+biliverdina reductasa (NADPH) bilirrubina no conjugada.
+
+•
+
+La bilirrubina indirecta es liposoluble y tóxica, viaja con albúmina y el hígado la conjuga con
+UGT1A1 y la secreta por MRP2 a la bilis.
+
+•
+
+En el intestino las bacterias forman urobilinógenos: estercobilina en heces, urobilina en orina
+y una fracción con circulación enterohepática.
+
+Síntesis: glicina + succinil-CoA ALA (mitocondria, ALAS, paso limitante, B6) PBG y
+uroporfirinógeno III (citosol) protoporfirina IX y ferroquelatasa (mitocondria). Para un
+hemo: 8 glicinas y 8 succinil-CoA.
+
+METABOLISMO HIERO (Fe²+)
+•
+
+El cuerpo tiene 3 a 4 g de hierro, la mayor parte en la hemoglobina; se pierden unos 1 mg/día
+y se absorben 1 a 2 mg/día en el duodeno. No hay excreción regulada.
+
+•
+
+El hierro hemo se absorbe mejor; el no hemo (Fe³⁺) debe reducirse por la DCytB a Fe²⁺ para
+entrar por el DMT1. La vitamina C ayuda; fitatos, polifenoles y calcio frenan.
+
+•
+
+En el enterocito: ferritina guarda (hasta 4.500 átomos) y ferroportina exporta; la hefaestina/
+ceruloplasmina oxida el hierro para unirlo a la transferrina (saturación normal cercana al
+30%).
+
+•
+
+El gran reciclaje viene de los macrófagos que degradan eritrocitos senescentes: 20 a 25
+mg/día.
+
+•
+
+La hepcidina hepática degrada la ferroportina y es el freno sistémico: sube con sobrecarga e
+inflamación (IL-6) y baja con ferropenia y eritropoyesis.
+
+•
+
+Dentro de la célula manda el sistema IRP/IRE: sin hierro se fabrica receptor de transferrina y
+no ferritina; con hierro, al revés.
+
+•
+
+Clínica: ferropenia (ferritina baja, TIBC alta), anemia inflamatoria (ferritina alta, hierro
+secuestrado) y hemocromatosis (HFE, hepcidina baja, saturación mayor de 45%, flebotomía).
+
+@By.homeo
+
+50
+
+NUCLEÓTIDOS
+•
+
+Nucleótido = base + pentosa + fosfato. Purinas: A y G. Pirimidinas: C, T y U. Nucleósido es sin
+fosfato.
+
+•
+
+Funciones: ADN/ARN, ATP (energía, ~1 mmol/L), cAMP/cGMP (segundos mensajeros, ~1
+nmol/L), GTP (proteínas G y síntesis proteica), UDP-azúcares, CDP-lípidos, PAPS, SAM y parte
+de NAD, FAD y CoA.
+
+•
+•
+
+Los nucleótidos no son esenciales en la dieta: síntesis de novo y recuperación.
+
+•
+
+Regulación purina: PRPP sintasa y PRPP glutamil amidotransferasa (limitante) inhibidas por
+IMP, AMP y GMP.
+
+•
+
+Pirimidinas: anillo primero, PRPP al final; enzima clave carbamoil fosfato sintasa II citosólica
+(inhibida por UTP, activada por PRPP); primer nucleótido UMP.
+
+•
+
+Ambas vías se controlan de forma coordinada, mol por mol, con el PRPP como precursor
+común.
+
+Purinas: anillo construido sobre el PRPP; donadores glicina, glutamina, aspartato, CO₂ y THF;
+primer producto IMP, que se bifurca a AMP (usa GTP) y GMP (usa ATP).
+
+METABOL. DE PURINAS Y PIRIMIDINAS
+•
+•
+
+Purinas y pirimidinas no son esenciales en la dieta: síntesis de novo más recuperación.
+
+•
+
+Recuperación: APRT (adenina AMP) y HGPRT (hipoxantina IMP, guanina GMP). Reciclar
+ahorra energía y frena la síntesis de novo.
+
+•
+
+Catabolismo purina: adenosina inosina hipoxantina xantina ácido úrico (xantina
+oxidasa). Sin uricasa, el ácido úrico es el producto final humano.
+
+•
+
+Gota: cristales de urato de sodio por sobreproducción o, más a menudo, subexcreción renal.
+Alopurinol inhibe la xantina oxidasa.
+
+•
+
+Lesch-Nyhan: sin HGPRT, hiperuricemia grave y automutilación. ADA deficiente:
+inmunodeficiencia grave. Von Gierke: más PRPP, más purinas.
+
+•
+•
+
+Catabolismo pirimidina: CO₂, NH₃, β-alanina y β-aminoisobutirato, todos hidrosolubles.
+
+Purinas: anillo sobre el PRPP, primer producto IMP; enzima limitante PRPP glutamil
+amidotransferasa. Pirimidinas: anillo primero, enzima clave carbamoil fosfato sintasa II,
+primer producto UMP.
+
+Antimetabolitos: falsos ladrillos que bloquean enzimas o se incorporan al ADN/ARN:
+quimioterapia, inmunosupresión y antivirales.
+
+NUTRICIÓN
+•
+
+Digestión: carbohidratos a monosacáridos (SGLT1/GLUT5), lípidos a micelas y quilomicrones,
+proteínas a aminoácidos. Sin lactasa, sin sales biliares o sin lipasa hay malabsorción
+característica.
+
+•
+
+Balance energético: ingesta frente a gasto (basal 60-70%, actividad 20-30%, efecto térmico
+10-15%). Carbohidratos y proteínas 4 kcal/g, lípidos 9, etanol 7. Obesidad: IMC desde 30.
+
+•
+
+Balance de nitrógeno positivo en crecimiento y embarazo, negativo en ayuno y enfermedad.
+Aminoácidos esenciales deben venir de la dieta.
+
+•
+
+Marasmo: déficit global, emaciación sin edema. Kwashiorkor: déficit proteico, edema por
+hipoalbuminemia e hígado graso.
+
+•
+
+Vitaminas liposolubles A, D, E, K; hidrosolubles complejo B y C. Clásicos: A-xeroftalmía,
+D-raquitismo, B1-beriberi, niacina-pelagra, B12-anemia perniciosa con daño neurológico,
+folato-tubo neural, C- escorbuto, K-hemorragia.
+
+@By.homeo
+
+51
+
+•
+•
+
+Núcleo arcuato: NPY/AgRP dan hambre; POMC (α-MSH sobre MC4R) y CART dan saciedad.
+
+•
+
+UCP1 desacopla la mitocondria del tejido adiposo marrón y disipa energía como calor; el DNP
+hace lo mismo en todo el cuerpo y puede ser fatal.
+
+Corto plazo: ghrelina (hambre) frente a CCK, PYY y GLP-1 (saciedad). Largo plazo: leptina e
+insulina informan las reservas; en la obesidad común hay resistencia a la leptina.
+
+SÍNDROME METABÓLICA
+•
+
+Diagnóstico: tres o más de cintura elevada, triglicéridos 150 mg/dL, HDL bajo, presión
+130/85 mmHg y glucemia en ayunas 100 mg/dL.
+
+•
+
+Raíz: balance energético positivo con grasa visceral inflamada y grasa ectópica en hígado,
+músculo y páncreas.
+
+•
+
+Mecanismo central: resistencia a la insulina por ácidos grasos libres e inflamación que
+bloquean la vía PI3K/AKT; el páncreas compensa con hiperinsulinemia hasta agotarse y
+aparecer la diabetes tipo 2.
+
+•
+
+Dislipidemia aterogénica: triglicéridos altos, HDL bajo y LDL pequeñas y densas por
+sobreproducción hepática de VLDL.
+
+•
+
+Acompañan hipertensión, estado protrombótico, hígado graso metabólico, hiperuricemia y
+ovario poliquístico.
+
+•
+
+Tratamiento: perder 5-10% del peso y moverse es la base; metformina y agonistas de GLP-1
+según el caso, más el control de lípidos y presión arterial.
+
+METABOLISMO DO ETANOL
+•
+•
+
+El etanol no se almacena: se oxida sobre todo en el hígado, con cinética casi de orden cero.
+
+•
+
+Vía inducible: MEOS/CYP2E1 microsomal, con NADPH y O₂; se induce en el consumo crónico,
+da tolerancia metabólica y estrés oxidativo.
+
+•
+
+El acetaldehído es el intermediario tóxico; su acumulación por defecto de ALDH2 o por
+disulfiram produce rubor y malestar.
+
+•
+
+La relación NADH/NAD+ alta explica el hígado graso (menos β-oxidación, más esterificación),
+la hipoglucemia en ayuno, la hiperlactacidemia y la gota.
+
+•
+
+La esteatosis alcohólica es la primera etapa, reversible, de la hepatopatía que puede terminar
+en cirrosis.
+
+Vía principal: ADH citosólica (etanol acetaldehído) y ALDH2 mitocondrial (acetaldehído
+acetato), produciendo 2 NADH por etanol.
+
+REPASOS Y PATOLOGÍAS
+
+@By.homeo
+
+52
+
+ICTERICIA
+•
+
+Hiperbilirrubinemia es bilirrubina total mayor de 1 mg/dl (17,1 µmol/L); la ictericia se ve desde
+unos 2 a 2,5 mg/dl, primero en escleróticas.
+
+•
+
+Prehepática (hemolítica): indirecta, sin bilirrubina en orina, urobilinógeno urinario , heces
+oscuras. Riesgo neonatal: kernicterus.
+
+•
+•
+
+Hepática: bilirrubina mixta, coluria, hipocolia y transaminasas muy altas (hepatitis, cirrosis).
+
+•
+
+Hereditarias: Gilbert y Crigler-Najjar (UGT1A1, indirecta); Dubin-Johnson (MRP2, directa,
+hígado negro) y Rotor (directa).
+
+•
+
+La reacción de van den Bergh explica los nombres: la conjugada reacciona “directa” con el
+reactivo diazo; la no conjugada necesita metanol, por eso es “indirecta”.
+
+Posthepática (obstructiva): directa, acolia, coluria, prurito, urobilinógeno urinario ausente
+y fosfatasa alcalina/GGT muy altas (cálculos, tumor de páncreas).
+
+REPASSO 01
+•
+
+Repaso de 35 preguntas de Bioquímica basado en el Harper: metabolismo general, glucólisis,
+glucógeno, gluconeogénesis y vía de las pentosas.
+
+•
+
+Oxidación de ácidos grasos y cetogénesis, biosíntesis de ácidos grasos, transporte y
+almacenamiento de lípidos y metabolismo del colesterol.
+
+•
+
+Porfirinas y pigmentos biliares, nucleótidos de purina y pirimidina, nutrición, digestión,
+absorción y micronutrientes.
+
+•
+
+Ejemplo clave: sintetizar palmitato requiere 8 acetil-CoA, 7 ATP y 14 NADPH; la AMPK fosforila
+e inactiva la acetil-CoA carboxilasa.
+
+REPASSO 02
+•
+
+Repaso de 28 preguntas de Bioquímica con casos clínicos, basado en el Harper: metabolismo
+de carbohidratos, lípidos, colesterol y aminoácidos.
+
+•
+
+Ciclo de la urea, porfirinas, nucleótidos, sistema endocrino y acción hormonal, nutrición y
+micronutrientes.
+
+•
+
+Caso clave: en la prueba de tolerancia oral a la glucosa, un valor a las 2 horas mayor o igual a
+200 mg/dL cumple criterio de diabetes mellitus.
+
+@By.homeo
+
+53
+
+INMUNOLOGÍA
+Fuente: Abbas, Inmunología, 10ª edición.
+
+1ª ERA
+ASPECTO GENERALES
+•
+
+Sistema inmunitario = componentes; inmunidad = capacidad de protección; respuesta
+inmunitaria = proceso frente a una amenaza.
+
+•
+
+Innata: rápida, patrones (PAMPs/DAMPs vía PRR), inflamación, sin memoria clásica.
+Adaptativa: linfocitos B y T, especificidad, diversidad, expansión clonal, memoria y tolerancia.
+
+•
+
+Humoral (anticuerpos) contra microbios extracelulares y toxinas; celular (linfocitos T) contra
+microbios intracelulares y células anormales.
+
+•
+
+Activa (infección o vacuna) genera memoria y dura mucho; pasiva (anticuerpos transferidos)
+es inmediata, sin memoria y de corta duración.
+
+INTRODUCIÓN AL S.IMUNO
+•
+
+Bazo filtra sangre (pulpa blanca = linfocitos/PALS; pulpa roja = eritrocitos y macrófagos).
+Ganglio linfático filtra linfa (corteza = B; paracorteza = T).
+
+•
+
+Timo: maduración y selección (positiva y negativa) de linfocitos T; su fallo causa deficiencia T,
+como en el síndrome de DiGeorge.
+
+•
+
+Fagocitos: neutrófilos (respuesta aguda, vida corta) y monocitos/macrófagos (fagocitosis,
+citocinas, presentación antigénica y reparación).
+
+•
+
+Mastocitos, basófilos y eosinófilos: gránulos con mediadores, defensa contra helmintos y
+alergia. Células dendríticas: centinelas que capturan antígenos y activan linfocitos T vírgenes;
+las plasmocitoides producen interferón tipo I.
+
+•
+
+MALT y piel: sistemas especializados en las barreras epiteliales, tolerantes con los
+comensales.
+
+INMUNIDAD INNATA 1.0
+•
+
+La inmunidad innata está siempre presente y lista: es la primera línea de defensa, sin
+necesidad de exposición previa.
+
+•
+
+Sus componentes: barreras epiteliales, células centinela (macrófagos, mastocitos, DC),
+leucocitos reclutados (neutrófilos, monocitos, NK) y proteínas plasmáticas como el
+complemento.
+
+•
+•
+
+Las dos grandes respuestas protectoras son la inflamación y la defensa antivírica.
+
+•
+
+No reacciona contra lo propio sano: sin ligandos en células normales, receptores en
+compartimentos protegidos y proteínas reguladoras.
+
+•
+
+TLR de superficie (1, 2, 4, 5, 6): PAMP extracelulares, sobre todo bacterianos y micóticos. TLR
+endosómicos (3, 7, 8, 9): ácidos nucleicos víricos y CpG no metilados.
+
+•
+
+Adaptadores: MyD88 NF-κB (inflamación; en TLR7/8/9 también IRF7 IFN-α) y TRIF IRF3
+(IFN-β), usado por TLR3 y TLR4.
+
+•
+
+Deficiencia de UNC93B o TLR3: encefalitis por VHS-1, porque en el SNC falta la redundancia de
+otros sensores.
+
+Reconoce PAMP (patrones microbianos compartidos) y DAMP (moléculas de células dañadas),
+no epítopos únicos: especificidad amplia pero limitada.
+
+@By.homeo
+
+54
+
+•
+
+NLR/NOD1/NOD2: sensores citosólicos de fragmentos de peptidoglucano (iE-DAP y MDP)
+NF-κB e inflamación. Mutaciones de NOD2 se asocian a enfermedad de Crohn.
+
+•
+
+La innata puede mostrar inmunidad entrenada, pero la memoria específica con expansión
+clonal es de la adaptativa (base de la vacunación).
+
+INMUNIDAD INNATA 2 +
+•
+
+CDS/cGAS-STING: ADN bicatenario en el citosol es señal de peligro por su localización. cGAS
+produce cGAMP STING TBK1 IRF3 IFN tipo I; STING también estimula la autofagia.
+
+•
+
+Ganancia de función de STING: interferonopatía, dentro de los síndromes autoinflamatorios
+(distintos de la autoinmunidad adaptativa).
+
+•
+
+RIG-I: ARN con 5'-trifosfato sin capuchón y ARNbc corto. MDA5: ARNbc largo (1-6 kb), clave
+frente a picornavirus. Ambos señalizan por MAVS IRF3/IRF7 IFN-α/β.
+
+•
+
+Inflamasoma = detector + adaptador + caspasa-1: procesa pro-IL-1β y pro-IL-18 y escinde la
+gasdermina D (piroptosis).
+
+•
+
+NLRP3 responde a cristales de urato (gota), colesterol, ATP y daño lisosómico: por eso los
+antagonistas de IL-1 tratan la gota grave y se estudian en aterosclerosis y diabetes tipo 2
+(ensayo CANTOS con canakinumab).
+
+•
+•
+
+Mutación de la pirina: fiebre mediterránea familiar.
+
+•
+
+Barreras epiteliales: uniones herméticas, queratina, moco con mucinas y péptidos
+antimicrobianos.
+
+•
+
+NK: matan células infectadas (perforina + granzimas) y producen IFN-γ que activa
+macrófagos.
+
+Lectinas tipo C (CLR): reconocen glúcidos microbianos de forma dependiente de Ca2+;
+facilitan fagocitosis y secreción de citocinas. No confundir el receptor de manosa (CD206) con
+la MBL soluble del complemento.
+
+INFLAMACIÓN
+•
+
+La inflamación aguda lleva leucocitos, proteínas plasmáticas y líquido desde la sangre al
+tejido infectado o dañado.
+
+•
+
+Empieza con el reconocimiento de PAMP/DAMP por células centinela (macrófagos, DC,
+mastocitos), que secretan mediadores sobre los vasos.
+
+•
+
+TNF: mediador central agudo, activación endotelial y shock séptico en exceso. IL-1: efectos
+parecidos, fiebre e inducción de CXCL8. IL-6: proteínas de fase aguda, hepcidina, Th17 y
+maduración B.
+
+•
+
+CXCL8 recluta neutrófilos; IL-12 induce IFN-γ y Th1; IL-15 mantiene NK y T CD8 de memoria;
+IL-18 (inflamasoma) potencia IFN-γ con IL-12.
+
+•
+
+IFN tipo I: estado antiviral y más MHC I. IFN-γ: activación clásica del macrófago (M1). IL-10 y
+TGF-β: freno y reparación.
+
+•
+
+Etapas: reconocimiento fase vascular reclutamiento leucocitario fagocitosis/destrucción
+resolución con macrófagos reparadores.
+
+•
+•
+
+Tétrada clínica: rubor, calor, tumor y dolor, más pérdida de función.
+En la inflamación crónica predominan macrófagos y linfocitos; los macrófagos también
+reparan: limpian células muertas y secretan factores de crecimiento y TGF-β.
+
+@By.homeo
+
+55
+
+ANTIINFLAMATORIO (Doubts)
+•
+•
+
+AINEs: bloquean COX prostaglandinas dolor, fiebre e inflamación.
+
+•
+•
+•
+
+Antihistamínicos H1: bloquean los efectos de la histamina, útiles en alergia, urticaria y prurito.
+
+Corticoides: actúan más arriba, modifican la expresión génica y bajan citocinas,
+prostaglandinas y leucotrienos.
+Biológicos: bloquean una citocina o su receptor de forma específica, como TNF, IL-6 o IL-17.
+Cada grupo interrumpe la cascada inflamatoria en un punto distinto, y eso explica su
+potencia y sus riesgos.
+
+ANTÍGENO • ANTICUERPOS • CTQ
+•
+
+Antígeno es reconocido; epítopo es la porción reconocida; hapteno necesita carrier;
+inmunógeno sí induce respuesta adaptativa.
+
+•
+
+Anticuerpo = 2 cadenas pesadas + 2 ligeras (κ o λ); Fab une el antígeno y Fc ejecuta funciones
+efectoras.
+
+•
+
+Isotipo = región constante de la cadena pesada (IgG, IgM, IgA, IgE, IgD); alotipo = variantes
+alélicas; idiotipo = región variable de cada clon.
+
+•
+
+Funciones: neutralización, opsonización, complemento, ADCC, sensibilización por IgE,
+transporte y aglutinación/precipitación.
+
+•
+
+Citocinas: pleiotropía, redundancia, acción autocrina/paracrina/endocrina y síntesis
+transitoria tras el estímulo; las quimiocinas guían leucocitos y organizan los órganos
+linfoides.
+
+CMH
+•
+
+Las células dendríticas son las APC más eficaces para activar linfocitos T vírgenes; macrófagos
+y linfocitos B presentan sobre todo a linfocitos T CD4+ ya activados.
+
+•
+
+CMH I (HLA-A, HLA-B, HLA-C + β2-microglobulina) se expresa en casi todas las células
+nucleadas, une péptidos de 8-11 aminoácidos y presenta a CD8+.
+
+•
+
+CMH II (HLA-DR, HLA-DP, HLA-DQ; cadenas α y β) se expresa en APC profesionales, une
+péptidos de 10 a más de 30 aminoácidos y presenta a CD4+.
+
+•
+
+Vía endógena: proteína citosólica ubiquitina proteasoma TAP retículo endoplasmático
+CMH I CD8+.
+
+•
+
+Vía exógena: antígeno extracelular endosoma/lisosoma cadena invariante (Ii) CLIP
+HLA-DM CMH II CD4+.
+
+•
+
+Presentación cruzada: antígeno exógeno capturado por la célula dendrítica que termina
+presentado por CMH I a CD8+.
+
+•
+
+El polimorfismo del HLA se concentra en la hendidura de unión al péptido: explica la
+diversidad de péptidos presentados y el rechazo de trasplantes.
+
+•
+
+CD1 presenta antígenos lipídicos a linfocitos T NKT; no es una molécula clásica del CMH.
+
+2ª ERA
+
+@By.homeo
+
+56
+
+GENERALIDADES LINFOCITOS
+•
+
+HSC precursor linfoide común: los linfocitos B maduran sobre todo en la médula ósea (IL-7,
+CXCL12) y los linfocitos T en el timo (CCL25/CCR9, Notch-1); también surgen NK e ILC.
+
+•
+
+El BCR reconoce antígenos nativos y señaliza por CD79a/CD79b (Igα/Igβ); el TCR reconoce
+péptidos presentados por el CMH y señaliza por CD3 y cadenas ζ.
+
+•
+
+La recombinación V(D)J (RAG-1/RAG-2, RSS, NHEJ y TdT) genera la diversidad combinatoria y
+de unión de BCR y TCR antes del encuentro con el antígeno.
+
+•
+
+Sin RAG no hay receptores funcionales: SCID T- B- NK+; sin cadena γ común fallan IL-7/IL-15 y
+se pierden T y NK (SCID ligada al X).
+
+•
+
+El prerreceptor (pre-BCR/pre-TCR) es el primer punto de control: supervivencia, proliferación
+y exclusión alélica; su señal depende de BTK en el linfocito B.
+
+•
+
+Selección positiva: el TCR debe reconocer el CMH propio (define CD4 o CD8). Selección
+negativa: alta afinidad por lo propio deleción clonal; en el linfocito B antes puede haber
+edición del receptor.
+
+•
+
+AIRE permite expresar antígenos restringidos a tejidos en el timo; su mutación causa
+APECED/APS-1 por falla de la tolerancia central.
+
+ONTOGENIA B
+•
+
+Orden de maduración: pro-B (reordenamiento de la cadena pesada μ) pre-B (pre-BCR: μ +
+cadena ligera sustituta + CD79a/b) B inmaduro (IgM+) B transicional (bazo) B maduro
+virgen (IgM+ IgD+).
+
+•
+
+El pre-BCR es el primer punto de control: señal por BTK, proliferación y exclusión alélica;
+luego se reordena la cadena ligera (primero κ, después λ).
+
+•
+
+Frente a autoantígenos en la médula ósea: edición del receptor, deleción clonal o anergia
+(tolerancia central).
+
+•
+
+Subpoblaciones: foliculares (T-dependientes, IgM/IgD, BAFF), B-1 (hígado fetal, anticuerpos
+naturales IgM) y zona marginal (CD21 alto, IgM alta, respuesta rápida TI-2 frente a bacterias
+encapsuladas).
+
+•
+
+La zona marginal es inmadura en menores de 2 años: por eso las vacunas conjugadas
+convierten el polisacárido en respuesta T-dependiente.
+
+•
+
+Activación T-dependiente (antígenos proteínicos): BCR + presentación en CMH II a Tfh +
+CD40L-CD40 + citocinas (IL-21, IL-4) centro germinal.
+
+•
+
+En el centro germinal: hipermutación somática, maduración de la afinidad y cambio de
+isotipo (AID), con producción de células plasmáticas y linfocitos B de memoria.
+
+•
+
+Activación T-independiente (polisacáridos repetitivos): rápida, sobre todo IgM, con poca
+memoria y escasa maduración de la afinidad.
+
+ONTOGENIA T
+•
+
+Los precursores T llegan de la médula ósea al timo (CCL25/CCR9, Notch, IL-7) y maduran de la
+corteza a la médula.
+
+•
+
+Estadios DN1-DN4 (CD44/CD25): compromiso con el linaje T y reordenamiento de la cadena β
+del TCR.
+
+•
+
+El pre-TCR (cadena β + pre-Tα + CD3/ζ) es el primer punto de control: supervivencia,
+proliferación, exclusión alélica de la cadena β y paso a doble positivo.
+
+•
+
+En el estadio DP (CD4+ CD8+) se reordena la cadena α (sin segmentos D; se elimina el locus δ)
+y se expresa el TCRαβ maduro.
+
+@By.homeo
+
+57
+
+•
+
+Selección positiva en la corteza (células epiteliales tímicas corticales): reconocimiento débilintermedio del CMH propio supervivencia y compromiso CD4 (CMH II) o CD8 (CMH I); sin
+reconocimiento muerte por abandono.
+
+•
+
+Selección negativa en la médula (células epiteliales tímicas medulares con AIRE y células
+dendríticas): alta afinidad por lo propio apoptosis (BIM) o diferenciación a Treg (FOXP3+).
+
+•
+
+CCR7 (ligandos CCL19/CCL21) guía la migración corteza médula y S1PR1 permite la salida de
+linfocitos T vírgenes maduros a la periferia.
+
+•
+
+Mutaciones hipomórficas de RAG causan síndrome de Omenn; la deficiencia de CMH I (TAP) o
+de CMH II causa síndrome del linfocito desnudo tipo I o II, con pérdida selectiva de CD8+ o
+CD4+.
+
+ACTIVACIÓN LINFOCITO T
+•
+
+El linfocito T virgen se activa en órganos linfáticos secundarios por DC maduras; el efector
+actúa en cualquier tejido.
+
+•
+
+Señal 1: TCR + CD4/CD8 reconocen péptido-CMH (CD3/ζ e ITAM señalizan). Señal 2: B7
+(CD80/CD86) — CD28, sin la cual hay anergia. Señal 3: citocinas que fijan el destino.
+
+•
+•
+
+CD40L-CD40 activa a la APC y al linfocito B: retroalimentación que amplifica la respuesta.
+
+•
+
+Activación = CD69, CD25 (IL-2Rα) y CD40L en superficie; la IL-2 autocrina impulsa la expansión
+clonal.
+
+•
+
+Th1 (IFN-γ) activa macrófagos M1 contra intracelulares; Th2 (IL-4/5/13) contra helmintos y en
+alergia; Th17 (IL-17/22) recluta neutrófilos en barreras; Tfh (IL-21) ayuda al B.
+
+•
+
+Los CTL CD8+ matan células infectadas o tumorales con perforina/granzimas y FasL, y
+secretan IFN-γ.
+
+•
+
+Al eliminarse el antígeno, la respuesta se contrae por apoptosis y quedan linfocitos de
+memoria (mantenidos por IL-7 e IL-15), más rápidos y menos dependientes de
+coestimulación.
+
+CTLA-4 y PD-1 son los frenos: compiten con CD28 y apagan al linfocito activado,
+respectivamente.
+
+S. DE COMPLEMENTO
+•
+
+El complemento son más de 30 proteínas plasmáticas, en su mayoría proenzimas, que se
+activan por proteólisis en cascada sobre superficies microbianas.
+
+•
+
+Tres vías: clásica (C1q + Fc de IgM/IgG unidos a antígeno), de la lectina (MBL/ficolinas +
+MASP-1/2) y alternativa (C3b espontáneo + factores B y D, estabilizada por properdina).
+
+•
+
+Clásica y lectina forman la C3-convertasa C4b2a; la alternativa, C3bBb. Todas convergen en
+escindir C3.
+
+•
+
+C3b/iC3b: opsonización. C3a, C4a y C5a: anafilotoxinas e inflamación (C5a, la más potente).
+C5b-9 (MAC): poro y lisis.
+
+•
+
+Regulación en células propias: DAF/CD55 disocia convertasas, MCP y CR1 son cofactores del
+factor I, CD59 bloquea el MAC.
+
+•
+
+Funciones: opsonización y fagocitosis, inflamación, citolisis, potenciación de la respuesta B y
+depuración de inmunocomplejos vía CR1 eritrocitario.
+
+•
+
+Deficiencia de C2: la más frecuente, asociada a lupus. Deficiencia de C3: infecciones
+bacterianas graves. Deficiencia terminal (C5-C9): Neisseria recurrente.
+
+•
+
+HPN: pérdida adquirida de DAF y CD59 por defecto GPI hemólisis intravascular y trombosis.
+
+@By.homeo
+
+58
+
+3ª ERA
+TOLERANCIA - AUTOINMUNIDAD
+•
+
+Tolerancia es falta de respuesta inducida por exposición previa al antígeno; contra lo propio
+se llama autotolerancia y su ruptura produce autoinmunidad.
+
+•
+
+Tolerancia central: en timo y médula ósea. Linfocito T con reconocimiento intenso muere por
+selección negativa o se desvía a Treg; linfocito B edita su receptor, muere o queda anérgico.
+
+•
+
+AIRE permite expresar antígenos tisulares en el timo; su mutación causa síndrome
+poliglandular autoinmune tipo 1.
+
+•
+
+Tolerancia periférica: anergia por antígeno sin coestimulación, supresión por Treg, deleción
+por apoptosis vía Fas y vía mitocondrial, e ignorancia de antígenos secuestrados.
+
+•
+
+CTLA-4 frena temprano compitiendo por B7; PD-1 frena tarde en tejidos. Bloquearlos
+potencia respuestas antitumorales y puede inducir autoinmunidad.
+
+•
+
+Treg: CD4, FOXP3, CD25 alto, CD127 bajo, dependientes de IL-2. Suprimen con IL-10,
+TGF-beta, consumo de IL-2 y CTLA-4. Sin FOXP3 aparece IPEX.
+
+•
+
+Linfocito B: la edición del receptor reescribe la cadena ligera y cambia la especificidad; es
+exclusiva de esta línea.
+
+•
+
+Autoinmunidad: genes predisponentes más desencadenante ambiental, con propagación del
+epítopo y cronicidad porque el antígeno propio persiste.
+
+•
+
+HLA: B27 y espondilitis anquilosante, DR3/DR4 y diabetes tipo 1, epítopo compartido DRB1 y
+artritis reumatoide, DRB1*1501 y esclerosis múltiple.
+
+•
+
+Genes no HLA: PTPN22, CTLA4, IL2RA, IL23R, NOD2, IRF5 y el gen de la insulina; defectos
+monogénicos modelo AIRE, FOXP3, FAS y receptores de IL-10.
+
+•
+
+Infecciones: activan células presentadoras con coestimulación o aportan antígenos con
+mimetismo molecular, como en la fiebre reumática.
+
+•
+
+Enfermedades modelo: LES por inmunocomplejos, miastenia por anticuerpo antirreceptor,
+DM1 y EM con predominio de linfocitos T, AR con anti-CCP y TNF.
+
+INMUNIDAD FRENTE A BACTERIA
+•
+
+Bacteria extracelular: daña por inflamación y toxinas (endotoxina LPS y exotoxinas); la
+defienden fagocitos, complemento y anticuerpos.
+
+•
+
+Reconocimiento por PAMP-PRR (TLR) en macrófagos, DC y mastocitos TNF, IL-1, IL-6 y
+quimiocinas.
+
+•
+•
+
+Complemento: C3b opsoniza, C3a/C5a inflaman y atraen, C5b-C9 lisa (clave en Neisseria).
+
+•
+
+Destrucción: fagolisosoma, estallido respiratorio (NADPH oxidasa superóxido H₂O₂ MPO
+HOCl), NO y NETs.
+
+•
+
+Adaptativa: DC presenta en CMH II; Th17 defiende barreras reclutando neutrófilos y Tfh
+ayuda al B (CD40L + IL-21, centro germinal, AID).
+
+•
+
+Anticuerpos: IgM activa complemento, IgG opsoniza y neutraliza toxinas, IgA protege
+mucosas.
+
+•
+
+Bacteria intracelular: manda el eje IL-12 Th1 IFN-γ macrófago M1, con CTL y granuloma
+como contención.
+
+•
+
+Resolución activa: apoptosis neutrofílica, eferocitosis, IL-10/TGF-β y memoria T y B con
+plasmáticas de larga vida.
+
+Extravasación: rodamiento (selectinas) adhesión firme (integrinas-ICAM-1) diapédesis
+(PECAM-1) quimiotaxis (CXCL8, C5a).
+
+@By.homeo
+
+59
+
+INMUNIDAD FRENTE A VÍRUS
+•
+
+El virus vive dentro de la célula: anticuerpo y complemento actúan sobre el virión libre; la
+célula infectada la eliminan NK y CTL.
+
+•
+
+Sensores: TLR3/7/8/9 endosómicos y RIG-I/MDA5/cGAS-STING citosólicos IRF3/IRF7 IFN
+tipo I.
+
+•
+
+El IFN-α/β (vía IFNAR) crea el estado antiviral (OAS/RNasa L, PKR, Mx), sube el CMH I y activa
+NK; las CDp (TLR7/9) son sus grandes productoras.
+
+•
+
+La NK integra señales: KIR-CMH I inhibe; NKG2D y missing self activan; mata con perforina/
+granzimas, FasL y ADCC (CD16), y produce IFN-γ.
+
+•
+
+Las cDC presentan en CMH II a CD4+ y por presentación cruzada en CMH I a CD8+; tres
+señales activan al T.
+
+•
+
+CTL erradica la infección establecida; Th1/IFN-γ activa macrófagos; Tfh ayuda al B para
+anticuerpos neutralizantes (IgM IgG) que protegen de la reinfección.
+
+•
+
+Evasión: variación antigénica, latencia, bloqueo del IFN, bloqueo del CMH I, señuelos de
+citocinas y agotamiento explican cronicidad y pandemias.
+
+•
+
+Queda memoria T y B y plasmáticas de larga vida: la segunda respuesta es más rápida y
+eficaz.
+
+INMUN. FRENTE HELMINTOS
+•
+
+El helminto es grande y extracelular: no se fagocita; se lo daña desde fuera y se lo expulsa con
+moco, peristaltismo y recambio epitelial.
+
+•
+•
+
+Alarma epitelial: tuft IL-25; epitelio/estroma dañado IL-33 y TSLP; juntas activan a las ILC2.
+
+•
+
+Mastocitos y basófilos (FcεRI-IgE) liberan histamina y mediadores; el basófilo aporta IL-4 para
+el Th2.
+
+•
+
+Eosinófilos: reclutados por eotaxina/CCL11-CCR3 e IL-5; degranulan sobre el parásito (MBP,
+ECP, EPO, EDN) por ADCC, con daño colateral al tejido.
+
+•
+
+Th2 (IL-4/5/13) coordina el tipo 2 y el cambio a IgE; Tfh (IL-21 + CD40L) ayuda al B en el centro
+germinal.
+
+•
+
+M2, Treg, Breg e IgG4 regulan y reparan, pero en exceso favorecen persistencia crónica, que
+el parásito promueve con vesículas y moléculas inmunomoduladoras.
+
+•
+
+Cuando no se elimina, hay granuloma y fibrosis (esquistosomiasis: fibrosis hepática e
+hipertensión portal): la defensa también enferma.
+
+ILC2 producen IL-5 (eosinófilos) e IL-13 (moco y expulsión) sin TCR: respuesta tipo 2 antes que
+la adaptativa.
+
+INMUNO • DEL TRANSPLANTE
+•
+•
+
+Hiperagudo: minutos a horas, anticuerpos preexistentes, complemento, trombosis y necrosis.
+
+•
+
+Crónico: meses a años, inflamación persistente, fibrosis, engrosamiento de la íntima vascular
+y pérdida progresiva de función.
+
+•
+
+Inmunosupresión: inhibidores de calcineurina IL-2, antimetabolitos proliferación,
+corticoides citocinas e inhibidores de mTOR respuesta proliferativa.
+
+•
+
+El equilibrio es evitar el rechazo sin aumentar demasiado infecciones oportunistas ni
+neoplasias.
+
+Agudo: días a meses, linfocitos T y/o anticuerpos contra el donante, inflamación y lesión del
+parénquima.
+
+@By.homeo
+
+60
+
+HIPERSENSIBILIDADES
+•
+
+Tipo I: IgE + mastocitos/basófilos (Th2: IL-4/IL-13 IgE; IL-5 eosinófilos). Inmediata, con fase
+tardía inflamatoria. Ej.: anafilaxia, asma alérgica.
+
+•
+
+Tipo II: IgG/IgM contra antígenos de células o tejidos: opsonización/fagocitosis, inflamación
+por complemento y Fc, o alteración de receptores (Graves, miastenia gravis).
+
+•
+
+Tipo III: inmunocomplejos solubles que se depositan (glomérulos, vasos, articulaciones) y
+activan complemento y neutrófilos. Ej.: LES.
+
+•
+
+Tipo IV: linfocitos T (CD4+ Th1/Th2 y CD8+ citotóxicos), retardada (24-72 h). Ej.: dermatitis de
+contacto y PPD.
+
+•
+
+Clave de examen: tipo II = blanco fijo en célula/tejido; tipo III = complejo circulante que se
+deposita.
+
+INMUNODEFICIENCIA
+•
+
+Primarias: genéticas, más raras; secundarias: adquiridas, mucho más frecuentes y a veces
+reversibles.
+
+•
+•
+•
+•
+•
+
+Anticuerpos bajos: infecciones bacterianas respiratorias recurrentes.
+Linfocitos T bajos o defectuosos: infecciones oportunistas, virus y hongos.
+Fagocito defectuoso: abscesos, granulomas e infecciones por bacterias y hongos.
+Complemento terminal C5-C9 defectuoso: susceptibilidad a Neisseria.
+La clave diagnóstica es relacionar el tipo de infección con el componente inmunitario que
+falla.
+
+TECNICAS INMUNOLOGICAS
+•
+•
+
+Coombs directo: anticuerpos o C3d ya pegados al eritrocito del paciente in vivo.
+
+•
+•
+•
+
+ELISA directo: detecta antígeno con un anticuerpo conjugado.
+
+•
+
+Western blotting: separa proteínas por peso molecular y luego las identifica con anticuerpos.
+
+Coombs indirecto: anticuerpos libres en el suero, detectados con eritrocitos reactivos en el
+laboratorio.
+ELISA indirecto: detecta anticuerpos del paciente con un anticuerpo secundario conjugado.
+ELISA sándwich: el antígeno queda entre un anticuerpo de captura y uno de detección; muy
+sensible para cuantificar proteínas.
+
+@By.homeo
+
+61
+
+

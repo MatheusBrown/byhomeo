@@ -1,0 +1,145 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // ===============================================================
+    // Assumed Data Model
+    // ===============================================================
+    //
+    // Collection: /users/{userId}
+    // Document ID: Firebase Auth UID
+    // Fields (strictly public, non-PII leaderboard data only):
+    //   - displayName: string (1..80 chars)
+    //   - photoURL: string ("" or https://... up to 500 chars)
+    //   - points: int (0..10000000, never below 0)
+    //   - correctCount: int (0..1000000)
+    //   - wrongCount: int (0..1000000)
+    //   - updatedAt: timestamp (must equal request.time)
+    //
+    // ===============================================================
+
+    // Default deny for all unmatched paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Helper Functions ---
+    function isSignedIn() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string
+        && id.size() >= 1
+        && id.size() <= 128
+        && id.matches('^[a-zA-Z0-9_-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidPhotoUrl(url) {
+      return url is string
+        && url.size() <= 500
+        && (url == '' || url.matches('^https://.*'));
+    }
+
+    function isValidUserProfile(data) {
+      return data.keys().hasAll([
+          'displayName',
+          'photoURL',
+          'points',
+          'correctCount',
+          'wrongCount',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'displayName',
+          'photoURL',
+          'points',
+          'correctCount',
+          'wrongCount',
+          'updatedAt'
+        ])
+        && data.displayName is string
+        && data.displayName.size() >= 1
+        && data.displayName.size() <= 80
+        && isValidPhotoUrl(data.photoURL)
+        && data.points is int
+        && data.points >= 0
+        && data.points <= 10000000
+        && data.correctCount is int
+        && data.correctCount >= 0
+        && data.correctCount <= 1000000
+        && data.wrongCount is int
+        && data.wrongCount >= 0
+        && data.wrongCount <= 1000000
+        && data.updatedAt is timestamp
+        && data.updatedAt == request.time;
+    }
+
+    function isProfileSyncUpdate() {
+      return incoming().diff(existing()).affectedKeys().hasOnly([
+          'displayName',
+          'photoURL',
+          'updatedAt'
+        ])
+        && incoming().points == existing().points
+        && incoming().correctCount == existing().correctCount
+        && incoming().wrongCount == existing().wrongCount;
+    }
+
+    function isScoreUpdate() {
+      return incoming().diff(existing()).affectedKeys().hasOnly([
+          'points',
+          'correctCount',
+          'wrongCount',
+          'updatedAt',
+          'displayName',
+          'photoURL'
+        ])
+        && incoming().points <= existing().points + 10
+        && incoming().points >= existing().points - 3
+        && incoming().correctCount >= existing().correctCount
+        && incoming().correctCount <= existing().correctCount + 1
+        && incoming().wrongCount >= existing().wrongCount
+        && incoming().wrongCount <= existing().wrongCount + 1
+        && (incoming().correctCount + incoming().wrongCount)
+          <= (existing().correctCount + existing().wrongCount + 1);
+    }
+
+    // --- Public Leaderboard Profiles (No PII) ---
+    match /users/{userId} {
+      // Public non-PII leaderboard profiles: readable by visitors & students
+      allow get: if isValidId(userId);
+      allow list: if request.query.limit != null
+        && request.query.limit <= 20
+        && resource.data.points is int
+        && resource.data.points >= 0;
+
+      // Only the verified owner can initialize their own profile at 0 points
+      allow create: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProfile(incoming())
+        && incoming().points == 0
+        && incoming().correctCount == 0
+        && incoming().wrongCount == 0;
+
+      // Only the verified owner can sync display info or record a bounded Gym score step
+      allow update: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProfile(incoming())
+        && (isProfileSyncUpdate() || isScoreUpdate());
+
+      allow delete: if false;
+    }
+  }
+}
